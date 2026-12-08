@@ -19,7 +19,7 @@ services:
       - key: TTS_STATIC_ONLY
         value: "True"
       - key: TTS_CDN_BASE_URL
-        value: "https://carboxlink.github.io/phieubaitap-audio"
+        value: "https://thocairoitinh.github.io/phieubaitap-audio"
       - key: DONATE_QR_IMAGE_URL
         value: /static/img/donate-qr.jpg
       - key: DONATE_URL
