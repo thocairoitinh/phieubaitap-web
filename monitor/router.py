@@ -81,14 +81,19 @@ def _require_admin_or_local(request: Request) -> None:
 @router.get("/health")
 @router.get("/api/v1/monitor/health")
 def system_deep_health_check():
-    """Endpoint cho Uptime Kuma / Cloudflare Load Balancer kiểm tra toàn vẹn SQLite WAL."""
-    status = get_disaster_recovery_status()
-    return {
-        "ok": status["ok"],
-        "databases_healthy": status["databases_healthy"],
-        "snapshots_count": status["snapshots_count"],
-        "latest_snapshot": status["latest_snapshot"],
-    }
+    """Endpoint cho Uptime Kuma / Cloudflare Load Balancer kiểm tra toàn vẹn SQLite (cache 60s)."""
+    from core.perf_cache import get_cached_ttl
+
+    def _build():
+        status = get_disaster_recovery_status()
+        return {
+            "ok": status["ok"],
+            "databases_healthy": status["databases_healthy"],
+            "snapshots_count": status["snapshots_count"],
+            "latest_snapshot": status["latest_snapshot"],
+        }
+
+    return get_cached_ttl("health", "deep", 60.0, _build)
 
 
 @router.get("/api/v1/monitor/dr/status")

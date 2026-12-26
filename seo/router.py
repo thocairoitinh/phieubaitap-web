@@ -16,43 +16,27 @@ from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import HTMLResponse, PlainTextResponse, Response
 from fastapi.templating import Jinja2Templates
 
-from ai_engine.generator import (
-    detect_language_label,
-    get_available_units_tree,
-    get_language_curriculum_tree,
-    mix_worksheet_from_library,
-)
+from ai_engine.generator import detect_language_label, get_available_units_tree, get_language_curriculum_tree, mix_worksheet_from_library
 from ai_engine.schemas import WorksheetSchema
 from ai_engine.service import detect_speech_lang, get_worksheet_by_id, load_mock_worksheet
 from analytics.ads import ads_context
 from auth.dependencies import get_current_user_optional
 from auth.watermark import resolve_effective_watermark
-from core import db_router
+from core import db_router, perf_cache
 from core.config import BASE_DIR, settings
 from monitor import build_security_context
 from seo.catalog import (
-    expand_search_query,
-    get_entry_by_slug,
-    get_entry_for_unit,
-    get_related_worksheets,
-    list_catalog_entries,
-    list_shard_summaries,
-    query_exam_repository,
-    summarize_worksheet_metrics,
+    expand_search_query, get_entry_by_slug, get_entry_for_unit, get_related_worksheets,
+    list_catalog_entries, list_shard_summaries, query_exam_repository, summarize_worksheet_metrics,
 )
 from seo.catalog_ux import build_catalog_ux_context, infer_curriculum_basis
 from seo.markdown_mirror import render_llms_full_txt, render_llms_txt, render_worksheet_markdown
 from seo.og_image import render_og_svg, render_robots_txt, render_sitemap_xml
-from seo.structured_data import (
-    build_collection_schema,
-    build_og_image_url,
-    build_seo_meta_tags,
-    build_worksheet_schemas,
-    resolve_base_url,
-)
+from seo.structured_data import build_collection_schema, build_og_image_url, build_seo_meta_tags, build_worksheet_schemas, resolve_base_url
 
 router = APIRouter(tags=["SEO & GEO"])
 seo_templates = Jinja2Templates(directory=[str(BASE_DIR / "print_engine"), str(BASE_DIR / "templates")])
+seo_templates.env.globals["asset_v"] = perf_cache.get_asset_version()
 
 
 def _load_deterministic_unit_ws(entry: dict, style_override: Optional[str] = None) -> Tuple[str, WorksheetSchema, str]:
@@ -150,22 +134,30 @@ def build_worksheet_seo_context(
 
 @router.get("/robots.txt", response_class=PlainTextResponse, include_in_schema=False)
 def robots_txt_endpoint(request: Request):
-    return PlainTextResponse(render_robots_txt(resolve_base_url(request)), media_type="text/plain; charset=utf-8")
+    b = resolve_base_url(request)
+    txt = perf_cache.get_cached_ttl("seo", f"robots:{b}", 300.0, lambda: render_robots_txt(b))
+    return PlainTextResponse(txt, media_type="text/plain; charset=utf-8")
 
 
 @router.get("/sitemap.xml", include_in_schema=False)
 def sitemap_xml_endpoint(request: Request):
-    return Response(content=render_sitemap_xml(resolve_base_url(request)), media_type="application/xml; charset=utf-8")
+    b = resolve_base_url(request)
+    xml = perf_cache.get_cached_ttl("seo", f"sitemap:{b}", 300.0, lambda: render_sitemap_xml(b))
+    return Response(content=xml, media_type="application/xml; charset=utf-8")
 
 
 @router.get("/llms.txt", response_class=PlainTextResponse)
 def llms_txt_endpoint(request: Request):
-    return PlainTextResponse(render_llms_txt(resolve_base_url(request)), media_type="text/markdown; charset=utf-8")
+    b = resolve_base_url(request)
+    txt = perf_cache.get_cached_ttl("seo", f"llms:{b}", 300.0, lambda: render_llms_txt(b))
+    return PlainTextResponse(txt, media_type="text/markdown; charset=utf-8")
 
 
 @router.get("/llms-full.txt", response_class=PlainTextResponse)
 def llms_full_txt_endpoint(request: Request):
-    return PlainTextResponse(render_llms_full_txt(resolve_base_url(request)), media_type="text/markdown; charset=utf-8")
+    b = resolve_base_url(request)
+    txt = perf_cache.get_cached_ttl("seo", f"llms_full:{b}", 300.0, lambda: render_llms_full_txt(b))
+    return PlainTextResponse(txt, media_type="text/markdown; charset=utf-8")
 
 
 @router.get("/seo/og-image.svg", include_in_schema=False)
@@ -222,6 +214,14 @@ def worksheet_canonical_page(
     sec_ctx = build_security_context(request, current_user, short_id=qr_short_id, wm_ctx=wm_ctx)
     seo_ctx = build_worksheet_seo_context(request, ws, short_id=qr_short_id, style=eff_style, canonical_slug=(cid if is_slug else None))
 
+    lang_tree_json, units_tree_json, pool_keys_json = perf_cache.get_cached_curriculum_payload(
+        db_router._shards_signature(),
+        lambda: (
+            json.dumps(get_language_curriculum_tree(), ensure_ascii=False),
+            json.dumps(get_available_units_tree(), ensure_ascii=False),
+            json.dumps(db_router.list_pool_keys(), ensure_ascii=False),
+        ),
+    )
     return seo_templates.TemplateResponse(
         request=request,
         name="base_a4.html",
@@ -234,13 +234,13 @@ def worksheet_canonical_page(
             "qr_url": settings.get_short_qr_url(qr_short_id),
             "custom_header": custom_header,
             "custom_footer": custom_footer,
-            "lang_tree_json": json.dumps(get_language_curriculum_tree(), ensure_ascii=False),
+            "lang_tree_json": lang_tree_json,
             "current_lang": detect_language_label(ws.book_series),
             "speech_lang": detect_speech_lang(ws.book_series),
             "qr_text": settings.get_short_qr_url(qr_short_id),
             "style": eff_style,
-            "units_tree_json": json.dumps(get_available_units_tree(), ensure_ascii=False),
-            "pool_keys_json": json.dumps(db_router.list_pool_keys(), ensure_ascii=False),
+            "units_tree_json": units_tree_json,
+            "pool_keys_json": pool_keys_json,
             **wm_ctx,
             **sec_ctx,
             **seo_ctx,

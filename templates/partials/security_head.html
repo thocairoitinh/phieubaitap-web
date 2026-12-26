@@ -4,7 +4,7 @@
 {% set _sec_user = current_user if current_user is defined else (user if user is defined else None) -%}
 {% set _sec_admin = True if (_sec_user and _sec_user.is_admin) else False -%}
 {% set _sec_vip = True if (effective_is_vip is defined and effective_is_vip) else (True if (_sec_user and (_sec_user.is_vip or _sec_admin)) else False) -%}
-<link rel="stylesheet" href="/static/css/security-guard.css">
+<link rel="stylesheet" href="/static/css/security-guard.css?v={{ asset_v | default('1') }}">
 {% if security_config_json is defined and security_config_json -%}
 <script>window.__PBT_SECURITY_CONFIG__ = {{ security_config_json | safe }};</script>
 {% else -%}
@@ -23,5 +23,5 @@
     } | tojson | safe }};
 </script>
 {% endif -%}
-<script defer src="/static/js/security-guard.js"></script>
+<script defer src="/static/js/security-guard.js?v={{ asset_v | default('1') }}"></script>
 

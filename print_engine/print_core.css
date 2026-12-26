@@ -202,20 +202,7 @@ body.is-vip-user .a4-free-watermark { display: none !important; }
         backdrop-filter: blur(8px);
     }
 
-    .mbb-btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 6px;
-        min-height: 46px;
-        padding: 8px 10px;
-        border: none;
-        border-radius: 10px;
-        font-size: 0.88rem;
-        font-weight: 800;
-        color: #ffffff;
-        cursor: pointer;
-    }
+    .mbb-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 46px; padding: 8px 10px; border: none; border-radius: 10px; font-size: 0.88rem; font-weight: 800; color: #ffffff; cursor: pointer; }
 
     .mbb-filter { background: #334155; }
     .mbb-primary { background: #10b981; }
@@ -244,73 +231,28 @@ body.is-vip-user .a4-free-watermark { display: none !important; }
     body:not(.is-vip-user) .sheet .a4-free-watermark { display: inline !important; visibility: visible !important; }
     body.is-vip-user .sheet .a4-free-watermark { display: none !important; visibility: hidden !important; }
 
-    .sheet > .a4-watermark-layer:not(.is-wm-off) {
-        display: flex !important;
-        visibility: visible !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-    }
+    .sheet > .a4-watermark-layer:not(.is-wm-off) { display: flex !important; visibility: visible !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
 
     html, body, .edtech-split-shell, .edtech-canvas-area, .workspace,
     .preview-container, .workspace-with-ads, #a4-scale-viewport, #a4-sheets-wrapper {
-        display: block !important;
-        width: auto !important;
-        max-width: none !important;
-        height: auto !important;
-        min-height: 0 !important;
-        margin: 0 !important;
-        padding: 0 !important;
-        background: #ffffff !important;
-        overflow: visible !important;
-        transform: none !important;
+        display: block !important; width: auto !important; max-width: none !important;
+        height: auto !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important;
+        background: #ffffff !important; overflow: visible !important; transform: none !important;
     }
 
     body.A4 .sheet, .A4 .sheet {
-        display: block !important;
-        position: relative !important;
-        transform: none !important;
-        width: var(--a4-content-w) !important;
-        max-width: 100% !important;
-        min-height: 0 !important;
-        height: auto !important;
-        max-height: none !important;
-        margin: 0 !important;
-        padding: 0 !important;
-        box-shadow: none !important;
-        border-radius: 0 !important;
-        overflow: visible !important;
-        break-inside: auto;
-        page-break-inside: auto;
-        break-after: page;
-        page-break-after: always;
+        display: block !important; position: relative !important; transform: none !important;
+        width: var(--a4-content-w) !important; max-width: 100% !important; min-height: 0 !important;
+        height: auto !important; max-height: none !important; margin: 0 !important; padding: 0 !important;
+        box-shadow: none !important; border-radius: 0 !important; overflow: visible !important;
+        break-inside: auto; page-break-inside: auto; break-after: page; page-break-after: always;
     }
 
-    body.A4 .sheet > .a4-footer-bar,
-    .A4 .sheet > .a4-footer-bar {
-        margin-top: 8px !important;
-        break-inside: avoid !important;
-        break-before: avoid !important;
-        page-break-before: avoid !important;
-    }
-
-    /* The answer key is a separate print unit, never a continuation of the exam body. */
-    body.A4 #answer-key-sheet,
-    .A4 #answer-key-sheet {
-        break-before: page !important;
-        page-break-before: always !important;
-    }
-
-    body.A4 .ak-cont-sheet,
-    .A4 .ak-cont-sheet {
-        break-before: auto !important;
-        page-break-before: auto !important;
-    }
-
+    body.A4 .sheet > .a4-footer-bar, .A4 .sheet > .a4-footer-bar { margin-top: 8px !important; break-inside: avoid !important; break-before: avoid !important; page-break-before: avoid !important; }
+    body.A4 #answer-key-sheet, .A4 #answer-key-sheet { break-before: page !important; page-break-before: always !important; }
+    body.A4 .ak-cont-sheet, .A4 .ak-cont-sheet { break-before: auto !important; page-break-before: auto !important; }
     body.A4 .sheet:last-of-type, .A4 .sheet:last-of-type,
-    body.A4 .sheet.is-last-visible-sheet, .A4 .sheet.is-last-visible-sheet {
-        break-after: auto !important;
-        page-break-after: auto !important;
-    }
+    body.A4 .sheet.is-last-visible-sheet, .A4 .sheet.is-last-visible-sheet { break-after: auto !important; page-break-after: auto !important; }
 
     [contenteditable="true"]:hover { outline: none !important; background: transparent !important; }
 }

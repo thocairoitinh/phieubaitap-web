@@ -24,14 +24,7 @@ SCHEMA_VERSION = "2"
 
 PROTECTED_DB_NAMES = frozenset({"core_users.db", "core_system.db"})
 
-SECTION_MAP = {
-    "tracing_pool": "tracing",
-    "matching_pool": "matching",
-    "mcq_pool": "mcq",
-    "fill_pool": "fill",
-    "scramble_pool": "scramble",
-    "reading_pool": "reading",
-}
+SECTION_MAP = {"tracing_pool": "tracing", "matching_pool": "matching", "mcq_pool": "mcq", "fill_pool": "fill", "scramble_pool": "scramble", "reading_pool": "reading"}
 SECTION_MAP_REVERSE = {v: k for k, v in SECTION_MAP.items()}
 
 
@@ -110,7 +103,7 @@ _BOOK_TO_SHARD = {
 }
 
 _KEYWORD_RULES: List[Tuple[Tuple[str, ...], str]] = [
-    (("tốt nghiệp thpt", "thpt quốc gia", "thpt 2025", "thpt_qg"), "en/exam_thpt_qg"),
+    (("tốt nghiệp thpt", "thpt quốc gia", "thpt 2025", "thpt 2026", "thpt_qg"), "en/exam_thpt_qg"),
     (("tuyển sinh vào lớp 10", "vào lớp 10", "thi vào 10", "vao_10"), "en/exam_vao_10"),
     (("toeic",), "en/cert_toeic"),
     (("toefl",), "en/cert_toefl"),
@@ -156,6 +149,7 @@ def connect_shard(spec: ShardSpec, readonly: bool = True) -> sqlite3.Connection:
         raise RuntimeError(f"Cấm truy cập DB người dùng qua db_router: {spec.path}")
     if readonly:
         con = sqlite3.connect(f"file:{spec.path.as_posix()}?mode=ro", uri=True, check_same_thread=False)
+        con.execute("PRAGMA temp_store=MEMORY")
     else:
         spec.path.parent.mkdir(parents=True, exist_ok=True)
         con = sqlite3.connect(spec.path)
@@ -188,8 +182,10 @@ def _shards_signature() -> tuple:
 
 
 def invalidate_cache() -> None:
+    from core import perf_cache
     with _lock:
         _index_cache.update(sig=None, keys=[])
+    perf_cache.invalidate_all()
 
 
 def shards_ready() -> bool:
@@ -251,8 +247,7 @@ def _row_to_pool_item(r: sqlite3.Row) -> Tuple[str, dict]:
     return "matching_pool", {"q": r["question_stem"], "a": r["correct_answer"]}
 
 
-def load_unit_pool(book_series: str, grade, unit_name: str) -> Optional[dict]:
-    level = str(grade)
+def _load_unit_pool_uncached(book_series: str, level: str, unit_name: str) -> Optional[dict]:
     con = connect_for(book_series, unit_name)
     if con is None:
         return None
@@ -278,7 +273,6 @@ def load_unit_pool(book_series: str, grade, unit_name: str) -> Optional[dict]:
                 continue
             pool_key, item = _row_to_pool_item(r)
             pool[pool_key].append(item)
-
         for pid, r_list in passage_groups.items():
             p_row = con.execute("SELECT title, content_html FROM passages WHERE id=?", (pid,)).fetchone()
             if not p_row:
@@ -286,14 +280,19 @@ def load_unit_pool(book_series: str, grade, unit_name: str) -> Optional[dict]:
             qs = []
             for idx, rq in enumerate(r_list, 1):
                 opts = json.loads(rq["options_json"] or "{}")
-                qs.append({
-                    "id": idx, "question": rq["question_stem"], "answer": opts.get(rq["correct_answer"], rq["correct_answer"]),
-                    "options": [opts.get(k, "") for k in ("A", "B", "C", "D")] if opts else [], "correct_letter": rq["correct_answer"],
-                })
+                qs.append({"id": idx, "question": rq["question_stem"], "answer": opts.get(rq["correct_answer"], rq["correct_answer"]),
+                           "options": [opts.get(k, "") for k in ("A", "B", "C", "D")] if opts else [], "correct_letter": rq["correct_answer"]})
             pool["reading_pool"].append({"passage_title": p_row["title"], "passage_text": p_row["content_html"], "questions": qs})
         return pool
     finally:
         con.close()
+
+
+def load_unit_pool(book_series: str, grade, unit_name: str) -> Optional[dict]:
+    from core import perf_cache
+    level = str(grade)
+    sig = _shards_signature()
+    return perf_cache.get_cached_pool(sig, f"{book_series}|{level}|{unit_name}", lambda: _load_unit_pool_uncached(book_series, level, unit_name))
 
 
 def export_pool() -> Dict[str, dict]:

@@ -3,6 +3,7 @@ import logging
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import HTMLResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
@@ -25,7 +26,7 @@ from ai_engine.service import (
 from analytics.ads import ads_context
 from analytics.router import router as ads_router
 from auth.watermark import resolve_effective_watermark, router as watermark_router
-from core import db_router
+from core import db_router, perf_cache
 from core.config import BASE_DIR, settings
 from core.database import init_db
 from monitor import SecurityShieldMiddleware, build_security_context, router as monitor_router
@@ -44,15 +45,30 @@ async def lifespan(_app: FastAPI):
             "python scripts/shard_databases.py --force-rebuild-from-json",
             db_router.DATABASES_DIR,
         )
+    else:
+        _get_curriculum_json_cached()
     yield
 
 
+def _get_curriculum_json_cached():
+    return perf_cache.get_cached_curriculum_payload(
+        db_router._shards_signature(),
+        lambda: (
+            json.dumps(get_language_curriculum_tree(), ensure_ascii=False),
+            json.dumps(get_available_units_tree(), ensure_ascii=False),
+            json.dumps(db_router.list_pool_keys(), ensure_ascii=False),
+        ),
+    )
+
+
 app = FastAPI(title=settings.APP_NAME, lifespan=lifespan)
+app.add_middleware(GZipMiddleware, minimum_size=500, compresslevel=6)
 app.add_middleware(SecurityShieldMiddleware)
 (BASE_DIR / "static").mkdir(parents=True, exist_ok=True)
 app.mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="static")
 app.mount("/print_engine", StaticFiles(directory=str(BASE_DIR / "print_engine")), name="print_engine")
 templates = Jinja2Templates(directory=[str(BASE_DIR / "print_engine"), str(BASE_DIR / "templates")])
+templates.env.globals["asset_v"] = perf_cache.get_asset_version()
 
 app.include_router(watermark_router)
 app.include_router(ads_router)
@@ -116,6 +132,7 @@ def preview_a4_worksheet(
     wm_ctx = resolve_effective_watermark(request, None)
     sec_ctx = build_security_context(request, None, short_id=short_id, wm_ctx=wm_ctx)
 
+    lang_tree_json, units_tree_json, pool_keys_json = _get_curriculum_json_cached()
     return templates.TemplateResponse(
         request=request,
         name="base_a4.html",
@@ -128,13 +145,13 @@ def preview_a4_worksheet(
             "qr_url": settings.get_short_qr_url(short_id),
             "custom_header": custom_header,
             "custom_footer": custom_footer,
-            "lang_tree_json": json.dumps(get_language_curriculum_tree(), ensure_ascii=False),
+            "lang_tree_json": lang_tree_json,
             "current_lang": detect_language_label(worksheet_data.book_series),
             "speech_lang": detect_speech_lang(worksheet_data.book_series),
             "qr_text": settings.get_short_qr_url(short_id),
             "style": eff_style,
-            "units_tree_json": json.dumps(get_available_units_tree(), ensure_ascii=False),
-            "pool_keys_json": json.dumps(db_router.list_pool_keys(), ensure_ascii=False),
+            "units_tree_json": units_tree_json,
+            "pool_keys_json": pool_keys_json,
             **wm_ctx,
             **sec_ctx,
             **seo_ctx,

@@ -54,7 +54,7 @@ AUTOMATION_CLI_UAS = (
     "aiohttp/",
 )
 
-PROTECTED_HARVEST_PREFIXES = ("/generate", "/api/v1/", "/api/cabinet/")
+PROTECTED_HARVEST_PREFIXES = ("/generate", "/api/generate-batch", "/api/v1/", "/api/cabinet/")
 MAX_GENERATIONS_PER_MINUTE = 15
 WINDOW_SECONDS = 60.0
 
@@ -114,15 +114,28 @@ def _friendly_error_response(request: Request, status_code: int, message: str, r
     return HTMLResponse(content=html, status_code=status_code, headers=headers)
 
 
-def _attach_security_headers(response, path: str = ""):
+def _attach_security_headers(response, path: str = "", has_version: bool = False):
     response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
     response.headers.setdefault("Content-Security-Policy", "frame-ancestors 'self';")
     response.headers.setdefault("X-Content-Type-Options", "nosniff")
     response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
     if settings.is_local_dev and not path.startswith("/static/audio/cache/"):
         response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
         response.headers["Pragma"] = "no-cache"
         response.headers["Expires"] = "0"
+    elif not settings.is_local_dev:
+        response.headers.setdefault("Strict-Transport-Security", "max-age=31536000; includeSubDomains")
+        if "cache-control" not in response.headers:
+            if path.startswith("/static/audio/cache/"):
+                response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+            elif path.startswith(("/print_engine/", "/static/")):
+                max_age = 604800 if (has_version or path.startswith("/static/img/")) else 3600
+                response.headers["Cache-Control"] = f"public, max-age={max_age}, stale-while-revalidate=86400"
+            elif path in ("/sitemap.xml", "/robots.txt", "/llms.txt", "/llms-full.txt"):
+                response.headers["Cache-Control"] = "public, max-age=3600, s-maxage=3600"
+            elif path == "/danh-muc" or path.startswith("/danh-muc/"):
+                response.headers["Cache-Control"] = "public, max-age=300, s-maxage=1800, stale-while-revalidate=3600"
     return response
 
 
@@ -131,9 +144,10 @@ class SecurityShieldMiddleware(BaseHTTPMiddleware):
 
     async def dispatch(self, request: Request, call_next):
         path = request.url.path
+        has_ver = bool(request.query_params.get("v"))
         if path.startswith(("/static/", "/print_engine/", "/favicon.ico")):
             resp = await call_next(request)
-            return _attach_security_headers(resp, path)
+            return _attach_security_headers(resp, path, has_version=has_ver)
 
         ua_lower = (request.headers.get("user-agent") or "").lower()
         client_ip = _extract_client_ip(request)
@@ -171,6 +185,10 @@ class SecurityShieldMiddleware(BaseHTTPMiddleware):
             # Sliding-window Rate Limit: tối đa 15 lượt tạo đề / gọi API mỗi phút trên 1 IP
             now = time.monotonic()
             with _rate_lock:
+                if len(_ip_windows) > 512:
+                    stale_ips = [ip for ip, q in _ip_windows.items() if not q or (now - q[-1]) > WINDOW_SECONDS]
+                    for ip in stale_ips:
+                        _ip_windows.pop(ip, None)
                 dq = _ip_windows[client_ip]
                 while dq and (now - dq[0]) > WINDOW_SECONDS:
                     dq.popleft()
@@ -185,7 +203,7 @@ class SecurityShieldMiddleware(BaseHTTPMiddleware):
                 dq.append(now)
 
         resp = await call_next(request)
-        return _attach_security_headers(resp, path)
+        return _attach_security_headers(resp, path, has_version=has_ver)
 
 
 def build_security_context(

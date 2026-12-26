@@ -42,12 +42,20 @@ request.query_params.get('wid') else '/' -%}
     {{ seo_meta | default('') | safe }}
     {{ schema_json | default('') | safe }}
 
-    <!-- ===== BƯỚC 1: GOOGLE FONTS (Plus Jakarta Sans cho UI + Lexend & Noto Sans đa ngữ cho tờ giấy A4) ===== -->
+    <!-- ===== BƯỚC 1: PRECONNECT & GOOGLE FONTS (Chỉ nạp font CJK khi thực sự mở bài Nhật/Hàn/Trung) ===== -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://thocairoitinh.github.io" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lexend:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
         rel="stylesheet">
+    {% if speech_lang in ('ja-JP', 'ko-KR', 'zh-CN') %}
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    {% endif %}
 
     <!-- ===== CDN: Tabler UI CSS & Tabler Icons ===== -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/css/tabler.min.css">
@@ -56,31 +64,30 @@ request.query_params.get('wid') else '/' -%}
     <!-- ===== CDN: Paper-CSS (Chuẩn hóa khổ giấy A4 vật lý 210mm x 297mm) ===== -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/paper-css/0.4.1/paper.min.css">
 
-    <!-- ===== CSS NỘI BỘ DỰ ÁN (Luôn nạp SAU CDN để kiểm soát cô lập vùng in A4) ===== -->
-    <link rel="stylesheet" href="/print_engine/print_core.css">
-    <link rel="stylesheet" href="/print_engine/print_widgets.css">
-    <link rel="stylesheet" href="/print_engine/app_shell.css">
-    <link rel="stylesheet" href="/print_engine/exam_layout.css">
-    <link rel="stylesheet" href="/print_engine/ads.css">
-    <link rel="stylesheet" href="/print_engine/watermark.css">
-    <link rel="stylesheet" href="/print_engine/seo_geo.css">
-    <link rel="stylesheet" href="/print_engine/wizard.css">
-    <link rel="stylesheet" href="/print_engine/voice.css">
-    <link rel="stylesheet" href="/print_engine/history_nav.css">
-    <link rel="stylesheet" href="/print_engine/teacher_assistant.css">
-    <link rel="stylesheet" href="/print_engine/pre_primary_fun.css">
-    <link rel="stylesheet" href="/print_engine/math_practice_pack.css">
-    <link rel="stylesheet" href="/print_engine/math_review_pack.css">
-    <link rel="stylesheet" href="/print_engine/responsive.css">
+    <!-- ===== CSS NỘI BỘ DỰ ÁN (Cache-busted ?v={{ asset_v | default('1') }} — cô lập vùng in A4) ===== -->
+    {% set _av = asset_v | default('1') -%}
+    <link rel="stylesheet" href="/print_engine/print_core.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/print_widgets.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/app_shell.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/exam_layout.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/ads.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/watermark.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/seo_geo.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/wizard.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/voice.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/history_nav.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/teacher_assistant.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/pre_primary_fun.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/math_practice_pack.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/math_review_pack.css?v={{ _av }}">
+    <link rel="stylesheet" href="/print_engine/responsive.css?v={{ _av }}">
     {% include "partials/security_head.html" %}
     {{ ad_head | default('') }}
 
-    <!-- ===== SCRIPTS THƯ VIỆN & ALPINE.JS / TABLER JS ===== -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
-    <script src="/static/js/ad_manager.js"></script>
+    <!-- ===== SCRIPTS THƯ VIỆN & ALPINE.JS / TABLER JS (100% defer — không chặn render LCP) ===== -->
+    <script defer src="/static/js/ad_manager.js?v={{ _av }}"></script>
     {% if is_student_mode %}
-    <script defer src="/static/js/student-practice.js"></script>
+    <script defer src="/static/js/student-practice.js?v={{ _av }}"></script>
     {% endif %}
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/js/tabler.min.js"></script>
@@ -827,7 +834,7 @@ request.query_params.get('wid') else '/' -%}
                         PhieuBaiTap.net cam kết <strong class="fw-extrabold text-success" style="font-weight: 800;">MIỄN PHÍ 100%</strong> và <strong class="fw-extrabold text-success" style="font-weight: 800;">KHÔNG THU PHÍ</strong> — không cần tạo tài khoản hay thanh toán. Nếu học liệu hữu ích, thầy cô và phụ huynh có thể đồng hành cùng dự án bằng cách <strong class="fw-extrabold text-dark" style="font-weight: 800;">chia sẻ với bạn bè, đồng nghiệp</strong>, <strong class="fw-extrabold text-dark" style="font-weight: 800;">gửi góp ý hoàn thiện</strong>, hoặc <strong class="fw-extrabold text-dark" style="font-weight: 800;">ủng hộ tùy tâm qua mã VietQR TPBank</strong> bên dưới <em>(hoàn toàn tự nguyện)</em>.
                     </p>
                     <div class="p-2 mb-2 rounded-3 border bg-light d-inline-block">
-                        <img src="/static/img/donate-qr.jpg" alt="VietQR TPBank ủng hộ PhieuBaiTap.net"
+                        <img src="/static/img/donate-qr.jpg" alt="VietQR TPBank ủng hộ PhieuBaiTap.net" loading="lazy" decoding="async"
                             style="width: 210px; max-width: 100%; border-radius: 10px; border: 1px solid #e2e8f0;">
                         <div class="d-flex align-items-center justify-content-center gap-2 mt-2 small fw-bold text-dark">
                             <span>TPBank · STK: <code>10003334345</code></span>
@@ -973,27 +980,27 @@ request.query_params.get('wid') else '/' -%}
         "title": worksheet.worksheet_title
     } | tojson | safe }}</script>
 
-    <!-- Các module JS nội bộ của hệ thống -->
-    <script src="/print_engine/client_tools.js"></script>
-    <script src="/print_engine/exam_blueprints.js"></script>
-    <script src="/print_engine/exam_paginator.js"></script>
-    <script src="/print_engine/exam_format.js"></script>
-    <script src="/print_engine/exam_transform.js"></script>
-    <script src="/print_engine/exam_styles.js"></script>
-    <script src="/print_engine/pre_primary_fun.js"></script>
-    <script src="/print_engine/math_practice_pack.js"></script>
-    <script src="/print_engine/math_review_pack.js"></script>
-    <script src="/print_engine/exam_paper_lang.js"></script>
-    <script src="/print_engine/exam_answer_key.js"></script>
-    <script src="/print_engine/teacher_assistant.js"></script>
-    <script src="/print_engine/batch_exam_pack.js"></script>
-    <script src="/print_engine/quick_pdf.js"></script>
-    <script src="/print_engine/wizard.js"></script>
-    <script src="/print_engine/semester_picker.js"></script>
-    <script src="/print_engine/history_nav.js"></script>
-    <script src="/print_engine/voice.js"></script>
-    <script src="/print_engine/voice_export.js"></script>
-    <script src="/print_engine/voice_prefetch.js"></script>
+    <!-- Các module JS nội bộ của hệ thống (cache-busted ?v={{ _av }}) -->
+    <script src="/print_engine/client_tools.js?v={{ _av }}"></script>
+    <script src="/print_engine/exam_blueprints.js?v={{ _av }}"></script>
+    <script src="/print_engine/exam_paginator.js?v={{ _av }}"></script>
+    <script src="/print_engine/exam_format.js?v={{ _av }}"></script>
+    <script src="/print_engine/exam_transform.js?v={{ _av }}"></script>
+    <script src="/print_engine/exam_styles.js?v={{ _av }}"></script>
+    <script src="/print_engine/pre_primary_fun.js?v={{ _av }}"></script>
+    <script src="/print_engine/math_practice_pack.js?v={{ _av }}"></script>
+    <script src="/print_engine/math_review_pack.js?v={{ _av }}"></script>
+    <script src="/print_engine/exam_paper_lang.js?v={{ _av }}"></script>
+    <script src="/print_engine/exam_answer_key.js?v={{ _av }}"></script>
+    <script src="/print_engine/teacher_assistant.js?v={{ _av }}"></script>
+    <script src="/print_engine/batch_exam_pack.js?v={{ _av }}"></script>
+    <script src="/print_engine/quick_pdf.js?v={{ _av }}"></script>
+    <script src="/print_engine/wizard.js?v={{ _av }}"></script>
+    <script src="/print_engine/semester_picker.js?v={{ _av }}"></script>
+    <script src="/print_engine/history_nav.js?v={{ _av }}"></script>
+    <script src="/print_engine/voice.js?v={{ _av }}"></script>
+    <script src="/print_engine/voice_export.js?v={{ _av }}"></script>
+    <script src="/print_engine/voice_prefetch.js?v={{ _av }}"></script>
 
     <script>
         // =========================================================================
@@ -1316,12 +1323,6 @@ request.query_params.get('wid') else '/' -%}
             }
         }
 
-        function renderLucideIcons() {
-            if (typeof lucide !== "undefined" && typeof lucide.createIcons === "function") {
-                try { lucide.createIcons(); } catch (e) { }
-            }
-        }
-
         function triggerNativePrint() {
             document.body.classList.add("is-printing-now");
             if (window.PBTGuard && typeof window.PBTGuard.authorizePrint === "function") {
@@ -1365,7 +1366,6 @@ request.query_params.get('wid') else '/' -%}
             scaleA4ForMobile();
         });
         window.addEventListener("DOMContentLoaded", () => {
-            renderLucideIcons();
             applyFitMode();
             setTimeout(applyFitMode, 400);
             setTimeout(applyFitMode, 1200);
@@ -1393,7 +1393,6 @@ request.query_params.get('wid') else '/' -%}
             }
         });
         window.addEventListener("load", () => {
-            renderLucideIcons();
             applyFitMode();
             setTimeout(applyFitMode, 300);
         });
@@ -2238,7 +2237,6 @@ request.query_params.get('wid') else '/' -%}
                 window.PBTGuard.refreshWatermark();
             }
             setTimeout(scaleA4ForMobile, 60);
-            setTimeout(renderLucideIcons, 80);
         }
 
         function onLanguageChange(isInit = false) {
@@ -2375,7 +2373,7 @@ request.query_params.get('wid') else '/' -%}
             <div class="badge bg-amber-lt text-amber fw-bold mb-1">☕ ỦNG HỘ DUY TRÌ MIỄN PHÍ</div>
             <div class="fw-extrabold text-dark mb-1" style="font-size:0.84rem;">Mời dự án ly cà phê</div>
             <a href="/donate" title="Mở mã QR kích thước lớn">
-                <img src="/static/img/donate-qr.jpg" alt="VietQR TPBank ủng hộ dự án" class="sticky-rail-qr d-block mx-auto mb-1" loading="lazy">
+                <img src="/static/img/donate-qr.jpg" alt="VietQR TPBank ủng hộ dự án" class="sticky-rail-qr d-block mx-auto mb-1" loading="lazy" decoding="async">
             </a>
             <div class="small text-secondary fw-semibold mb-1" style="font-size:0.73rem;">TPBank · <b>10003334345</b></div>
             <div class="d-flex gap-1 justify-content-center">
