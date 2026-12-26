@@ -67,23 +67,23 @@
       {
         "question_stem": "The more trees we plant in urban areas, ______ the air in our city becomes.",
         "options": [
+          "the fresher",
           "fresher",
           "the freshest",
-          "the fresher",
           "more fresh"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 0,
         "explanation_vi": "So sánh kép 'The + so sánh hơn ..., the + so sánh hơn ...' -> 'the fresher'."
       },
       {
         "question_stem": "Ha Long Bay, ______ was twice recognised by UNESCO as a World Natural Heritage Site, attracts millions of visitors.",
         "options": [
-          "who",
-          "which",
           "where",
-          "whose"
+          "whose",
+          "which",
+          "who"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 2,
         "explanation_vi": "Đại từ quan hệ 'which' thay thế cho danh từ chỉ sự vật/địa danh 'Ha Long Bay' làm chủ ngữ trong mệnh đề quan hệ không xác định."
       },
       {
@@ -100,32 +100,32 @@
       {
         "question_stem": "If teenagers ______ their study time and rest reasonably, they will feel much less stressed before exams.",
         "options": [
-          "balance",
+          "would balance",
           "balanced",
-          "will balance",
-          "would balance"
+          "balance",
+          "will balance"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Câu điều kiện loại 1 có thật ở hiện tại/tương lai: 'If + S + V(s/es), S + will + V'."
       },
       {
         "question_stem": "We didn't know ______ to ask for reliable career advice before choosing our high school subjects.",
         "options": [
-          "what",
           "where",
-          "who",
-          "when"
+          "when",
+          "what",
+          "who"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 3,
         "explanation_vi": "Cấu trúc từ để hỏi + to-V: 'who to ask' (nên hỏi ai)."
       },
       {
         "question_stem": "______ the heavy traffic during rush hour, Mr Tuan arrived at the conference hall right on time.",
         "options": [
-          "Although",
           "Because",
+          "Because of",
           "Despite",
-          "Because of"
+          "Although"
         ],
         "correct_option_index": 2,
         "explanation_vi": "Sau chỗ trống là cụm danh từ 'the heavy traffic' và hai vế mang nghĩa tương phản -> dùng 'Despite'."
@@ -135,43 +135,43 @@
         "options": [
           "collect",
           "to collect",
-          "collecting",
-          "collected"
+          "collected",
+          "collecting"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 3,
         "explanation_vi": "Cấu trúc 'suggest + V-ing' = đề xuất cùng làm việc gì."
       },
       {
         "question_stem": "Before the internet became popular, students ______ spend hours searching for reference books in paper libraries.",
         "options": [
-          "used to",
-          "are used to",
           "get used to",
-          "use to"
+          "used to",
+          "use to",
+          "are used to"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'used to + V' diễn tả thói quen trong quá khứ nay không còn nữa."
       },
       {
         "question_stem": "Many young people move to big cities in search of better job ______ and modern healthcare services.",
         "options": [
-          "opportunities",
           "traditions",
+          "opportunities",
           "customs",
           "monuments"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'job opportunities' = cơ hội việc làm."
       },
       {
         "question_stem": "The counselor advised the ninth-graders ______ up too late the night before the entrance exam.",
         "options": [
-          "not stay",
-          "not to stay",
           "don't stay",
-          "to not staying"
+          "to not staying",
+          "not stay",
+          "not to stay"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 3,
         "explanation_vi": "Cấu trúc 'advise sb (not) to V' = khuyên ai (không) làm gì."
       },
       {
@@ -188,67 +188,67 @@
       {
         "question_stem": "Phong asked his cousin whether she ______ the Viet Nam Museum of Ethnology the following weekend.",
         "options": [
-          "visits",
+          "would visit",
           "visited",
           "will visit",
-          "would visit"
+          "visits"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 0,
         "explanation_vi": "Câu tường thuật Yes/No với 'the following weekend' -> lùi thì 'will visit' thành 'would visit'."
       },
       {
         "question_stem": "To maintain good physical and mental health, adolescents should ______ regular exercise and eat a balanced diet.",
         "options": [
-          "make",
-          "take",
           "put",
-          "keep"
+          "keep",
+          "take",
+          "make"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 2,
         "explanation_vi": "Cụm cố định 'take regular exercise' = tập thể dục đều đặn."
       },
       {
         "question_stem": "The artisan ______ workshop we visited yesterday has made conical hats in Hue for over forty years.",
         "options": [
-          "who",
-          "whom",
           "whose",
-          "which"
+          "which",
+          "who",
+          "whom"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 0,
         "explanation_vi": "Đại từ quan hệ sở hữu 'whose + danh từ (workshop)' chỉ xưởng nghề của người nghệ nhân."
       },
       {
         "question_stem": "Students should look ______ unfamiliar words in an English-English dictionary to understand their exact usage.",
         "options": [
-          "after",
-          "for",
           "up",
-          "into"
+          "into",
+          "after",
+          "for"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 0,
         "explanation_vi": "'look up (a word)' = tra cứu từ trong từ điển."
       },
       {
         "question_stem": "It was ______ an inspiring documentary about Viet Nam's heritage that our whole class watched it twice.",
         "options": [
-          "so",
           "such",
-          "very",
-          "too"
+          "too",
+          "so",
+          "very"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 0,
         "explanation_vi": "Cấu trúc 'such + a/an + adj + N + that ...' (quá ... đến nỗi mà ...)."
       },
       {
         "question_stem": "Solar panels ______ on the roofs of many public schools in Ho Chi Minh City since 2023.",
         "options": [
-          "installed",
-          "were installing",
+          "are installing",
           "have been installed",
-          "are installing"
+          "installed",
+          "were installing"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 1,
         "explanation_vi": "Dấu hiệu 'since 2023' + chủ ngữ bị động 'Solar panels' -> hiện tại hoàn thành bị động 'have been installed'."
       }
     ],
@@ -341,7 +341,7 @@
       }
     ]
   },
-  "Global Success|12|Đề Thi Tốt Nghiệp THPT 2025 — Chuẩn Bộ GD&ĐT (40 Câu / 50 Phút)": {
+  "Global Success|12|Đề Thi Tốt Nghiệp THPT 2026 — Chuẩn Bộ GD&ĐT (40 Câu / 50 Phút)": {
     "tracing_pool": [
       {
         "word": "urbanisation",
@@ -366,6 +366,12 @@
         "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
         "meaning_vi": "đa dạng sinh học",
         "image_keyword": "forest"
+      },
+      {
+        "word": "sustainable",
+        "phonetic": "/səˈsteɪ.nə.bəl/",
+        "meaning_vi": "bền vững, thân thiện môi trường",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -388,27 +394,35 @@
       {
         "q": "Arrange the sentences to make a coherent paragraph: (a) This natural insulation lowers indoor cooling costs and reduces the urban heat-island effect. | (b) By covering concrete rooftops with native plants, buildings absorb significantly less heat in summer. | (c) In addition, rooftop gardens provide peaceful green spaces for urban residents. | (d) Green roofs are gaining popularity across densely populated cities worldwide.",
         "a": "d – b – a – c"
+      },
+      {
+        "q": "take measures to",
+        "a": "carry out actions to solve a problem"
+      },
+      {
+        "q": "put off an event",
+        "a": "postpone an event to a later date"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "[Announcement Cloze] GREEN SCHOOL INITIATIVE: All students are kindly reminded to bring ______ water bottles instead of single-use plastic cups during Sports Week.",
         "options": [
-          "reusable",
+          "reusing",
           "reuse",
-          "reusably",
-          "reusing"
+          "reusable",
+          "reusably"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Trước cụm danh từ 'water bottles' cần tính từ bổ nghĩa -> 'reusable' (có thể tái sử dụng)."
       },
       {
         "question_stem": "[Announcement Cloze] The Career Orientation Seminar will take ______ in the Main Auditorium at 8:00 a.m. this Saturday.",
         "options": [
-          "part",
-          "place",
           "care",
-          "advantage"
+          "place",
+          "advantage",
+          "part"
         ],
         "correct_option_index": 1,
         "explanation_vi": "Cụm cố định 'take place' = diễn ra, được tổ chức."
@@ -416,43 +430,43 @@
       {
         "question_stem": "[Announcement Cloze] Participants ______ register online before May 20th will receive a free Career Handbook.",
         "options": [
-          "whom",
           "which",
           "who",
-          "whose"
+          "whose",
+          "whom"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 1,
         "explanation_vi": "Đại từ quan hệ 'who' làm chủ ngữ thay cho danh từ chỉ người 'Participants'."
       },
       {
         "question_stem": "[Announcement Cloze] Should you require any further details, please contact the Youth Union Office ______ email.",
         "options": [
-          "by",
           "on",
           "in",
-          "with"
+          "with",
+          "by"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Cụm cố định 'by email' = qua thư điện tử."
       },
       {
         "question_stem": "[Leaflet Cloze] PROTECTING DIGITAL PRIVACY: Avoid clicking on suspicious links sent from ______ sources.",
         "options": [
-          "unknown",
           "well-known",
+          "unknown",
           "familiar",
           "trusted"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'unknown sources' = các nguồn không rõ danh tính."
       },
       {
         "question_stem": "[Leaflet Cloze] Turn off unnecessary electrical devices; ______, your household electricity bill will rise sharply.",
         "options": [
-          "therefore",
-          "otherwise",
           "however",
-          "moreover"
+          "otherwise",
+          "moreover",
+          "therefore"
         ],
         "correct_option_index": 1,
         "explanation_vi": "'otherwise' = nếu không thì (chỉ hệ quả ngược lại nếu không thực hiện mệnh lệnh trước đó)."
@@ -460,43 +474,43 @@
       {
         "question_stem": "[Leaflet Cloze] Every citizen can make a meaningful ______ to wildlife conservation by refusing illegal wildlife products.",
         "options": [
-          "contribute",
           "contributory",
-          "contribution",
-          "contributor"
+          "contributor",
+          "contribute",
+          "contribution"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 3,
         "explanation_vi": "Cấu trúc 'make a contribution to sth' = đóng góp vào việc gì."
       },
       {
         "question_stem": "[Leaflet Cloze] Instead of throwing away old clothes, consider giving them away to ______ organisations in your neighbourhood.",
         "options": [
-          "charitable",
-          "commercial",
           "industrial",
-          "temporary"
+          "charitable",
+          "temporary",
+          "commercial"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'charitable organisations' = các tổ chức từ thiện."
       },
       {
         "question_stem": "[Contextual Grammar] Having ______ all the necessary volunteer training courses, Lan felt confident joining the international cultural festival.",
         "options": [
           "complete",
-          "completed",
           "completing",
-          "to complete"
+          "to complete",
+          "completed"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 3,
         "explanation_vi": "Phân từ hoàn thành 'Having + V3/ed (completed)' nhấn mạnh hành động đã hoàn tất trước một hành động khác trong quá khứ."
       },
       {
         "question_stem": "[Contextual Grammar] Rapid urbanisation has brought modern infrastructure to rural towns; ______, it has also placed pressure on public housing.",
         "options": [
-          "consequently",
+          "for instance",
           "nevertheless",
-          "furthermore",
-          "for instance"
+          "consequently",
+          "furthermore"
         ],
         "correct_option_index": 1,
         "explanation_vi": "'nevertheless' (tuy nhiên) nối hai mệnh đề mang ý nghĩa đối lập (lợi ích hạ tầng >< áp lực nhà ở)."
@@ -504,10 +518,10 @@
       {
         "question_stem": "[Contextual Grammar] Many universities now integrate AI literacy into their curricula ______ equip graduates for the digital economy.",
         "options": [
-          "so that",
+          "in spite of",
           "in order to",
-          "because of",
-          "in spite of"
+          "so that",
+          "because of"
         ],
         "correct_option_index": 1,
         "explanation_vi": "'in order to + V nguyên thể (equip)' = để làm gì (chỉ mục đích)."
@@ -515,43 +529,43 @@
       {
         "question_stem": "[Contextual Grammar] It is traditional festivals ______ help younger generations appreciate their ancestors' cultural values.",
         "options": [
-          "who",
-          "where",
           "that",
-          "when"
+          "when",
+          "who",
+          "where"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 0,
         "explanation_vi": "Câu chẻ nhấn mạnh chủ ngữ: 'It is + N + that + V ...'."
       },
       {
         "question_stem": "[Contextual Vocabulary] Fact-checking information from multiple reputable newspapers helps readers ______ misinformation online.",
         "options": [
-          "spot",
+          "ignore",
           "spread",
           "invent",
-          "ignore"
+          "spot"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'spot misinformation' = phát hiện, nhận diện thông tin sai lệch."
       },
       {
         "question_stem": "[Contextual Vocabulary] Switching to solar and wind power is a key step toward cutting global carbon ______.",
         "options": [
-          "emissions",
-          "collections",
           "permissions",
-          "impressions"
+          "impressions",
+          "collections",
+          "emissions"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'carbon emissions' = lượng khí thải các-bon."
       },
       {
         "question_stem": "[Contextual Vocabulary] Employers increasingly value ______ skills such as teamwork, adaptability, and critical thinking alongside academic degrees.",
         "options": [
           "transferable",
+          "replaceable",
           "disposable",
-          "predictable",
-          "replaceable"
+          "predictable"
         ],
         "correct_option_index": 0,
         "explanation_vi": "'transferable skills' = các kỹ năng mềm linh hoạt áp dụng được ở nhiều môi trường làm việc."
@@ -559,35 +573,79 @@
       {
         "question_stem": "[Contextual Grammar] Hardly ______ the museum exhibition opened when hundreds of students arrived to explore the digital heritage gallery.",
         "options": [
-          "did",
-          "was",
           "had",
-          "has"
+          "has",
+          "did",
+          "was"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 0,
         "explanation_vi": "Đảo ngữ 'Hardly + had + S + V3/ed + when + S + V2/ed' (Vừa mới ... thì ...)."
       },
       {
         "question_stem": "[Contextual Grammar] Young professionals should keep ______ new foreign languages to broaden their international career prospects.",
         "options": [
+          "learned",
           "learn",
           "to learn",
-          "learning",
-          "learned"
+          "learning"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 3,
         "explanation_vi": "'keep + V-ing' = duy trì, tiếp tục làm việc gì."
       },
       {
         "question_stem": "[Contextual Vocabulary] Preserving folk music such as *Quan Ho* and *Ca Tru* ensures that intangible cultural ______ continues to thrive.",
         "options": [
-          "heritage",
+          "commerce",
           "machinery",
           "currency",
-          "commerce"
+          "heritage"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'intangible cultural heritage' = di sản văn hóa phi vật thể."
+      },
+      {
+        "question_stem": "[Dialogue Arrangement] Mark the best order: a. Mai: I'd love to! Shall we meet at 7:30? b. Nam: Would you like to join our clean-up campaign this Sunday? c. Nam: Sounds great! See you at the park gate.",
+        "options": [
+          "a - b - c",
+          "c - b - a",
+          "b - c - a",
+          "b - a - c"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Nam mời trước (b) -> Mai đồng ý và hỏi giờ gặp (a) -> Nam chốt giờ và địa điểm (c)."
+      },
+      {
+        "question_stem": "[Dialogue Arrangement] Mark the best order: a. Teacher: That's a great idea for our STEM fair. b. Linh: We plan to build a solar-powered water filter. c. Teacher: What project is your team presenting this semester?",
+        "options": [
+          "a - c - b",
+          "c - b - a",
+          "c - a - b",
+          "b - c - a"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Giáo viên hỏi dự án (c) -> Linh trình bày kế hoạch (b) -> Giáo viên khen ngợi (a)."
+      },
+      {
+        "question_stem": "[Paragraph Arrangement] Mark the best order: a. First, turn off lights when leaving a room. b. Saving energy at home is easier than many people think. c. Finally, switch to energy-efficient LED bulbs.",
+        "options": [
+          "b - c - a",
+          "a - b - c",
+          "c - a - b",
+          "b - a - c"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu chủ đề mở đầu (b) -> ý đầu tiên First (a) -> ý kết Finally (c)."
+      },
+      {
+        "question_stem": "[Sentence Insertion] Digital libraries are transforming education in remote areas. ______, students can now read thousands of e-books anytime.",
+        "options": [
+          "As a result of this shift",
+          "Unless books disappear completely",
+          "In contrast to online learning",
+          "Despite the high cost of paper"
         ],
         "correct_option_index": 0,
-        "explanation_vi": "'intangible cultural heritage' = di sản văn hóa phi vật thể."
+        "explanation_vi": "'As a result of this shift' nối mạch nguyên nhân – kết quả hợp lý với vế sau."
       }
     ],
     "fill_pool": [
@@ -630,6 +688,16 @@
         "sentence_with_blank": "[Cloze Passage] Balancing screen time with outdoor activities improves both concentration and emotional _________.",
         "correct_word": "well-being",
         "first_letter_hint": "w"
+      },
+      {
+        "sentence_with_blank": "Students are encouraged to take ______ in community projects to build soft skills.",
+        "correct_word": "part",
+        "first_letter_hint": "p"
+      },
+      {
+        "sentence_with_blank": "The scholarship programme aims to ______ equal opportunities for rural learners.",
+        "correct_word": "provide",
+        "first_letter_hint": "p"
       }
     ],
     "scramble_pool": [
@@ -648,6 +716,14 @@
       {
         "scrambled_text": "verify / Readers / should / sources / reliable / before / sharing / news / online / .",
         "correct_sentence": "Readers should verify reliable sources before sharing news online."
+      },
+      {
+        "scrambled_text": "changes / Lifelong / learning / helps / young / people / adapt / quickly / to / technological / .",
+        "correct_sentence": "Lifelong learning helps young people adapt quickly to technological changes."
+      },
+      {
+        "scrambled_text": "of / national / identity / Protecting / cultural / heritage / strengthens / our / sense / .",
+        "correct_sentence": "Protecting cultural heritage strengthens our sense of national identity."
       }
     ],
     "reading_pool": [
@@ -681,6 +757,27 @@
             "answer": "It is a cost-effective public-health and climate resilience strategy, not a luxury."
           }
         ]
+      },
+      {
+        "passage_title": "Green Cities and Youth Action in 2026",
+        "passage_text": "Across Viet Nam in 2026, high school clubs are leading practical green initiatives to make urban neighbourhoods cleaner and cooler. Instead of relying solely on large-scale municipal projects, students organise weekend tree-planting drives, set up plastic-sorting stations on campus, and promote cycling to school. Environmental educators report that when teenagers take ownership of local sustainability projects, their families also adopt greener habits at home, such as using reusable bags and reducing food waste.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Who are leading the practical green initiatives mentioned in the passage?",
+            "answer": "High school clubs and students across Viet Nam."
+          },
+          {
+            "id": 2,
+            "question": "Name two activities students organise to make neighbourhoods cleaner.",
+            "answer": "Weekend tree-planting drives, plastic-sorting stations, or promoting cycling to school."
+          },
+          {
+            "id": 3,
+            "question": "What wider effect do these student projects have on their families?",
+            "answer": "Their families also adopt greener habits at home, like using reusable bags and reducing food waste."
+          }
+        ]
       }
     ]
   },
@@ -709,6 +806,24 @@
         "phonetic": "/ˈdɪdʒɪtl ˈlɪtərəsi/",
         "meaning_vi": "năng lực số",
         "image_keyword": "book"
+      },
+      {
+        "word": "craftsman",
+        "phonetic": "/ˈkrɑːfts.mən/",
+        "meaning_vi": "nghệ nhân thủ công lành nghề",
+        "image_keyword": "book"
+      },
+      {
+        "word": "biodiversity",
+        "phonetic": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+        "meaning_vi": "đa dạng sinh học",
+        "image_keyword": "book"
+      },
+      {
+        "word": "fluently",
+        "phonetic": "/ˈfluː.ənt.li/",
+        "meaning_vi": "trôi chảy, lưu loát",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -727,18 +842,34 @@
       {
         "q": "The craft village",
         "a": "was founded 400 years ago."
+      },
+      {
+        "q": "cut down on sugar",
+        "a": "reduce the amount of sugar you eat"
+      },
+      {
+        "q": "look forward to",
+        "a": "feel excited about something upcoming"
+      },
+      {
+        "q": "run out of time",
+        "a": "have no time left"
+      },
+      {
+        "q": "get on well with",
+        "a": "have a friendly relationship with"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Mark A, B, C, or D whose underlined part differs in pronunciation: A. watched  B. booked  C. stopped  D. played",
         "options": [
-          "played",
           "watched",
           "booked",
-          "stopped"
+          "stopped",
+          "played"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'played' /d/, các từ còn lại phát âm /t/."
       },
       {
@@ -755,24 +886,200 @@
       {
         "question_stem": "Notice on a museum door: 'NO FLASH PHOTOGRAPHY'. What does it mean?",
         "options": [
-          "Visitors must not use camera flash inside.",
           "Visitors cannot enter the museum.",
           "Photos are free at the gift shop.",
+          "Visitors must not use camera flash inside.",
           "Everyone must take photos with flash."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Biển báo cấm bật đèn flash khi chụp ảnh."
       },
       {
         "question_stem": "The artisan ___ taught us how to make conical hats is over seventy.",
         "options": [
-          "who",
-          "which",
           "whom",
-          "whose"
+          "whose",
+          "who",
+          "which"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đại từ quan hệ làm chủ ngữ chỉ người dùng 'who'."
+      },
+      {
+        "question_stem": "[Sign Reading] A sign at the school library reads 'SILENCE PLEASE — EXAMS IN PROGRESS'. What does it mean?",
+        "options": [
+          "Students must keep quiet because exams are taking place.",
+          "The library is closed for repairs all week.",
+          "Students may borrow extra books during exams.",
+          "You can discuss group projects loudly inside."
         ],
         "correct_option_index": 0,
-        "explanation_vi": "Đại từ quan hệ làm chủ ngữ chỉ người dùng 'who'."
+        "explanation_vi": "'Silence please — Exams in progress' yêu cầu giữ trật tự vì đang có kỳ thi."
+      },
+      {
+        "question_stem": "[Notice Reading] NOTICE: The English Speaking Club meets every Thursday at 4:00 PM in Room 204. All Grade 9 students are welcome!",
+        "options": [
+          "The club meets twice a day every morning.",
+          "Students must pay a fee before Thursday.",
+          "Any ninth-grader can join the club on Thursday afternoons.",
+          "Only teachers are allowed to enter Room 204."
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Thông báo mời tất cả học sinh lớp 9 tham gia vào chiều thứ Năm lúc 16:00."
+      },
+      {
+        "question_stem": "[Dialogue Arrangement] Put in order: a. Lan: Thanks! I practised speaking every evening. b. Hoa: Congratulations on winning first prize! c. Hoa: Your hard work really paid off.",
+        "options": [
+          "b - a - c",
+          "c - a - b",
+          "b - c - a",
+          "a - b - c"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hoa chúc mừng (b) -> Lan cảm ơn và chia sẻ cách luyện (a) -> Hoa khen ngợi sự chăm chỉ (c)."
+      },
+      {
+        "question_stem": "She asked me how long it ______ to travel from Ha Noi to Ha Long Bay by expressway.",
+        "options": [
+          "is taking",
+          "takes",
+          "took",
+          "will take"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Câu tường thuật với động từ dẫn quá khứ 'asked' -> lùi thì từ 'takes' thành 'took'."
+      },
+      {
+        "question_stem": "If we ______ public transport more often, air pollution in big cities will decrease significantly.",
+        "options": [
+          "had used",
+          "use",
+          "used",
+          "will use"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Câu điều kiện loại 1: If + S + V(hiện tại đơn), S + will + V."
+      },
+      {
+        "question_stem": "The harder you revise for the Grade 10 entrance exam, ______ results you will achieve.",
+        "options": [
+          "more good",
+          "the best",
+          "better than",
+          "the better"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cấu trúc so sánh kép: The + so sánh hơn ..., the + so sánh hơn ... -> 'the better'."
+      },
+      {
+        "question_stem": "Bat Trang, ______ is famous for its traditional pottery, lies on the bank of the Red River.",
+        "options": [
+          "where",
+          "which",
+          "that",
+          "who"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Mệnh đề quan hệ không xác định (có dấu phẩy) thay cho danh từ chỉ vật/địa danh làm chủ ngữ -> dùng 'which'."
+      },
+      {
+        "question_stem": "My parents wish our neighbourhood ______ more green parks for children to play in.",
+        "options": [
+          "will have",
+          "having",
+          "has",
+          "had"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Câu ước ở hiện tại: S + wish + S + V2/ed -> 'had'."
+      },
+      {
+        "question_stem": "______ it rained heavily yesterday afternoon, the charity football match continued until the end.",
+        "options": [
+          "Because",
+          "Despite",
+          "Although",
+          "However"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'Although' + mệnh đề (S + V) diễn tả sự nhượng bộ."
+      },
+      {
+        "question_stem": "Nam's mother advised him ______ a clear study timetable before the entrance examination.",
+        "options": [
+          "to make",
+          "make",
+          "made",
+          "making"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cấu trúc advise + O + to-V."
+      },
+      {
+        "question_stem": "Tourists enjoy ______ traditional silk scarves when they visit Van Phuc Village.",
+        "options": [
+          "buying",
+          "buy",
+          "bought",
+          "to buy"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Sau động từ 'enjoy' dùng V-ing."
+      },
+      {
+        "question_stem": "While my sister ______ her science presentation, the power suddenly went out.",
+        "options": [
+          "has prepared",
+          "was preparing",
+          "prepared",
+          "prepares"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Hành động đang diễn ra (quá khứ tiếp diễn) thì hành động khác xen vào (quá khứ đơn)."
+      },
+      {
+        "question_stem": "English has become a global language ______ connects millions of people in science and tourism.",
+        "options": [
+          "whom",
+          "whose",
+          "that",
+          "where"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Mệnh đề quan hệ xác định thay cho vật làm chủ ngữ -> dùng 'that' hoặc 'which'."
+      },
+      {
+        "question_stem": "To stay healthy during exam season, students should ______ fast food and sugary drinks.",
+        "options": [
+          "look forward to",
+          "cut down on",
+          "get around",
+          "come down with"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'cut down on' = cắt giảm lượng tiêu thụ."
+      },
+      {
+        "question_stem": "Lan: 'Thank you so much for lending me your English notes.' — Minh: '______'",
+        "options": [
+          "Congratulations!",
+          "What a pity!",
+          "No, I don't think so.",
+          "You're welcome! Good luck with the test."
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Đáp lại lời cảm ơn lịch sự dùng 'You're welcome!'."
+      },
+      {
+        "question_stem": "We need to find ______ when the registration deadline for the entrance exam is.",
+        "options": [
+          "off",
+          "away",
+          "out",
+          "over"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'find out' = tìm ra thông tin."
       }
     ],
     "fill_pool": [
@@ -795,6 +1102,21 @@
         "sentence_with_blank": "The more you practise speaking English, the _________ confident you become.",
         "correct_word": "more",
         "first_letter_hint": "m"
+      },
+      {
+        "sentence_with_blank": "The students were excited ______ visiting the Temple of Literature in Ha Noi.",
+        "correct_word": "about",
+        "first_letter_hint": "a"
+      },
+      {
+        "sentence_with_blank": "He suggested ______ a study group to practise English reading comprehension.",
+        "correct_word": "forming",
+        "first_letter_hint": "f"
+      },
+      {
+        "sentence_with_blank": "You should check the exam schedule carefully so ______ you will not be late.",
+        "correct_word": "that",
+        "first_letter_hint": "t"
       }
     ],
     "scramble_pool": [
@@ -805,6 +1127,22 @@
       {
         "scrambled_text": "is / Ha Long Bay / famous / for / its limestone islands / .",
         "correct_sentence": "Ha Long Bay is famous for its limestone islands."
+      },
+      {
+        "scrambled_text": "you / make / The / more / carefully / you / read / the / passage, / the / fewer / mistakes / .",
+        "correct_sentence": "The more carefully you read the passage, the fewer mistakes you make."
+      },
+      {
+        "scrambled_text": "me / if / I / enjoyed / learning / English / at / school / She / asked / .",
+        "correct_sentence": "She asked me if I enjoyed learning English at school."
+      },
+      {
+        "scrambled_text": "always / spends / thirty / minutes / reading / daily / Despite / the / busy / schedule, / Minh / .",
+        "correct_sentence": "Despite the busy schedule, Minh always spends thirty minutes reading daily."
+      },
+      {
+        "scrambled_text": "in / Viet / Nam / Phong / Nha / Cave / is / one / of / the / most / magnificent / natural / wonders / .",
+        "correct_sentence": "Phong Nha Cave is one of the most magnificent natural wonders in Viet Nam."
       }
     ],
     "reading_pool": [
@@ -821,6 +1159,27 @@
             "id": 2,
             "question": "What skills do schools help students develop for future careers?",
             "answer": "Digital literacy and teamwork."
+          }
+        ]
+      },
+      {
+        "passage_title": "Smart Revision Habits for Grade 9 Students",
+        "passage_text": "Preparing for the Grade 10 entrance exam in 2026 requires steady effort rather than last-minute cramming. Educational psychologists recommend studying in focused twenty-five-minute sessions followed by short five-minute breaks. Keeping a notebook for common grammar mistakes and new English collocations helps learners review efficiently before test day. Just as importantly, getting eight hours of sleep allows the brain to store new vocabulary in long-term memory.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "What study timing method do educational psychologists recommend?",
+            "answer": "Studying in focused twenty-five-minute sessions followed by five-minute breaks."
+          },
+          {
+            "id": 2,
+            "question": "What should learners record in their revision notebook?",
+            "answer": "Common grammar mistakes and new English collocations."
+          },
+          {
+            "id": 3,
+            "question": "Why is getting eight hours of sleep important before test day?",
+            "answer": "Because sleep allows the brain to store new vocabulary in long-term memory."
           }
         ]
       }

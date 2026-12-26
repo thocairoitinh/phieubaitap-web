@@ -1,6 +1,6 @@
 {
-  "version": "2025.2",
-  "description": "Ma trận đề thi thực tế hiện hành của Bộ GD&ĐT (GDPT 2018), Sở GD&ĐT (Tuyển sinh Lớp 10), Global Success (Lớp 3-12) và ETS TOEIC",
+  "version": "2026.1",
+  "description": "Ma trận đề thi chuẩn 2026–2027 của Bộ GD&ĐT (GDPT 2018 · Thông tư 27 · Công văn 7991), Sở GD&ĐT (Tuyển sinh Lớp 10), Global Success (Lớp 1–12)",
   "blueprints": {
     "exam_15m_global_success": {
       "title": "ĐỀ KIỂM TRA THƯỜNG XUYÊN 15 PHÚT — GLOBAL SUCCESS",
@@ -107,7 +107,7 @@
       ]
     },
     "exam_thpt_2025": {
-      "title": "KỲ THI TỐT NGHIỆP THPT FORM MỚI 2025–2026 — BỘ GD&ĐT",
+      "title": "KỲ THI TỐT NGHIỆP THPT FORM MỚI 2026 — BỘ GD&ĐT",
       "curriculum": "thpt_qg",
       "grades": [12],
       "duration_minutes": 50,

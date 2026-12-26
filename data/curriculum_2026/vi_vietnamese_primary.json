@@ -60,45 +60,45 @@
       {
         "question_stem": "Điền âm đúng vào chỗ trống: 'Chim ______ẻ hót líu lo trên cành.'",
         "options": [
-          "s",
           "x",
           "ch",
-          "tr"
+          "tr",
+          "s"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Viết đúng chính tả là 'chim sẻ' (âm s)."
       },
       {
         "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?",
         "options": [
-          "chong xáng",
-          "trong sáng",
           "trong xáng",
-          "chong sáng"
+          "chong sáng",
+          "trong sáng",
+          "chong xáng"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 2,
         "explanation_vi": "'trong sáng' viết với âm 'tr' và âm 's'."
       },
       {
         "question_stem": "Điền vào chỗ trống: 'Mặt ______ời mọc ở đằng đông.'",
         "options": [
+          "x",
           "tr",
           "ch",
-          "s",
-          "x"
+          "s"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Viết đúng chính tả là 'Mặt trời' (âm tr)."
       },
       {
         "question_stem": "Điền chữ 'c' hoặc 'k': 'Mẹ kể cho bé nghe câu chuyện ______ổ tích.'",
         "options": [
-          "c",
-          "k",
           "q",
-          "gh"
+          "gh",
+          "k",
+          "c"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Trước nguyên âm 'ô' dùng chữ 'c' (cổ tích). Chỉ dùng 'k' trước e, ê, i."
       }
     ],
@@ -238,43 +238,43 @@
       {
         "question_stem": "Điền chữ cái đúng vào chỗ trống: 'dòng ______ênh xanh mát'.",
         "options": [
+          "k",
           "c",
           "q",
-          "g",
-          "k"
+          "g"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 0,
         "explanation_vi": "Đứng trước nguyên âm 'ê' (kênh) bắt buộc phải dùng chữ 'k', không dùng 'c'."
       },
       {
         "question_stem": "Điền âm đầu đúng vào chỗ trống: 'lắng ______e cô giáo giảng bài'.",
-        "options": [
-          "ngh",
-          "ng",
-          "gh",
-          "g"
-        ],
-        "correct_option_index": 0,
-        "explanation_vi": "Đứng trước nguyên âm 'e' (nghe) bắt buộc phải viết 'ngh'."
-      },
-      {
-        "question_stem": "Điền âm đầu đúng vào chỗ trống: '______i nhớ lời thầy cô'.",
         "options": [
           "g",
           "ng",
           "ngh",
           "gh"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 2,
+        "explanation_vi": "Đứng trước nguyên âm 'e' (nghe) bắt buộc phải viết 'ngh'."
+      },
+      {
+        "question_stem": "Điền âm đầu đúng vào chỗ trống: '______i nhớ lời thầy cô'.",
+        "options": [
+          "ngh",
+          "gh",
+          "g",
+          "ng"
+        ],
+        "correct_option_index": 1,
         "explanation_vi": "Đứng trước nguyên âm 'i' (ghi) bắt buộc phải viết 'gh'."
       },
       {
         "question_stem": "Từ nào sau đây viết ĐÚNG chính tả tiếng Việt?",
         "options": [
-          "cể chuyện",
           "ngỉ hè",
+          "gế gỗ",
           "kể chuyện",
-          "gế gỗ"
+          "cể chuyện"
         ],
         "correct_option_index": 2,
         "explanation_vi": "'kể chuyện' viết đúng vì trước 'ê' dùng 'k' (các từ còn lại sai: nghỉ hè, ghế gỗ)."
@@ -282,12 +282,12 @@
       {
         "question_stem": "Điền từ thích hợp: 'Món quà ______ giá'.",
         "options": [
-          "cúi",
           "quý",
+          "cúi",
           "kí",
           "quí"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 0,
         "explanation_vi": "'quý giá' nghĩa là rất có giá trị, đáng trân trọng."
       }
     ],
@@ -423,21 +423,21 @@
       {
         "question_stem": "Dòng nào dưới đây chỉ gồm các 'Từ chỉ sự vật' (người, đồ vật, con vật, cây cối)?",
         "options": [
-          "chạy nhảy, ca hát, múa, đọc sách",
-          "xinh đẹp, chăm chỉ, hiền lành, trắng tinh",
           "học bài, cái bàn, thông minh, đi bộ",
-          "cô giáo, quyển vở, con mèo, cây bàng"
+          "chạy nhảy, ca hát, múa, đọc sách",
+          "cô giáo, quyển vở, con mèo, cây bàng",
+          "xinh đẹp, chăm chỉ, hiền lành, trắng tinh"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 2,
         "explanation_vi": "Từ chỉ sự vật dùng để gọi tên người (cô giáo), đồ vật (quyển vở), con vật (con mèo), cây cối (cây bàng)."
       },
       {
         "question_stem": "Từ nào trong câu 'Bạn Minh đang tưới hoa ngoài vườn' là từ chỉ hoạt động?",
         "options": [
-          "Bạn Minh",
+          "vườn",
           "tưới",
-          "hoa",
-          "vườn"
+          "Bạn Minh",
+          "hoa"
         ],
         "correct_option_index": 1,
         "explanation_vi": "'tưới' là từ chỉ hoạt động (việc làm của bạn Minh)."
@@ -446,9 +446,9 @@
         "question_stem": "Câu nào dưới đây được viết theo mẫu câu 'Ai là gì?'?",
         "options": [
           "Bố em là kỹ sư xây dựng.",
+          "Bố em chở em đi học mỗi sáng.",
           "Bố em đang đọc báo ở phòng khách.",
-          "Bố em rất hiền và thương con.",
-          "Bố em chở em đi học mỗi sáng."
+          "Bố em rất hiền và thương con."
         ],
         "correct_option_index": 0,
         "explanation_vi": "Mẫu câu 'Ai là gì?' có từ 'là' ở giữa dùng để giới thiệu hoặc nhận định ('Bố em là kỹ sư xây dựng.')."
@@ -456,23 +456,23 @@
       {
         "question_stem": "Trong câu 'Tre là cánh tay của người nông dân', bộ phận trả lời cho câu hỏi 'Là gì?' là:",
         "options": [
-          "là cánh tay của người nông dân",
+          "Tre là",
           "Tre",
-          "của người nông dân",
-          "Tre là"
+          "là cánh tay của người nông dân",
+          "của người nông dân"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Bộ phận đứng từ chữ 'là' trở về sau trả lời cho câu hỏi 'Là gì?'."
       },
       {
         "question_stem": "Từ nào dưới đây KHÔNG cùng nhóm với các từ còn lại?",
         "options": [
-          "bút mực",
-          "cặp sách",
           "bảng đen",
-          "quét nhà"
+          "quét nhà",
+          "bút mực",
+          "cặp sách"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 1,
         "explanation_vi": "'quét nhà' là từ chỉ hoạt động, còn 'bút mực, cặp sách, bảng đen' là từ chỉ đồ vật."
       }
     ],
@@ -609,9 +609,9 @@
         "question_stem": "Điền chữ 'l' hoặc 'n' thích hợp vào chỗ trống: 'Hạt gạo ______àng ta / Có vị phù sa'.",
         "options": [
           "l",
-          "n",
           "r",
-          "d"
+          "d",
+          "n"
         ],
         "correct_option_index": 0,
         "explanation_vi": "'Hạt gạo làng ta' (làng xóm viết bằng chữ 'l')."
@@ -619,45 +619,45 @@
       {
         "question_stem": "Chọn cặp từ viết ĐÚNG chính tả để điền vào câu: 'Cơn ______ó thổi làm cánh ______iều bay cao'.",
         "options": [
-          "gió - diều",
           "dó - giều",
           "ró - diều",
+          "gió - diều",
           "gió - riều"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "'cơn gió' viết bằng 'gi', 'cánh diều' viết bằng 'd'."
       },
       {
         "question_stem": "Câu nào dưới đây được viết theo mẫu câu 'Ai làm gì?'?",
         "options": [
-          "Đàn cò trắng sải cánh bay qua cánh đồng.",
-          "Cánh đồng quê em rộng mênh mông.",
           "Đàn cò trắng là bạn của nhà nông.",
-          "Bầu trời mùa thu xanh ngắt một màu."
+          "Bầu trời mùa thu xanh ngắt một màu.",
+          "Đàn cò trắng sải cánh bay qua cánh đồng.",
+          "Cánh đồng quê em rộng mênh mông."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Câu 'Đàn cò trắng sải cánh bay qua cánh đồng' kể về hoạt động bay của đàn cò (Ai làm gì?)."
       },
       {
         "question_stem": "Tìm từ viết SAI chính tả trong các từ sau:",
         "options": [
-          "nưu niệm",
-          "lưu luyến",
           "nắng nóng",
-          "lung linh"
+          "nưu niệm",
+          "lung linh",
+          "lưu luyến"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'nưu niệm' viết sai, viết đúng phải là 'lưu niệm'."
       },
       {
         "question_stem": "Điền 'r', 'd' hoặc 'gi' vào chỗ trống: 'Tiếng chim hót ______íu ______ít trong vòm lá'.",
         "options": [
           "d - d",
+          "r - r",
           "gi - gi",
-          "r - d",
-          "r - r"
+          "r - d"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 1,
         "explanation_vi": "Từ láy 'ríu rít' viết bằng âm đầu 'r'."
       }
     ],
@@ -793,12 +793,12 @@
       {
         "question_stem": "Dòng nào dưới đây chỉ gồm các 'Từ chỉ đặc điểm' (màu sắc, hình dáng, tính chất)?",
         "options": [
-          "xanh ngắt, tròn xoe, chăm chỉ, cao vút",
-          "bầu trời, mặt biển, học sinh, ngọn núi",
           "bay lượn, học tập, ca hát, chạy bộ",
-          "quyển sách, thông minh, viết bài, cái thước"
+          "quyển sách, thông minh, viết bài, cái thước",
+          "xanh ngắt, tròn xoe, chăm chỉ, cao vút",
+          "bầu trời, mặt biển, học sinh, ngọn núi"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "'xanh ngắt, tròn xoe, chăm chỉ, cao vút' đều là các từ miêu tả đặc điểm của sự vật."
       },
       {
@@ -815,12 +815,12 @@
       {
         "question_stem": "Cuối câu cảm (dùng để bộc lộ cảm xúc khen ngợi, ngạc nhiên) ta phải đặt dấu câu gì?",
         "options": [
-          "Dấu chấm hỏi (?)",
-          "Dấu phẩy (,)",
           "Dấu chấm than (!)",
-          "Dấu hai chấm (:)"
+          "Dấu phẩy (,)",
+          "Dấu hai chấm (:)",
+          "Dấu chấm hỏi (?)"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 0,
         "explanation_vi": "Cuối câu cảm và câu khiến luôn đặt dấu chấm than (!)."
       },
       {
@@ -839,10 +839,10 @@
         "options": [
           "1 từ (tròn xoe)",
           "3 từ (đôi mắt, tròn xoe, xanh biếc)",
-          "4 từ",
-          "2 từ (tròn xoe, xanh biếc)"
+          "2 từ (tròn xoe, xanh biếc)",
+          "4 từ"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 2,
         "explanation_vi": "Có 2 từ chỉ đặc điểm hình dáng và màu sắc là 'tròn xoe' và 'xanh biếc'."
       }
     ],
@@ -978,23 +978,23 @@
       {
         "question_stem": "Trong câu thơ 'Mặt trời xuống biển như hòn lửa', sự vật nào được so sánh với sự vật nào?",
         "options": [
-          "Mặt trời được so sánh với hòn lửa",
+          "Không có hình ảnh so sánh",
           "Biển được so sánh với hòn lửa",
-          "Mặt trời được so sánh với biển",
-          "Không có hình ảnh so sánh"
+          "Mặt trời được so sánh với hòn lửa",
+          "Mặt trời được so sánh với biển"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Sự vật 1 là 'Mặt trời', từ so sánh là 'như', sự vật 2 là 'hòn lửa'."
       },
       {
         "question_stem": "Câu văn 'Ông mặt trời thức dậy, vén màn mây nhìn xuống cánh đồng' đã sử dụng biện pháp nghệ thuật gì?",
         "options": [
-          "So sánh ngang bằng",
-          "Nhân hóa",
           "So sánh hơn kém",
-          "Liệt kê"
+          "Liệt kê",
+          "Nhân hóa",
+          "So sánh ngang bằng"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 2,
         "explanation_vi": "Gọi mặt trời bằng 'Ông' và dùng các từ chỉ hoạt động của người ('thức dậy, vén màn, nhìn xuống') là phép Nhân hóa."
       },
       {
@@ -1011,9 +1011,9 @@
       {
         "question_stem": "Trong câu 'Tiếng suối chảy róc rách như tiếng đàn cầm', đây là kiểu so sánh gì?",
         "options": [
+          "So sánh con người với thiên nhiên",
           "So sánh sự vật với sự vật",
           "So sánh hoạt động với hoạt động",
-          "So sánh con người với thiên nhiên",
           "So sánh âm thanh với âm thanh"
         ],
         "correct_option_index": 3,
@@ -1022,10 +1022,10 @@
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả trong các từ sau (phân biệt iê / yê / ia)?",
         "options": [
-          "chim iểng",
-          "chim yểng",
           "kỉ nịm",
-          "buổi chìu tà"
+          "chim yểng",
+          "buổi chìu tà",
+          "chim iểng"
         ],
         "correct_option_index": 1,
         "explanation_vi": "Khi không có âm đầu đứng trước, nguyên âm đôi phải viết là 'yê' ('chim yểng', 'yêu thương')."
@@ -1157,10 +1157,10 @@
       {
         "question_stem": "Cách viết tên địa lý Việt Nam nào sau đây là ĐÚNG quy tắc viết hoa danh từ riêng?",
         "options": [
+          "thành phố đà lạt, tỉnh lâm đồng",
           "Thành Phố Đà Lạt, Tỉnh Lâm Đồng",
-          "thành phố Đà lạt, tỉnh Lâm đồng",
           "thành phố Đà Lạt, tỉnh Lâm Đồng",
-          "thành phố đà lạt, tỉnh lâm đồng"
+          "thành phố Đà lạt, tỉnh Lâm đồng"
         ],
         "correct_option_index": 2,
         "explanation_vi": "Danh từ chung ('thành phố, tỉnh') không viết hoa; danh từ riêng ('Đà Lạt, Lâm Đồng') phải viết hoa tất cả các chữ cái đầu của mỗi tiếng."
@@ -1168,21 +1168,21 @@
       {
         "question_stem": "Trong câu 'Những chú chim én đang chao liệng trên bầu trời mùa xuân', bộ phận Chủ ngữ là:",
         "options": [
-          "Những chú chim én đang",
           "đang chao liệng",
-          "Những chú chim én",
-          "trên bầu trời mùa xuân"
+          "trên bầu trời mùa xuân",
+          "Những chú chim én đang",
+          "Những chú chim én"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 3,
         "explanation_vi": "'Những chú chim én' là chủ thể thực hiện hành động (trả lời câu hỏi 'Con gì?'), đóng vai trò Chủ ngữ."
       },
       {
         "question_stem": "Từ 'ước mơ' trong câu nào dưới đây là DANH TỪ?",
         "options": [
-          "Em ước mơ trở thành phi hành gia.",
-          "Những ước mơ của em rất đẹp đẽ.",
           "Chúng em luôn ước mơ về tương lai.",
-          "Bạn Nam đang ước mơ điều gì đó."
+          "Những ước mơ của em rất đẹp đẽ.",
+          "Bạn Nam đang ước mơ điều gì đó.",
+          "Em ước mơ trở thành phi hành gia."
         ],
         "correct_option_index": 1,
         "explanation_vi": "Khi đứng sau lượng từ 'Những' ('Những ước mơ của em'), từ 'ước mơ' đã chuyển thành Danh từ chỉ khái niệm."
@@ -1190,23 +1190,23 @@
       {
         "question_stem": "Xác định Trạng ngữ trong câu: 'Trên những cành cây cao, đàn chim họa mi cất tiếng hót véo von.'",
         "options": [
-          "đàn chim họa mi",
-          "cất tiếng hót véo von",
           "những cành cây cao",
-          "Trên những cành cây cao"
+          "đàn chim họa mi",
+          "Trên những cành cây cao",
+          "cất tiếng hót véo von"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 2,
         "explanation_vi": "'Trên những cành cây cao' đứng đầu câu, ngăn cách với Chủ - Vị bằng dấu phẩy, là Trạng ngữ chỉ nơi chốn."
       },
       {
         "question_stem": "Dòng nào dưới đây chỉ gồm các TÍNH TỪ?",
         "options": [
-          "bầu trời, dòng sông, ngọn núi, cánh đồng",
           "ca hát, nhảy múa, suy nghĩ, mong đợi",
           "mênh mông, chót vót, vàng tươi, dũng cảm",
-          "cơn mưa, buổi sáng, thời gian, kỷ niệm"
+          "cơn mưa, buổi sáng, thời gian, kỷ niệm",
+          "bầu trời, dòng sông, ngọn núi, cánh đồng"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 1,
         "explanation_vi": "Tất cả các từ 'mênh mông, chót vót, vàng tươi, dũng cảm' đều chỉ đặc điểm, kích thước, màu sắc, phẩm chất (Tính từ)."
       }
     ],
@@ -1342,56 +1342,56 @@
       {
         "question_stem": "Thành ngữ nào dưới đây nói về lòng dũng cảm, không chùn bước trước gian nguy?",
         "options": [
+          "Đứng núi này trông núi nọ",
           "Vào sinh ra tử",
           "Chân yếu tay mềm",
-          "Cưỡi ngựa xem hoa",
-          "Đứng núi này trông núi nọ"
+          "Cưỡi ngựa xem hoa"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'Vào sinh ra tử' (và 'Gan vàng dạ sắt') ca ngợi lòng dũng cảm vượt qua hiểm nguy."
       },
       {
         "question_stem": "Câu 'Chúng mình hãy cùng nhau giữ gìn vệ sinh lớp học thật sạch sẽ nhé!' thuộc kiểu câu gì?",
         "options": [
-          "Câu hỏi (câu nghi vấn)",
-          "Câu kể (câu trần thuật)",
           "Câu khiến (câu cầu khiến)",
-          "Câu cảm (câu cảm thán)"
+          "Câu cảm (câu cảm thán)",
+          "Câu hỏi (câu nghi vấn)",
+          "Câu kể (câu trần thuật)"
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 0,
         "explanation_vi": "Câu có từ cầu khiến 'hãy ... nhé!' dùng để đề nghị, kêu gọi bạn bè cùng làm nên là Câu khiến."
       },
       {
         "question_stem": "Điền dấu hỏi hoặc dấu ngã đúng chính tả: 'Các chiến sĩ biên phòng ______ng cảm bảo vệ biên cương Tổ quốc.'",
         "options": [
-          "dũng (dấu ngã)",
-          "dủng (dấu hỏi)",
           "giũng (dấu ngã)",
-          "rũng (dấu ngã)"
+          "rũng (dấu ngã)",
+          "dủng (dấu hỏi)",
+          "dũng (dấu ngã)"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Từ Hán Việt 'dũng cảm' viết với âm 'd' và thanh ngã ('dũng')."
       },
       {
         "question_stem": "Tục ngữ nào khuyên chúng ta phải biết ơn những người đã dạy dỗ mình nên người?",
         "options": [
-          "Tấc đất tấc vàng.",
-          "Tay làm hàm nhai, tay quai miệng trễ.",
           "Không thầy đố mày làm nên.",
-          "Chuồn chuồn bay thấp thì mưa."
+          "Tay làm hàm nhai, tay quai miệng trễ.",
+          "Chuồn chuồn bay thấp thì mưa.",
+          "Tấc đất tấc vàng."
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 0,
         "explanation_vi": "'Không thầy đố mày làm nên' khuyên học trò khắc ghi công ơn thầy cô giáo."
       },
       {
         "question_stem": "Chuyển câu kể 'Phong cảnh Đà Lạt rất đẹp.' thành câu cảm đúng nhất là:",
         "options": [
-          "Phong cảnh Đà Lạt có đẹp không?",
-          "Bạn hãy đến thăm Đà Lạt đi!",
           "Đà Lạt là một thành phố trên cao nguyên.",
-          "Chao ôi, phong cảnh Đà Lạt đẹp biết bao!"
+          "Phong cảnh Đà Lạt có đẹp không?",
+          "Chao ôi, phong cảnh Đà Lạt đẹp biết bao!",
+          "Bạn hãy đến thăm Đà Lạt đi!"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 2,
         "explanation_vi": "Thêm từ cảm thán 'Chao ôi... biết bao!' và dấu chấm than (!) tạo thành câu cảm."
       }
     ],
@@ -1527,21 +1527,21 @@
       {
         "question_stem": "Trong các câu sau, từ 'chân' ở câu nào được dùng với NGHĨA GỐC?",
         "options": [
+          "Chân mây ửng hồng khi bình minh lên.",
           "Chân bàn học bằng gỗ lim rất chắc chắn.",
           "Bé chạy nhảy suốt buổi nên rất mỏi chân.",
-          "Đàn bò đang thong thả gặm cỏ dưới chân đồi.",
-          "Chân mây ửng hồng khi bình minh lên."
+          "Đàn bò đang thong thả gặm cỏ dưới chân đồi."
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 2,
         "explanation_vi": "Nghĩa gốc của từ 'chân' là bộ phận dưới cùng của cơ thể người/động vật dùng để đi, đứng ('mỏi chân'). Các câu còn lại là nghĩa chuyển."
       },
       {
         "question_stem": "Hai từ 'đậu' trong câu 'Con chim sẻ đậu trên cành cây trước nhà bác bán đậu phụ' là hiện tượng từ vựng gì?",
         "options": [
           "Từ đồng âm",
-          "Từ đa nghĩa",
           "Từ đồng nghĩa",
-          "Từ trái nghĩa"
+          "Từ trái nghĩa",
+          "Từ đa nghĩa"
         ],
         "correct_option_index": 0,
         "explanation_vi": "'đậu' (động từ đỗ xuống) và 'đậu phụ' (danh từ cây/hạt họ đậu) hoàn toàn không liên quan về nghĩa, chỉ trùng âm đọc nên là Từ đồng âm."
@@ -1550,33 +1550,33 @@
         "question_stem": "Dòng nào dưới đây gồm các từ ĐỒNG NGHĨA với từ 'hòa bình'?",
         "options": [
           "chiến tranh, xung đột, loạn lạc",
-          "thái bình, thanh bình, yên bình",
           "hiền hòa, dịu dàng, êm ái",
-          "hạnh phúc, sung sướng, vui vẻ"
+          "hạnh phúc, sung sướng, vui vẻ",
+          "thái bình, thanh bình, yên bình"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 3,
         "explanation_vi": "'thái bình, thanh bình, yên bình' đều đồng nghĩa với 'hòa bình' (trạng thái không có chiến tranh)."
       },
       {
         "question_stem": "Điền cặp quan hệ từ thích hợp vào câu: '______ trời mưa rất to ______ bạn Nam vẫn đến lớp đúng giờ.'",
         "options": [
           "Vì ... nên ...",
-          "Nếu ... thì ...",
           "Mặc dù ... nhưng ...",
+          "Nếu ... thì ...",
           "Hễ ... thì ..."
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 1,
         "explanation_vi": "Hai vế câu có ý nghĩa tương phản nhau (mưa to >< vẫn đi học đúng giờ) nên dùng cặp quan hệ từ 'Mặc dù ... nhưng ...'."
       },
       {
         "question_stem": "Tìm cặp từ TRÁI NGHĨA có trong câu tục ngữ: 'Chết trong còn hơn sống đục.'",
         "options": [
-          "chết >< trong ; sống >< đục",
-          "còn >< hơn ; trong >< sống",
           "chết >< đục ; sống >< trong",
-          "chết >< sống ; trong >< đục"
+          "chết >< trong ; sống >< đục",
+          "chết >< sống ; trong >< đục",
+          "còn >< hơn ; trong >< sống"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 2,
         "explanation_vi": "Câu tục ngữ sử dụng 2 cặp từ trái nghĩa đối xứng nhau: 'chết >< sống' và 'trong >< đục'."
       }
     ],
@@ -1708,21 +1708,21 @@
         "options": [
           "Buổi sáng mùa thu, mặt trời từ từ nhô lên sau rặng tre làng.",
           "Những giọt sương đêm còn đọng long lanh trên các phiến lá xanh.",
-          "Trên cánh đồng lúa chín vàng, các bác nông dân đang gặt lúa.",
-          "Mặt trời vừa nhô lên, sương mù đã tan dần trên đỉnh núi."
+          "Mặt trời vừa nhô lên, sương mù đã tan dần trên đỉnh núi.",
+          "Trên cánh đồng lúa chín vàng, các bác nông dân đang gặt lúa."
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 2,
         "explanation_vi": "Câu 'Mặt trời vừa nhô lên, sương mù đã tan dần trên đỉnh núi.' có 2 cụm Chủ - Vị độc lập: Vế 1 ('Mặt trời / vừa nhô lên'), Vế 2 ('sương mù / đã tan dần trên đỉnh núi'). Các câu còn lại chỉ có Trạng ngữ + 1 cụm Chủ - Vị (câu đơn)."
       },
       {
         "question_stem": "Hai câu văn: 'Hưng Đạo Vương Trần Quốc Tuấn là vị tướng tài ba của dân tộc. Ông đã lãnh đạo quân dân nhà Trần ba lần đánh tan quân Nguyên - Mông.' liên kết với nhau bằng cách nào?",
         "options": [
-          "Phép thế (dùng đại từ 'Ông' thay cho 'Hưng Đạo Vương Trần Quốc Tuấn')",
           "Phép lặp từ ngữ",
           "Phép nối bằng quan hệ từ",
-          "Không có phép liên kết"
+          "Không có phép liên kết",
+          "Phép thế (dùng đại từ 'Ông' thay cho 'Hưng Đạo Vương Trần Quốc Tuấn')"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Câu thứ hai dùng đại từ 'Ông' để thay thế cho cụm danh từ riêng ở câu thứ nhất -> Phép thế."
       },
       {
@@ -1739,12 +1739,12 @@
       {
         "question_stem": "Trong câu: 'Bác Hồ căn dặn thiếu nhi: \"Non sông Việt Nam có trở nên tươi đẹp hay không...\"', dấu ngoặc kép có tác dụng gì?",
         "options": [
-          "Đánh dấu tên một tác phẩm văn học",
           "Đánh dấu từ ngữ được dùng với ý nghĩa mỉa mai",
           "Đánh dấu bộ phận chú thích trong câu",
-          "Đánh dấu lời nói trực tiếp của Bác Hồ"
+          "Đánh dấu lời nói trực tiếp của Bác Hồ",
+          "Đánh dấu tên một tác phẩm văn học"
         ],
-        "correct_option_index": 3,
+        "correct_option_index": 2,
         "explanation_vi": "Đi sau dấu hai chấm, dấu ngoặc kép dùng để dẫn lại nguyên văn lời nói trực tiếp của nhân vật."
       },
       {
@@ -1875,23 +1875,23 @@
       {
         "question_stem": "Dòng nào dưới đây gồm các từ đồng nghĩa với từ 'hòa bình'?",
         "options": [
-          "thái bình, thanh bình, yên bình",
           "hiền hòa, dịu dàng, nết na",
           "nhộn nhịp, tấp nập, đông đúc",
-          "kiên cường, bất khuất, dũng cảm"
+          "kiên cường, bất khuất, dũng cảm",
+          "thái bình, thanh bình, yên bình"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'thái bình, thanh bình, yên bình' đều cùng chỉ trạng thái đất nước yên ổn, không có chiến tranh."
       },
       {
         "question_stem": "Trong câu 'Mùa xuân đã về trên những cánh đồng lúa chín vàng ươm', từ 'chín' được dùng theo nghĩa nào?",
         "options": [
+          "Từ đồng âm khác nghĩa hoàn toàn",
           "Nghĩa gốc (quả/hạt phát triển đến mức thu hoạch được)",
           "Nghĩa chuyển chỉ suy nghĩ kỹ lưỡng",
-          "Nghĩa chuyển chỉ sự ngượng ngùng (đỏ chín mặt)",
-          "Từ đồng âm khác nghĩa hoàn toàn"
+          "Nghĩa chuyển chỉ sự ngượng ngùng (đỏ chín mặt)"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'lúa chín' mang nghĩa gốc: hạt lúa đã già, chuyển màu vàng đến độ thu hoạch."
       },
       {
@@ -1899,63 +1899,63 @@
         "options": [
           "Vì ... nên ...",
           "Nếu ... thì ...",
-          "Tuy ... nhưng ...",
-          "Chẳng những ... mà còn ..."
+          "Chẳng những ... mà còn ...",
+          "Tuy ... nhưng ..."
         ],
-        "correct_option_index": 2,
+        "correct_option_index": 3,
         "explanation_vi": "Hai vế câu có quan hệ tương phản -> dùng cặp kết từ 'Tuy ... nhưng ...'."
       },
       {
         "question_stem": "Trong câu 'Dòng sông Hồng như một dải lụa đào vắt ngang cánh đồng xanh mướt', tác giả đã sử dụng biện pháp tu từ nào?",
         "options": [
+          "Nói quá",
           "Nhân hóa",
-          "So sánh",
           "Điệp từ, điệp ngữ",
-          "Nói quá"
+          "So sánh"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 3,
         "explanation_vi": "Hình ảnh 'Dòng sông Hồng' được đối chiếu với 'một dải lụa đào' qua từ so sánh 'như'."
       },
       {
         "question_stem": "Từ 'mắt' trong trường hợp nào dưới đây được dùng với nghĩa gốc?",
         "options": [
+          "Cành bưởi đang nhú những mắt lá non.",
           "Quả na mở mắt thơm lừng.",
           "Đôi mắt của bé tròn xoe và đen láy.",
-          "Những mắt lưới đan rất đều tay.",
-          "Cành bưởi đang nhú những mắt lá non."
+          "Những mắt lưới đan rất đều tay."
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 2,
         "explanation_vi": "'Đôi mắt của bé' chỉ cơ quan thị giác của người/động vật -> nghĩa gốc."
       },
       {
         "question_stem": "Chủ ngữ trong câu 'Dưới ánh trăng vàng dịu, lũy tre làng rì rào kể chuyện ngàn xưa.' là bộ phận nào?",
         "options": [
-          "Dưới ánh trăng vàng dịu",
-          "lũy tre làng",
           "lũy tre làng rì rào",
-          "ánh trăng vàng dịu"
+          "ánh trăng vàng dịu",
+          "lũy tre làng",
+          "Dưới ánh trăng vàng dịu"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 2,
         "explanation_vi": "'Dưới ánh trăng vàng dịu' là trạng ngữ; 'lũy tre làng' là chủ ngữ; 'rì rào kể chuyện ngàn xưa' là vị ngữ."
       },
       {
         "question_stem": "Hai câu văn: 'Bác Hồ rất yêu thương thiếu nhi. Người luôn dành cho các cháu tình cảm ấm áp nhất.' liên kết với nhau bằng phép nào?",
         "options": [
           "Phép lặp từ ngữ",
-          "Phép thế (dùng đại từ 'Người' thay cho 'Bác Hồ')",
           "Phép nối bằng kết từ",
+          "Phép thế (dùng đại từ 'Người' thay cho 'Bác Hồ')",
           "Không dùng phép liên kết nào"
         ],
-        "correct_option_index": 1,
+        "correct_option_index": 2,
         "explanation_vi": "Từ 'Người' ở câu thứ hai thay thế cho 'Bác Hồ' ở câu thứ nhất -> phép thế."
       },
       {
         "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả tiếng Việt?",
         "options": [
           "giành giật (tranh giành)",
+          "giành rật",
           "dành dật",
-          "rành giật",
-          "giành rật"
+          "rành giật"
         ],
         "correct_option_index": 0,
         "explanation_vi": "'giành giật' (đều viết với 'gi'); lưu ý phân biệt với 'để dành' (viết với 'd') và 'rành mạch' (viết với 'r')."
@@ -1963,21 +1963,21 @@
       {
         "question_stem": "Câu nào dưới đây là câu ghép có các vế câu nối trực tiếp (không dùng kết từ)?",
         "options": [
+          "Những chú chim sâu nhảy nhót và ca hát trên vòm lá xanh.",
           "Mặt trời vừa nhô lên, sương mù đã tan dần trên sườn núi.",
           "Vì em chăm đọc sách nên vốn từ của em ngày càng phong phú.",
-          "Trên cánh đồng làng, các bác nông dân đang gặt lúa.",
-          "Những chú chim sâu nhảy nhót và ca hát trên vòm lá xanh."
+          "Trên cánh đồng làng, các bác nông dân đang gặt lúa."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Câu có 2 cụm C-V ('Mặt trời / vừa nhô lên', 'sương mù / đã tan dần...') ngăn cách trực tiếp bằng dấu phẩy."
       },
       {
         "question_stem": "Thành ngữ nào dưới đây ca ngợi tinh thần đoàn kết, gắn bó vượt qua gian khó?",
         "options": [
           "Kề vai sát cánh",
-          "Đứng núi này trông núi nọ",
           "Nước đổ đầu vịt",
-          "Cưỡi ngựa xem hoa"
+          "Cưỡi ngựa xem hoa",
+          "Đứng núi này trông núi nọ"
         ],
         "correct_option_index": 0,
         "explanation_vi": "'Kề vai sát cánh' chỉ sự đồng lòng, sát cánh bên nhau cùng vượt khó khăn."
@@ -1985,12 +1985,12 @@
       {
         "question_stem": "Cách viết hoa tên cơ quan, tổ chức nào dưới đây ĐÚNG quy chuẩn chính tả?",
         "options": [
-          "Trường Tiểu học Chu Văn An",
           "Trường tiểu Học Chu văn An",
           "trường Tiểu Học chu Văn an",
-          "Trường Tiểu Học Chu văn an"
+          "Trường Tiểu Học Chu văn an",
+          "Trường Tiểu học Chu Văn An"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Viết hoa chữ cái đầu của các từ/cụm từ chỉ loại hình ('Trường', 'Tiểu học') và tên riêng ('Chu Văn An')."
       },
       {
@@ -2137,56 +2137,56 @@
       {
         "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?",
         "options": [
-          "chia sẻ",
-          "chia xẻ",
           "tria sẻ",
-          "chia sẽ"
+          "chia sẽ",
+          "chia xẻ",
+          "chia sẻ"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Viết đúng chính tả là 'chia sẻ' (s và thanh hỏi)."
       },
       {
         "question_stem": "Trong câu 'Trẻ em như búp trên cành', hai sự vật nào được so sánh với nhau?",
         "options": [
-          "Trẻ em và búp trên cành",
+          "Trẻ em và bông hoa",
           "Trẻ em và cành cây",
           "Búp và cành",
-          "Trẻ em và bông hoa"
+          "Trẻ em và búp trên cành"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Từ so sánh 'như' nối 'trẻ em' với 'búp trên cành'."
       },
       {
         "question_stem": "Câu nào dưới đây là câu cảm (bộc lộ cảm xúc)?",
         "options": [
-          "Bông hoa hướng dương này đẹp quá!",
-          "Bạn đi học lúc mấy giờ?",
           "Hãy giữ gìn vệ sinh lớp học.",
-          "Hôm nay trời nắng nhẹ."
+          "Bông hoa hướng dương này đẹp quá!",
+          "Hôm nay trời nắng nhẹ.",
+          "Bạn đi học lúc mấy giờ?"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Câu có từ cảm thán 'quá' và kết thúc bằng dấu chấm than (!)."
       },
       {
         "question_stem": "Từ nào cùng nghĩa với từ 'chăm chỉ'?",
         "options": [
+          "vội vàng",
           "siêng năng",
           "lười biếng",
-          "nhút nhát",
-          "vội vàng"
+          "nhút nhát"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Siêng năng và chăm chỉ là hai từ có nghĩa giống nhau (đồng nghĩa)."
       },
       {
         "question_stem": "Nhóm từ nào gồm toàn từ chỉ sự vật?",
         "options": [
+          "học tập, giảng bài, phấn trắng",
           "bàn ghế, quyển vở, cây bàng",
           "chạy bộ, viết bài, xanh tươi",
-          "cao lớn, ngoan ngoãn, bông hoa",
-          "học tập, giảng bài, phấn trắng"
+          "cao lớn, ngoan ngoãn, bông hoa"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Bàn ghế, quyển vở, cây bàng đều là danh từ chỉ sự vật."
       }
     ],
@@ -2305,45 +2305,45 @@
       {
         "question_stem": "Trong các từ in đậm sau, từ 'chân' nào được dùng theo NGHĨA GỐC?",
         "options": [
-          "Bé tập đi bằng đôi chân nhỏ xíu.",
           "Chân bàn gỗ rất chắc chắn.",
+          "Bé tập đi bằng đôi chân nhỏ xíu.",
           "Đứng dưới chân núi nhìn lên thật hùng vĩ.",
           "Chân trời phía đông ửng hồng."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Nghĩa gốc của 'chân' là bộ phận dưới cùng của cơ thể người/động vật dùng để đi đứng."
       },
       {
         "question_stem": "Điền cặp kết từ thích hợp: '______ trời nắng gắt ______ các cô chú nông dân vẫn miệt mài gặt lúa.'",
         "options": [
-          "Tuy ... nhưng ...",
+          "Hễ ... thì ...",
           "Vì ... nên ...",
           "Nếu ... thì ...",
-          "Hễ ... thì ..."
+          "Tuy ... nhưng ..."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Hai vế có nghĩa tương phản nên dùng 'Tuy ... nhưng ...'."
       },
       {
         "question_stem": "Chủ ngữ trong câu 'Hương hoa sữa mùa thu thoang thoảng khắp con phố nhỏ.' là bộ phận nào?",
         "options": [
-          "Hương hoa sữa mùa thu",
+          "mùa thu",
           "thoang thoảng khắp con phố nhỏ",
           "con phố nhỏ",
-          "mùa thu"
+          "Hương hoa sữa mùa thu"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Hỏi 'Cái gì thoang thoảng khắp con phố nhỏ?' -> 'Hương hoa sữa mùa thu'."
       },
       {
         "question_stem": "Từ nào dưới đây là đại từ xưng hô?",
         "options": [
+          "xinh đẹp",
           "chúng tôi",
           "ngôi trường",
-          "học hành",
-          "xinh đẹp"
+          "học hành"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'Chúng tôi' dùng để tự xưng trong giao tiếp."
       }
     ],
@@ -2423,6 +2423,18 @@
         "phonetic": "",
         "meaning_vi": "Đầu câu viết hoa, cuối câu có dấu chấm",
         "image_keyword": "book"
+      },
+      {
+        "word": "Luật c / k",
+        "phonetic": "",
+        "meaning_vi": "k đi với e, ê, i; c đi với a, o, ô, ơ, u, ư",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Dấu hỏi (?)",
+        "phonetic": "",
+        "meaning_vi": "Đặt trên nguyên âm chính như tiếng 'cỏ', 'thỏ'",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -2441,6 +2453,14 @@
       {
         "q": "hoa cúc",
         "a": "màu vàng tươi"
+      },
+      {
+        "q": "Âm k ghép với",
+        "a": "kẻ, kể, kì"
+      },
+      {
+        "q": "Âm c ghép với",
+        "a": "ca, cò, cô"
       }
     ],
     "mcq_pool": [
@@ -2448,9 +2468,9 @@
         "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?",
         "options": [
           "con mèo",
+          "con meo",
           "con mèu",
-          "kon mèo",
-          "con meo"
+          "kon mèo"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Viết đúng là 'con mèo'."
@@ -2458,21 +2478,21 @@
       {
         "question_stem": "Trong câu 'Bé đi học', tiếng nào có âm đầu là 'h'?",
         "options": [
-          "học",
-          "bé",
           "đi",
-          "không có"
+          "học",
+          "không có",
+          "bé"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Tiếng 'học' có âm đầu h."
       },
       {
         "question_stem": "Điền c hay k vào chỗ chấm: '...on ...iến'?",
         "options": [
           "con kiến",
-          "kon ciến",
           "con ciến",
-          "kon kiến"
+          "kon kiến",
+          "kon ciến"
         ],
         "correct_option_index": 0,
         "explanation_vi": "k đứng trước i, e, ê; c đứng trước o, ô, ơ."
@@ -2480,35 +2500,79 @@
       {
         "question_stem": "Từ nào chỉ con vật?",
         "options": [
-          "gà trống",
+          "hoa hồng",
           "cái bàn",
           "quyển vở",
-          "hoa hồng"
+          "gà trống"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Gà trống là con vật."
       },
       {
         "question_stem": "Tiếng 'bàn' có thanh gì?",
         "options": [
-          "Thanh huyền",
           "Thanh sắc",
+          "Thanh huyền",
           "Thanh hỏi",
           "Thanh ngã"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Tiếng 'bàn' mang dấu huyền."
       },
       {
         "question_stem": "Từ nào chỉ đồ dùng học tập?",
         "options": [
-          "bút chì",
+          "đám mây",
           "quả cam",
           "con cá",
-          "đám mây"
+          "bút chì"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Bút chì là đồ dùng học tập."
+      },
+      {
+        "question_stem": "Trong các từ sau, từ nào viết ĐÚNG chính tả?",
+        "options": [
+          "con ciến",
+          "cái céo",
+          "con kiến",
+          "kả nhà"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Âm k đứng trước i, e, ê -> 'con kiến'."
+      },
+      {
+        "question_stem": "Tiếng nào dưới đây có chứa vần 'an'?",
+        "options": [
+          "quả cam",
+          "cái nón",
+          "con ong",
+          "bàn học"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Tiếng 'bàn' chứa vần an."
+      },
+      {
+        "question_stem": "Tiếng 'chú thỏ' mang các dấu thanh nào?",
+        "options": [
+          "Dấu huyền và dấu ngã",
+          "Dấu nặng và dấu sắc",
+          "Dấu sắc và dấu hỏi",
+          "Không dấu và dấu hỏi"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'chú' (sắc), 'thỏ' (hỏi)."
+      },
+      {
+        "question_stem": "Từ nào viết đúng chính tả chỉ đồ dùng học tập?",
+        "options": [
+          "quển vở",
+          "cuyển vở",
+          "quyển vỡ",
+          "quyển vở"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'quyển vở' viết đúng chính tả."
       }
     ],
     "fill_pool": [
@@ -2531,6 +2595,16 @@
         "sentence_with_blank": "Con mèo thích bắt _________.",
         "correct_word": "chuột",
         "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Điền c hoặc k: Bé vẽ bức tranh con _________iến nhỏ.",
+        "correct_word": "k",
+        "first_letter_hint": "k"
+      },
+      {
+        "sentence_with_blank": "Điền c hoặc k: Trên bàn có quả _________am chín vàng.",
+        "correct_word": "c",
+        "first_letter_hint": "c"
       }
     ],
     "scramble_pool": [
@@ -2541,6 +2615,14 @@
       {
         "scrambled_text": "hoa / Vườn / nở / nhà em / đẹp / .",
         "correct_sentence": "Vườn hoa nhà em nở đẹp."
+      },
+      {
+        "scrambled_text": "bà / Bé / ngoan / lễ / phép / chào / hỏi / ông / .",
+        "correct_sentence": "Bé ngoan lễ phép chào hỏi ông bà."
+      },
+      {
+        "scrambled_text": "nhỏ / hót / vang / Trên / cành / cây / có / chú / chim / .",
+        "correct_sentence": "Trên cành cây có chú chim nhỏ hót vang."
       }
     ],
     "reading_pool": [
@@ -2557,6 +2639,22 @@
             "id": 2,
             "question": "Đàn chim sẻ làm gì trên cành cây?",
             "answer": "Ríu rít hót trên cành cây."
+          }
+        ]
+      },
+      {
+        "passage_title": "Sân trường giờ ra chơi",
+        "passage_text": "Tiếng trống ra chơi vang lên giòn giã. Các bạn nhỏ ùa ra sân trường đầy nắng ấm. Dưới tán cây bàng xanh mát, nhóm bạn Mai cùng nhau nhảy dây rất vui vẻ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Các bạn nhỏ ùa ra sân trường khi nào?",
+            "answer": "Khi tiếng trống ra chơi vang lên."
+          },
+          {
+            "id": 2,
+            "question": "Nhóm bạn Mai chơi trò gì dưới tán cây bàng?",
+            "answer": "Các bạn cùng nhau nhảy dây."
           }
         ]
       }
@@ -2587,6 +2685,18 @@
         "phonetic": "",
         "meaning_vi": "Đầu câu viết hoa, cuối câu có dấu chấm",
         "image_keyword": "book"
+      },
+      {
+        "word": "Luật g / gh",
+        "phonetic": "",
+        "meaning_vi": "gh đứng trước e, ê, i; g đứng trước các âm còn lại",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Luật ng / ngh",
+        "phonetic": "",
+        "meaning_vi": "ngh đứng trước e, ê, i; ng đứng trước âm còn lại",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -2605,74 +2715,126 @@
       {
         "q": "bác nông dân",
         "a": "trồng lúa"
+      },
+      {
+        "q": "gh đi với e, ê, i",
+        "a": "ghế gỗ, ghi bài"
+      },
+      {
+        "q": "ngh đi với e, ê, i",
+        "a": "nghe nhạc, củ nghệ"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Điền g hay gh vào chỗ chấm: 'cái ...ế gỗ'?",
         "options": [
-          "ghế",
-          "gế",
           "gếh",
-          "ghê"
+          "ghế",
+          "ghê",
+          "gế"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "gh đứng trước e, ê, i."
       },
       {
         "question_stem": "Từ nào chỉ hoạt động của học sinh?",
         "options": [
-          "đọc sách",
+          "ghế đá",
           "bảng đen",
           "phấn trắng",
-          "ghế đá"
+          "đọc sách"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'Đọc sách' là từ chỉ hoạt động."
       },
       {
         "question_stem": "Câu nào dưới đây có dấu chấm than (!) ở cuối?",
         "options": [
-          "Ôi, bông hoa đẹp quá!",
-          "Em đi học lúc 7 giờ.",
           "Bạn tên là gì?",
-          "Hôm nay trời mát."
+          "Ôi, bông hoa đẹp quá!",
+          "Hôm nay trời mát.",
+          "Em đi học lúc 7 giờ."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Câu bộc lộ cảm xúc dùng dấu chấm than."
       },
       {
         "question_stem": "Trong câu 'Mẹ mua cho em chiếc cặp mới', từ chỉ đặc điểm là:",
         "options": [
-          "mới",
           "mẹ",
           "mua",
-          "cặp"
+          "cặp",
+          "mới"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'Mới' là từ chỉ đặc điểm."
       },
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
-          "nghiêng ngả",
+          "ngiêng ngã",
           "ngiêng ngả",
           "nghiêng ngã",
-          "ngiêng ngã"
+          "nghiêng ngả"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "ngh đứng trước i, e, ê."
       },
       {
         "question_stem": "Bác nông dân làm công việc gì?",
         "options": [
           "Cày cấy, trồng lúa",
+          "Dạy học",
           "Khám chữa bệnh",
-          "Lái máy bay",
-          "Dạy học"
+          "Lái máy bay"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Bác nông dân làm nghề nông."
+      },
+      {
+        "question_stem": "Từ nào dưới đây viết ĐÚNG luật chính tả g/gh?",
+        "options": [
+          "cái gế",
+          "con ghà",
+          "cái ghế",
+          "ghỗ lim"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "gh đứng trước ê -> 'cái ghế'."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG luật chính tả ng/ngh?",
+        "options": [
+          "lắng nghe",
+          "lắng nge",
+          "nghôi nhà",
+          "con nghựa"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "ngh đứng trước e -> 'lắng nghe'."
+      },
+      {
+        "question_stem": "Dấu câu nào dùng ở cuối câu hỏi?",
+        "options": [
+          "Dấu chấm (.)",
+          "Dấu phẩy (,)",
+          "Dấu chấm than (!)",
+          "Dấu chấm hỏi (?)"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Cuối câu hỏi đặt dấu chấm hỏi (?)."
+      },
+      {
+        "question_stem": "Dòng nào viết đúng chính tả từ chỉ mùa trong năm?",
+        "options": [
+          "mùa xuông",
+          "mùa sương",
+          "mùa suân",
+          "mùa xuân"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "'mùa xuân' viết đúng chính tả."
       }
     ],
     "fill_pool": [
@@ -2695,6 +2857,16 @@
         "sentence_with_blank": "Em luôn _________ lời ông bà, cha mẹ.",
         "correct_word": "vâng",
         "first_letter_hint": "v"
+      },
+      {
+        "sentence_with_blank": "Điền g hoặc gh: Bé ngồi ngay ngắn trên chiếc _________ế gỗ.",
+        "correct_word": "gh",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Điền ng hoặc ngh: Cả lớp chăm chú lắng _________e cô giảng bài.",
+        "correct_word": "ngh",
+        "first_letter_hint": "n"
       }
     ],
     "scramble_pool": [
@@ -2705,6 +2877,14 @@
       {
         "scrambled_text": "học / chăm chỉ / Lan / rất / .",
         "correct_sentence": "Lan học rất chăm chỉ."
+      },
+      {
+        "scrambled_text": "khắp / sân / trường / Mùa / hè / hoa / phượng / nở / đỏ / rực / .",
+        "correct_sentence": "Mùa hè hoa phượng nở đỏ rực khắp sân trường."
+      },
+      {
+        "scrambled_text": "truyện / cổ / tích / cùng / mẹ / Bé / rất / thích / đọc / .",
+        "correct_sentence": "Bé rất thích đọc truyện cổ tích cùng mẹ."
       }
     ],
     "reading_pool": [
@@ -2721,6 +2901,22 @@
             "id": 2,
             "question": "Những luống rau cải trông như thế nào?",
             "answer": "Xanh mơn mởn dưới ánh nắng mai."
+          }
+        ]
+      },
+      {
+        "passage_title": "Khu vườn nhỏ của ông",
+        "passage_text": "Mùa xuân về, khu vườn nhỏ trước nhà ông nở đầy hoa cúc vàng và hoa hồng đỏ. Sáng sớm, từng đàn ong chăm chỉ bay đến hút mật ngọt trên những bông hoa rung rinh trong gió.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Trong vườn nhà ông có những loài hoa nào nở vào mùa xuân?",
+            "answer": "Hoa cúc vàng và hoa hồng đỏ."
+          },
+          {
+            "id": 2,
+            "question": "Đàn ong bay đến vườn hoa để làm gì?",
+            "answer": "Để hút mật ngọt trên những bông hoa."
           }
         ]
       }
@@ -2751,6 +2947,18 @@
         "phonetic": "",
         "meaning_vi": "Đặt ở cuối câu dùng để hỏi",
         "image_keyword": "book"
+      },
+      {
+        "word": "Câu giới thiệu (Ai là gì?)",
+        "phonetic": "",
+        "meaning_vi": "Có từ 'là' nối hai bộ phận, dùng để giới thiệu",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Từ chỉ hoạt động",
+        "phonetic": "",
+        "meaning_vi": "Chạy, nhảy, đọc, viết, tưới cây, quét nhà",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -2769,27 +2977,35 @@
       {
         "q": "Từ chỉ đặc điểm",
         "a": "xanh biếc, ngọt ngào"
+      },
+      {
+        "q": "Từ chỉ sự vật",
+        "a": "bàn học, cô giáo, quyển sách"
+      },
+      {
+        "q": "Từ chỉ đặc điểm",
+        "a": "xanh biếc, dịu dàng, chăm chỉ"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Câu nào thuộc mẫu câu 'Ai là gì?'?",
         "options": [
-          "Em là học sinh lớp 2.",
           "Em đang viết bài.",
+          "Em là học sinh lớp 2.",
           "Bông hoa rất thơm.",
           "Trời hôm nay nắng to."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Mẫu 'Ai là gì?' có từ 'là' để giới thiệu."
       },
       {
         "question_stem": "Nhóm từ nào chỉ gồm các từ chỉ hoạt động?",
         "options": [
           "chạy, nhảy, đọc, viết",
-          "bàn, ghế, thước, bút",
           "xanh, đỏ, cao, thấp",
-          "mẹ, bố, ông, bà"
+          "mẹ, bố, ông, bà",
+          "bàn, ghế, thước, bút"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Chạy, nhảy, đọc, viết đều là hoạt động."
@@ -2797,46 +3013,90 @@
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
-          "xinh xắn",
+          "sinh xắn",
           "sinh sắn",
           "xinh sắn",
-          "sinh xắn"
+          "xinh xắn"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Viết đúng là 'xinh xắn'."
       },
       {
         "question_stem": "Dấu câu nào dùng để kết thúc câu hỏi?",
         "options": [
-          "Dấu chấm hỏi (?)",
-          "Dấu chấm (.)",
           "Dấu phẩy (,)",
-          "Dấu hai chấm (:)"
+          "Dấu chấm hỏi (?)",
+          "Dấu hai chấm (:)",
+          "Dấu chấm (.)"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Cuối câu hỏi dùng dấu chấm hỏi."
       },
       {
         "question_stem": "Từ trái nghĩa với 'chăm chỉ' là:",
         "options": [
-          "lười biếng",
+          "nhanh nhẹn",
           "siêng năng",
           "cần cù",
-          "nhanh nhẹn"
+          "lười biếng"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Chăm chỉ trái nghĩa với lười biếng."
       },
       {
         "question_stem": "Câu 'Đàn chim én đang bay lượn trên bầu trời' thuộc mẫu câu nào?",
         "options": [
-          "Ai làm gì?",
-          "Ai là gì?",
           "Ai thế nào?",
-          "Câu cảm"
+          "Câu cảm",
+          "Ai là gì?",
+          "Ai làm gì?"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Có cụm từ chỉ hoạt động 'đang bay lượn'."
+      },
+      {
+        "question_stem": "Nhóm từ nào sau đây chỉ gồm các TỪ CHỈ HOẠT ĐỘNG?",
+        "options": [
+          "đọc sách, vẽ tranh, quét nhà",
+          "ông bà, bố mẹ, anh chị",
+          "bút chì, thước kẻ, bảng đen",
+          "cao lớn, xinh đẹp, hiền hậu"
         ],
         "correct_option_index": 0,
-        "explanation_vi": "Có cụm từ chỉ hoạt động 'đang bay lượn'."
+        "explanation_vi": "đọc, vẽ, quét đều là hoạt động."
+      },
+      {
+        "question_stem": "Câu nào thuộc mẫu câu giới thiệu 'Ai là gì?'?",
+        "options": [
+          "Em đi học lúc bảy giờ.",
+          "Cô Lan là giáo viên chủ nhiệm lớp em.",
+          "Bạn Nam đang tưới hoa ngoài vườn.",
+          "Bông hoa hồng rất thơm."
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Có từ 'là' giới thiệu nghề nghiệp cô Lan."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả (l/n)?",
+        "options": [
+          "lắn lót",
+          "nấp lánh",
+          "nắn nót",
+          "nặng lẽ"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'nắn nót' viết đúng chính tả."
+      },
+      {
+        "question_stem": "Bộ phận in hoa trong câu 'Chú mèo mướp ĐANG BẮT CHUỘT' trả lời cho câu hỏi nào?",
+        "options": [
+          "Làm gì?",
+          "Là gì?",
+          "Thế nào?",
+          "Ở đâu?"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'đang bắt chuột' là hoạt động -> trả lời câu hỏi 'Làm gì?'."
       }
     ],
     "fill_pool": [
@@ -2859,6 +3119,16 @@
         "sentence_with_blank": "Cuối câu kể ta dùng dấu _________.",
         "correct_word": "chấm",
         "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Điền l hoặc n: Bạn Mai viết chữ rất _________ắn nót và sạch đẹp.",
+        "correct_word": "n",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Điền ch hoặc tr: Trên bầu _________ời xanh, những đám mây trắng trôi lững lờ.",
+        "correct_word": "tr",
+        "first_letter_hint": "t"
       }
     ],
     "scramble_pool": [
@@ -2869,6 +3139,14 @@
       {
         "scrambled_text": "nở rộ / Hoa phượng / mùa hè / vào / .",
         "correct_sentence": "Hoa phượng nở rộ vào mùa hè."
+      },
+      {
+        "scrambled_text": "rất / hiền / hậu / của / trường / em / Bác / Hùng / là / người / bảo / vệ / .",
+        "correct_sentence": "Bác Hùng là người bảo vệ rất hiền hậu của trường em."
+      },
+      {
+        "scrambled_text": "đang / chăm / chỉ / nhặt / lá / vàng / trên / sân / Các / bạn / học / sinh / .",
+        "correct_sentence": "Các bạn học sinh đang chăm chỉ nhặt lá vàng trên sân."
       }
     ],
     "reading_pool": [
@@ -2885,6 +3163,22 @@
             "id": 2,
             "question": "Cây bàng mang lại lợi ích gì cho học sinh?",
             "answer": "Che mát cho học sinh vui chơi."
+          }
+        ]
+      },
+      {
+        "passage_title": "Chiếc đồng hồ báo thức",
+        "passage_text": "Trên bàn học của em có một chiếc đồng hồ báo thức màu xanh da trời. Sáng nào cũng vậy, đúng sáu giờ, chuông đồng hồ lại reo vang reng reng gọi em thức dậy tập thể dục và chuẩn bị đến lớp.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Chiếc đồng hồ báo thức của bạn nhỏ có màu gì?",
+            "answer": "Màu xanh da trời."
+          },
+          {
+            "id": 2,
+            "question": "Chiếc đồng hồ giúp bạn nhỏ việc gì mỗi buổi sáng?",
+            "answer": "Gọi bạn thức dậy lúc sáu giờ để tập thể dục và chuẩn bị đến lớp."
           }
         ]
       }
@@ -2915,6 +3209,18 @@
         "phonetic": "",
         "meaning_vi": "Đặt ở cuối câu dùng để hỏi",
         "image_keyword": "book"
+      },
+      {
+        "word": "Dấu phẩy (,)",
+        "phonetic": "",
+        "meaning_vi": "Ngăn cách các bộ phận cùng chức vụ liệt kê trong câu",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Câu nêu cảm xúc",
+        "phonetic": "",
+        "meaning_vi": "Thường có từ 'ôi', 'quá', 'thật' và kết thúc bằng dấu (!)",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -2933,27 +3239,35 @@
       {
         "q": "Mùa đông",
         "a": "gió bấc, giá lạnh"
+      },
+      {
+        "q": "Từ chỉ hiện tượng thiên nhiên",
+        "a": "mưa rào, cầu vồng, gió nhẹ"
+      },
+      {
+        "q": "Câu nêu đặc điểm",
+        "a": "Dòng sông quê em hiền hòa, thơ mộng."
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Câu nào dưới đây là câu nêu đặc điểm ('Ai thế nào?')?",
         "options": [
+          "Bạn có thích đọc sách không?",
           "Cánh đồng lúa chín vàng óng.",
           "Bác nông dân đang gặt lúa.",
-          "Đây là quê hương em.",
-          "Bạn có thích đọc sách không?"
+          "Đây là quê hương em."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'Chín vàng óng' nêu đặc điểm."
       },
       {
         "question_stem": "Từ nào cùng nghĩa với 'dũng cảm'?",
         "options": [
           "gan dạ",
-          "nhút nhát",
           "hiền lành",
-          "chậm chạp"
+          "chậm chạp",
+          "nhút nhát"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Dũng cảm đồng nghĩa với gan dạ."
@@ -2961,12 +3275,12 @@
       {
         "question_stem": "Trong câu 'Trên cành cây, chim sâu, chim sẻ và chào mào hót líu lo', dấu phẩy dùng để:",
         "options": [
-          "Ngăn cách các bộ phận cùng chức vụ",
+          "Đặt câu hỏi",
           "Kết thúc câu",
-          "Báo hiệu lời nói trực tiếp",
-          "Đặt câu hỏi"
+          "Ngăn cách các bộ phận cùng chức vụ",
+          "Báo hiệu lời nói trực tiếp"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Dấu phẩy ngăn cách các sự vật liệt kê."
       },
       {
@@ -2983,24 +3297,68 @@
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
-          "trung thực",
           "chung thực",
           "trung thựt",
+          "trung thực",
           "chung thựt"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Viết đúng là 'trung thực'."
       },
       {
         "question_stem": "Câu 'Hôm nay trời đẹp quá!' dùng để làm gì?",
         "options": [
           "Bộc lộ cảm xúc",
-          "Hỏi thông tin",
           "Kể lại sự việc",
-          "Nhờ vả"
+          "Nhờ vả",
+          "Hỏi thông tin"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Câu cảm bộc lộ cảm xúc ngạc nhiên, vui thích."
+      },
+      {
+        "question_stem": "Câu nào sau đây là câu bộc lộ cảm xúc?",
+        "options": [
+          "Ôi, bức tranh phong cảnh này đẹp quá!",
+          "Bạn thích vẽ tranh không?",
+          "Bạn Hùng đang vẽ tranh.",
+          "Đây là bức tranh của lớp 2A."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Có từ 'Ôi', 'quá' và dấu chấm than (!)."
+      },
+      {
+        "question_stem": "Trong câu 'Bố mua cam, táo, nho và chuối', dấu phẩy có tác dụng gì?",
+        "options": [
+          "Hỏi thông tin",
+          "Báo hiệu lời nói nhân vật",
+          "Kết thúc câu kể",
+          "Ngăn cách các từ cùng chỉ loại quả"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Liệt kê các loại quả bằng dấu phẩy."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả (s/x)?",
+        "options": [
+          "dòng sông sanh",
+          "dòng sông xanh",
+          "chia xẻ",
+          "dòng xông xanh"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'dòng sông xanh' viết đúng."
+      },
+      {
+        "question_stem": "Từ nào trái nghĩa với từ 'siêng năng'?",
+        "options": [
+          "nhanh nhẹn",
+          "lười biếng",
+          "chăm chỉ",
+          "cần cù"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trái nghĩa với siêng năng là lười biếng."
       }
     ],
     "fill_pool": [
@@ -3023,6 +3381,16 @@
         "sentence_with_blank": "Bác Hồ là vị lãnh tụ kính _________ của dân tộc.",
         "correct_word": "yêu",
         "first_letter_hint": "y"
+      },
+      {
+        "sentence_with_blank": "Điền s hoặc x: Buổi _________áng, những giọt sương long lanh đọng trên lá cỏ.",
+        "correct_word": "s",
+        "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Điền r, d hoặc gi: Tiếng _________ó thổi vi vu qua rặng tre xanh.",
+        "correct_word": "gi",
+        "first_letter_hint": "g"
       }
     ],
     "scramble_pool": [
@@ -3033,6 +3401,14 @@
       {
         "scrambled_text": "rất / Em / đọc truyện / thích / cổ tích / .",
         "correct_sentence": "Em rất thích đọc truyện cổ tích."
+      },
+      {
+        "scrambled_text": "bao / Ôi, / cánh / đồng / lúa / chín / vàng / óng / đẹp / biết / !",
+        "correct_sentence": "Ôi, cánh đồng lúa chín vàng óng đẹp biết bao!"
+      },
+      {
+        "scrambled_text": "mát / rượi / Mùa / thu / bầu / trời / trong / xanh / và / gió / thổi / .",
+        "correct_sentence": "Mùa thu bầu trời trong xanh và gió thổi mát rượi."
       }
     ],
     "reading_pool": [
@@ -3049,6 +3425,22 @@
             "id": 2,
             "question": "Buổi chiều hè, lũ trẻ trong làng thường làm gì?",
             "answer": "Ra bãi cỏ ven sông thả diều."
+          }
+        ]
+      },
+      {
+        "passage_title": "Cơn mưa mùa hạ",
+        "passage_text": "Trời đang nắng chang chang bỗng mây đen kéo tới. Những giọt mưa rào rơi lộp độp trên mái tôn, tưới mát cho hàng cây phượng vĩ khát nước. Sau cơn mưa, không khí mát mẻ hẳn và một chiếc cầu vồng rực rỡ hiện ra ở chân trời.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Cơn mưa rào mùa hạ đã giúp ích gì cho hàng cây phượng vĩ?",
+            "answer": "Tưới mát cho hàng cây phượng vĩ đang khát nước."
+          },
+          {
+            "id": 2,
+            "question": "Sau cơn mưa, điều gì hiện ra ở chân trời?",
+            "answer": "Một chiếc cầu vồng rực rỡ."
           }
         ]
       }
@@ -3079,6 +3471,12 @@
         "phonetic": "",
         "meaning_vi": "Đánh dấu lời nói trực tiếp của nhân vật",
         "image_keyword": "book"
+      },
+      {
+        "word": "Câu kể",
+        "phonetic": "",
+        "meaning_vi": "Dùng để kể, tả hoặc giới thiệu sự việc, kết thúc bằng dấu chấm",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -3097,18 +3495,26 @@
       {
         "q": "Câu hỏi",
         "a": "Cậu đã làm xong bài tập chưa?"
+      },
+      {
+        "q": "So sánh ngang bằng",
+        "a": "Mặt hồ phẳng lặng như gương."
+      },
+      {
+        "q": "Dấu hai chấm báo liệt kê",
+        "a": "Cặp sách có: vở, bút, thước."
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Câu nào có sử dụng biện pháp so sánh?",
         "options": [
-          "Trăng tròn như chiếc đĩa bạc.",
-          "Hôm nay lớp em học Toán.",
           "Mẹ đi chợ mua rau.",
-          "Con mèo nằm ngủ trên ghế."
+          "Con mèo nằm ngủ trên ghế.",
+          "Trăng tròn như chiếc đĩa bạc.",
+          "Hôm nay lớp em học Toán."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "So sánh trăng tròn với chiếc đĩa bạc qua từ 'như'."
       },
       {
@@ -3125,32 +3531,32 @@
       {
         "question_stem": "Câu nào dưới đây là câu khiến (câu cầu khiến)?",
         "options": [
-          "Các em hãy giữ gìn vệ sinh lớp học nhé!",
+          "Ôi, lớp mình đẹp quá!",
           "Lớp học rất sạch sẽ.",
           "Ai trực nhật hôm nay?",
-          "Ôi, lớp mình đẹp quá!"
+          "Các em hãy giữ gìn vệ sinh lớp học nhé!"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Có từ 'hãy... nhé!' để đề nghị."
       },
       {
         "question_stem": "Dấu ngoặc kép trong đoạn văn thường dùng để làm gì?",
         "options": [
-          "Đánh dấu lời nói trực tiếp của nhân vật",
           "Kết thúc câu kể",
           "Ngăn cách trạng ngữ",
-          "Thay dấu hỏi"
+          "Thay dấu hỏi",
+          "Đánh dấu lời nói trực tiếp của nhân vật"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Dấu ngoặc kép trích dẫn lời nói trực tiếp."
       },
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
           "rực rỡ",
-          "dực dỡ",
           "rực dỡ",
-          "giực rỡ"
+          "giực rỡ",
+          "dực dỡ"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Viết đúng là 'rực rỡ'."
@@ -3158,13 +3564,57 @@
       {
         "question_stem": "Bộ phận trả lời cho câu hỏi 'Ở đâu?' trong câu 'Trên sân trường, các bạn đang nhảy dây' là:",
         "options": [
+          "nhảy dây",
           "Trên sân trường",
           "các bạn",
-          "đang nhảy dây",
-          "nhảy dây"
+          "đang nhảy dây"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Trên sân trường' chỉ địa điểm."
+      },
+      {
+        "question_stem": "Trong câu 'Những chùm hoa phượng đỏ rực như ngọn lửa', hai sự vật nào được so sánh với nhau?",
+        "options": [
+          "Chùm hoa phượng và ngọn lửa",
+          "Mùa hè và sân trường",
+          "Cành cây và bầu trời",
+          "Lá xanh và ánh nắng"
         ],
         "correct_option_index": 0,
-        "explanation_vi": "'Trên sân trường' chỉ địa điểm."
+        "explanation_vi": "So sánh hoa phượng đỏ rực với ngọn lửa qua từ 'như'."
+      },
+      {
+        "question_stem": "Câu nào sau đây là câu khiến?",
+        "options": [
+          "Các em hãy giữ gìn vệ sinh lớp học sạch sẽ nhé!",
+          "Lớp học của em rất rộng rãi.",
+          "Bạn đã làm xong bài tập chưa?",
+          "Hôm nay trời đẹp quá!"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Có từ cầu khiến 'hãy ... nhé!'."
+      },
+      {
+        "question_stem": "Trong câu 'Tủ sách nhà em có đủ loại: truyện tranh, sách khoa học, từ điển', dấu hai chấm dùng để:",
+        "options": [
+          "Báo hiệu bộ phận liệt kê đứng sau",
+          "Thay thế dấu ngoặc kép",
+          "Kết thúc câu hỏi",
+          "Tách chủ ngữ với vị ngữ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Báo hiệu phần liệt kê các loại sách."
+      },
+      {
+        "question_stem": "Từ nào viết ĐÚNG chính tả (tr/ch)?",
+        "options": [
+          "trong trẻo",
+          "trong chẻo",
+          "chong chẻo",
+          "chong trẻo"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "'trong trẻo' viết đúng chính tả."
       }
     ],
     "fill_pool": [
@@ -3187,6 +3637,16 @@
         "sentence_with_blank": "Từ đồng nghĩa với 'siêng năng' là _________.",
         "correct_word": "chăm chỉ",
         "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Trong câu 'Tiếng suối trong như tiếng hát xa', từ so sánh là từ _________.",
+        "correct_word": "như",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Điền dấu câu cuối câu khiến: Các bạn đừng xả rác bừa bãi nhé_________",
+        "correct_word": "!",
+        "first_letter_hint": "!"
       }
     ],
     "scramble_pool": [
@@ -3197,6 +3657,14 @@
       {
         "scrambled_text": "giữ gìn / Hãy / xanh sạch đẹp / môi trường / .",
         "correct_sentence": "Hãy giữ gìn môi trường xanh sạch đẹp."
+      },
+      {
+        "scrambled_text": "bạc / trên / bầu / trời / Mặt / trăng / tròn / vành / vạnh / như / chiếc / đĩa / .",
+        "correct_sentence": "Mặt trăng tròn vành vạnh như chiếc đĩa bạc trên bầu trời."
+      },
+      {
+        "scrambled_text": "ngày / nhé / Em / hãy / chăm / chỉ / rèn / luyện / thể / thao / mỗi / !",
+        "correct_sentence": "Em hãy chăm chỉ rèn luyện thể thao mỗi ngày nhé!"
       }
     ],
     "reading_pool": [
@@ -3213,6 +3681,22 @@
             "id": 2,
             "question": "Gió thu thổi làm cảnh vật thay đổi ra sao?",
             "answer": "Làm lá vàng khẽ rơi."
+          }
+        ]
+      },
+      {
+        "passage_title": "Thư viện xanh dưới gốc đa",
+        "passage_text": "Ở góc sân trường em có một thư viện xanh rất đặc biệt. Những giá sách gỗ xinh xắn được đặt ngay dưới tán cây đa rợp bóng mát. Giờ ra chơi, chúng em ngồi trên ghế đá đọc truyện cổ tích, sách khám phá khoa học và cùng nhau chia sẻ điều hay.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Thư viện xanh của trường đặt ở vị trí nào?",
+            "answer": "Ngay dưới tán cây đa rợp bóng mát ở góc sân trường."
+          },
+          {
+            "id": 2,
+            "question": "Học sinh thường đọc những loại sách nào ở thư viện xanh?",
+            "answer": "Truyện cổ tích và sách khám phá khoa học."
           }
         ]
       }
@@ -3243,6 +3727,12 @@
         "phonetic": "",
         "meaning_vi": "Đánh dấu lời nói trực tiếp của nhân vật",
         "image_keyword": "book"
+      },
+      {
+        "word": "Dấu gạch ngang (–)",
+        "phonetic": "",
+        "meaning_vi": "Đặt đầu dòng đánh dấu lời nói trực tiếp hoặc ý liệt kê",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -3261,29 +3751,37 @@
       {
         "q": "Trả lời 'Vì sao?'",
         "a": "Nhờ trời mưa thuận gió hòa"
+      },
+      {
+        "q": "Nhân hóa bằng từ gọi người",
+        "a": "Chị gió, bác trâu, ông mặt trời"
+      },
+      {
+        "q": "Từ cùng nghĩa với quê hương",
+        "a": "quê cha đất tổ, nơi chôn rau cắt rốn"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Câu nào sử dụng biện pháp nhân hóa?",
         "options": [
-          "Chị gió khẽ hát ru những tán lá ngủ say.",
           "Gió thổi mạnh ngoài sân.",
+          "Chị gió khẽ hát ru những tán lá ngủ say.",
           "Lá cây có màu xanh.",
           "Hôm nay trời có nắng."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Gọi gió là 'chị' và tả gió 'hát ru' như người."
       },
       {
         "question_stem": "Trong câu 'Vì chăm chỉ luyện tập, Minh đã giành giải Nhất', cụm từ 'Vì chăm chỉ luyện tập' trả lời câu hỏi nào?",
         "options": [
-          "Vì sao?",
-          "Ở đâu?",
           "Khi nào?",
-          "Bằng gì?"
+          "Bằng gì?",
+          "Vì sao?",
+          "Ở đâu?"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Chỉ nguyên nhân -> trả lời 'Vì sao?'."
       },
       {
@@ -3300,35 +3798,68 @@
       {
         "question_stem": "Dấu gạch ngang đầu dòng trong đoạn đối thoại dùng để:",
         "options": [
+          "Tạo câu cảm",
           "Đánh dấu lời nói trực tiếp của nhân vật",
           "Nối hai từ",
-          "Thay dấu chấm",
-          "Tạo câu cảm"
+          "Thay dấu chấm"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Gạch ngang đầu dòng báo lời thoại."
       },
       {
         "question_stem": "Thành ngữ nào nói về tinh thần đoàn kết?",
         "options": [
-          "Một cây làm chẳng nên non",
+          "Đi một ngày đàng học một sàng khôn",
           "Nước đến chân mới nhảy",
           "Có công mài sắt có ngày nên kim",
-          "Đi một ngày đàng học một sàng khôn"
+          "Một cây làm chẳng nên non"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao' nói về đoàn kết."
       },
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
-          "chăm chút",
-          "trăm chút",
           "chăm trút",
-          "trăm trút"
+          "chăm chút",
+          "trăm trút",
+          "trăm chút"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Viết đúng là 'chăm chút'."
+      },
+      {
+        "question_stem": "Câu thơ nào sau đây sử dụng biện pháp NHÂN HÓA?",
+        "options": [
+          "Con đường làng dài hun hút.",
+          "Cánh đồng lúa rất rộng lớn.",
+          "Mặt trời mọc ở đằng đông.",
+          "Chị tre chải tóc bên ao."
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Gọi tre là 'chị' và tả hành động 'chải tóc' như người."
+      },
+      {
+        "question_stem": "Dấu gạch ngang đặt ở đầu dòng trong đoạn hội thoại có tác dụng gì?",
+        "options": [
+          "Đánh dấu lời nói trực tiếp của nhân vật",
+          "Kết thúc câu cảm",
+          "Chú thích tên tác giả",
+          "Nối hai từ ghép"
         ],
         "correct_option_index": 0,
-        "explanation_vi": "Viết đúng là 'chăm chút'."
+        "explanation_vi": "Công dụng quen thuộc của dấu gạch ngang ở Lớp 3."
+      },
+      {
+        "question_stem": "Từ nào KHÔNG cùng nhóm nghĩa với từ 'quê hương'?",
+        "options": [
+          "xóm giềng",
+          "đồng ruộng",
+          "máy tính",
+          "bản làng"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'máy tính' không thuộc nhóm từ về quê hương."
       }
     ],
     "fill_pool": [
@@ -3351,6 +3882,16 @@
         "sentence_with_blank": "Từ trái nghĩa với 'đoàn kết' là _________.",
         "correct_word": "chia rẽ",
         "first_letter_hint": "c"
+      },
+      {
+        "sentence_with_blank": "Gọi mặt trời là 'ông mặt trời' là cách nhân hóa bằng từ gọi _________.",
+        "correct_word": "người",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Từ đồng nghĩa với từ 'tổ quốc' gồm hai tiếng là _________ nước.",
+        "correct_word": "đất",
+        "first_letter_hint": "đ"
       }
     ],
     "scramble_pool": [
@@ -3361,6 +3902,14 @@
       {
         "scrambled_text": "yêu quý / Em / quê hương / vô cùng / mình / .",
         "correct_sentence": "Em vô cùng yêu quý quê hương mình."
+      },
+      {
+        "scrambled_text": "bảo / vệ / vườn / cây / Chú / chim / sâu / chăm / chỉ / bắt / sâu / .",
+        "correct_sentence": "Chú chim sâu chăm chỉ bắt sâu bảo vệ vườn cây."
+      },
+      {
+        "scrambled_text": "yêu / Dòng / sông / quê / hương / hiền / hòa / ôm / ấp / làng / xóm / thân / .",
+        "correct_sentence": "Dòng sông quê hương hiền hòa ôm ấp làng xóm thân yêu."
       }
     ],
     "reading_pool": [
@@ -3377,6 +3926,22 @@
             "id": 2,
             "question": "Tình cảm của cây bàng với học trò ra sao?",
             "answer": "Rất gắn bó và yêu quý học trò."
+          }
+        ]
+      },
+      {
+        "passage_title": "Buổi sáng trên cánh đồng quê",
+        "passage_text": "Ông mặt trời từ từ nhô lên sau lũy tre xanh, đánh thức cả xóm làng. Chị gió sớm nhẹ nhàng lướt qua, làm những bông lúa chín rì rào trò chuyện cùng nhau. Xa xa, các bác nông dân đã rộn ràng ra đồng gặt lúa.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tìm hai hình ảnh nhân hóa có trong đoạn văn trên.",
+            "answer": "Ông mặt trời đánh thức xóm làng; chị gió lướt qua; bông lúa rì rào trò chuyện."
+          },
+          {
+            "id": 2,
+            "question": "Các bác nông dân ra đồng làm công việc gì?",
+            "answer": "Ra đồng gặt lúa."
           }
         ]
       }
@@ -3407,6 +3972,18 @@
         "phonetic": "",
         "meaning_vi": "Đặt đầu dòng lời thoại hoặc giữa câu chú thích",
         "image_keyword": "book"
+      },
+      {
+        "word": "Danh từ riêng",
+        "phonetic": "",
+        "meaning_vi": "Tên riêng của người, địa danh, cơ quan — luôn viết hoa chữ cái đầu",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Tính từ",
+        "phonetic": "",
+        "meaning_vi": "Miêu tả đặc điểm, tính chất của sự vật, hoạt động, trạng thái",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -3425,27 +4002,35 @@
       {
         "q": "Thành ngữ biết ơn",
         "a": "Uống nước nhớ nguồn"
+      },
+      {
+        "q": "Danh từ chung",
+        "a": "học sinh, dòng sông, thành phố"
+      },
+      {
+        "q": "Danh từ riêng",
+        "a": "Hà Nội, Đà Nẵng, Nguyễn Du"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Nhóm từ nào sau đây chỉ gồm các DANH TỪ?",
         "options": [
-          "bàn ghế, dòng sông, học sinh, niềm vui",
+          "đẹp đẽ, rực rỡ, êm ái",
           "chạy, nhảy, cười, nói",
           "xanh biếc, cao lớn, dịu dàng",
-          "đẹp đẽ, rực rỡ, êm ái"
+          "bàn ghế, dòng sông, học sinh, niềm vui"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Danh từ chỉ sự vật, hiện tượng, khái niệm."
       },
       {
         "question_stem": "Nhóm từ nào sau đây chỉ gồm các ĐỘNG TỪ?",
         "options": [
           "suy nghĩ, lắng nghe, chạy, viết",
-          "mặt trời, đám mây, cơn mưa",
           "mềm mại, thơm ngát, vàng ươm",
-          "nhân hậu, trung thực, dũng cảm"
+          "nhân hậu, trung thực, dũng cảm",
+          "mặt trời, đám mây, cơn mưa"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Động từ chỉ hoạt động, trạng thái."
@@ -3453,23 +4038,23 @@
       {
         "question_stem": "Nhóm từ nào sau đây chỉ gồm các TÍNH TỪ?",
         "options": [
-          "trong trẻo, hùng vĩ, dịu dàng, ấm áp",
+          "người mẹ, cô giáo, bác sĩ",
           "quyển sách, cây bút, thước kẻ",
-          "bơi lội, leo núi, ca hát",
-          "người mẹ, cô giáo, bác sĩ"
+          "trong trẻo, hùng vĩ, dịu dàng, ấm áp",
+          "bơi lội, leo núi, ca hát"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Tính từ miêu tả đặc điểm, tính chất."
       },
       {
         "question_stem": "Trong câu 'Tiếng suối chảy róc rách suốt đêm ngày', từ 'chảy' thuộc từ loại nào?",
         "options": [
+          "Đại từ",
           "Động từ",
           "Danh từ",
-          "Tính từ",
-          "Đại từ"
+          "Tính từ"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'Chảy' chỉ hoạt động của dòng suối."
       },
       {
@@ -3486,13 +4071,57 @@
       {
         "question_stem": "Thành ngữ nào khuyên ta phải kiên trì, bền bỉ?",
         "options": [
-          "Có công mài sắt, có ngày nên kim",
           "Lá lành đùm lá rách",
           "Uống nước nhớ nguồn",
+          "Có công mài sắt, có ngày nên kim",
           "Ăn quả nhớ kẻ trồng cây"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Nói về sự kiên trì rèn luyện."
+      },
+      {
+        "question_stem": "Trong câu 'Những chú chim sơn ca hót vang trên cành cây cao', từ 'hót' thuộc từ loại nào?",
+        "options": [
+          "Tính từ",
+          "Đại từ",
+          "Động từ",
+          "Danh từ"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'hót' chỉ hoạt động -> động từ."
+      },
+      {
+        "question_stem": "Nhóm từ nào sau đây viết HOA ĐÚNG quy tắc danh từ riêng địa lý Việt Nam?",
+        "options": [
+          "Thành Phố hồ chí minh, đà nẵng",
+          "Hà nội, hải phòng",
+          "Thành phố Hồ Chí Minh, Đà Nẵng",
+          "Cần thơ, huế"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Viết hoa chữ cái đầu mỗi tiếng tạo thành tên riêng."
+      },
+      {
+        "question_stem": "Nhóm từ nào chỉ gồm các TÍNH TỪ?",
+        "options": [
+          "bàn ghế, cánh đồng, cơn gió",
+          "dũng cảm, dịu dàng, rực rỡ",
+          "cô giáo, kỹ sư, bác sĩ",
+          "chạy bộ, đọc sách, suy nghĩ"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "dũng cảm, dịu dàng, rực rỡ đều chỉ tính chất/đặc điểm."
+      },
+      {
+        "question_stem": "Câu 'Bác đồng hồ cần mẫn nhắc em giờ học bài' sử dụng biện pháp tu từ nào?",
+        "options": [
+          "Nhân hóa",
+          "So sánh",
+          "Điệp ngữ",
+          "Liệt kê"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Gọi đồng hồ là 'bác' và tả hành động 'cần mẫn nhắc'."
       }
     ],
     "fill_pool": [
@@ -3515,6 +4144,16 @@
         "sentence_with_blank": "Tục ngữ: Ăn quả nhớ kẻ _________ cây.",
         "correct_word": "trồng",
         "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Tên riêng của người và địa danh gọi là _________ từ riêng.",
+        "correct_word": "danh",
+        "first_letter_hint": "d"
+      },
+      {
+        "sentence_with_blank": "Từ chỉ đặc điểm, tính chất của sự vật gọi là _________ từ.",
+        "correct_word": "tính",
+        "first_letter_hint": "t"
       }
     ],
     "scramble_pool": [
@@ -3525,6 +4164,14 @@
       {
         "scrambled_text": "đang / Các bạn / hăng say / học nhóm / .",
         "correct_sentence": "Các bạn đang hăng say học nhóm."
+      },
+      {
+        "scrambled_text": "và / địa / danh / phải / viết / hoa / Danh / từ / riêng / chỉ / tên / người / .",
+        "correct_sentence": "Danh từ riêng chỉ tên người và địa danh phải viết hoa."
+      },
+      {
+        "scrambled_text": "qua / mọi / khó / khăn / Tinh / thần / đoàn / kết / giúp / dân / tộc / ta / vượt / .",
+        "correct_sentence": "Tinh thần đoàn kết giúp dân tộc ta vượt qua mọi khó khăn."
       }
     ],
     "reading_pool": [
@@ -3541,6 +4188,22 @@
             "id": 2,
             "question": "Tìm 2 tính từ có trong đoạn văn trên.",
             "answer": "Thanh cao, giản dị, bình yên, thân thiết."
+          }
+        ]
+      },
+      {
+        "passage_title": "Người gác đèn biển",
+        "passage_text": "Trên hòn đảo nhỏ giữa biển khơi, chú Hải đã gắn bó hơn mười năm với ngọn hải đăng cao vút. Đêm nào chú cũng cẩn thận kiểm tra bóng đèn lớn để luồng sáng trắng rọi xa hàng chục hải lý, dẫn lối an toàn cho tàu thuyền đánh cá trở về bến.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Công việc hằng đêm của chú Hải trên đảo là gì?",
+            "answer": "Kiểm tra bóng đèn hải đăng để chiếu sáng dẫn lối cho tàu thuyền."
+          },
+          {
+            "id": 2,
+            "question": "Tìm hai tính từ miêu tả sự vật trong đoạn văn trên.",
+            "answer": "nhỏ, cao vút, cẩn thận, lớn, trắng, an toàn (chọn 2 từ)."
           }
         ]
       }
@@ -3571,6 +4234,18 @@
         "phonetic": "",
         "meaning_vi": "Đặt đầu dòng lời thoại hoặc giữa câu chú thích",
         "image_keyword": "book"
+      },
+      {
+        "word": "Trạng ngữ chỉ thời gian",
+        "phonetic": "",
+        "meaning_vi": "Trả lời câu hỏi 'Khi nào?', 'Bao giờ?'",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Câu chủ đề",
+        "phonetic": "",
+        "meaning_vi": "Nêu ý khái quát của cả đoạn văn, thường nằm đầu hoặc cuối đoạn",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -3589,29 +4264,37 @@
       {
         "q": "Trạng ngữ chỉ mục đích",
         "a": "Để bảo vệ môi trường,"
+      },
+      {
+        "q": "Trạng ngữ chỉ nơi chốn",
+        "a": "Trên cánh đồng, ngoài sân trường"
+      },
+      {
+        "q": "Trạng ngữ chỉ nguyên nhân",
+        "a": "Nhờ chăm chỉ học tập, vì trời mưa to"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Xác định CHỦ NGỮ trong câu: 'Những cánh diều sặc sỡ bay cao trên bầu trời.'",
         "options": [
-          "Những cánh diều sặc sỡ",
           "bay cao",
+          "Những cánh diều sặc sỡ",
           "trên bầu trời",
           "sặc sỡ bay cao"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Chủ ngữ trả lời câu hỏi 'Cái gì bay cao?'."
       },
       {
         "question_stem": "Xác định TRẠNG NGỮ trong câu: 'Vào mùa xuân, trăm hoa đua nhau khoe sắc.'",
         "options": [
-          "Vào mùa xuân",
+          "khoe sắc",
           "trăm hoa",
-          "đua nhau khoe sắc",
-          "khoe sắc"
+          "Vào mùa xuân",
+          "đua nhau khoe sắc"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "'Vào mùa xuân' là trạng ngữ chỉ thời gian."
       },
       {
@@ -3628,23 +4311,23 @@
       {
         "question_stem": "Dấu ngoặc đơn trong văn bản thường dùng để làm gì?",
         "options": [
-          "Đánh dấu phần chú thích bổ sung",
           "Ngăn cách chủ ngữ và vị ngữ",
           "Kết thúc câu cảm",
-          "Trích dẫn thơ"
+          "Trích dẫn thơ",
+          "Đánh dấu phần chú thích bổ sung"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Ngoặc đơn dùng cho phần chú thích."
       },
       {
         "question_stem": "Vị ngữ trong câu 'Dòng sông Hồng cuồn cuộn phù sa' là:",
         "options": [
-          "cuồn cuộn phù sa",
+          "phù sa",
           "Dòng sông Hồng",
-          "Dòng sông",
-          "phù sa"
+          "cuồn cuộn phù sa",
+          "Dòng sông"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Vị ngữ nêu đặc điểm/trạng thái của chủ ngữ."
       },
       {
@@ -3657,6 +4340,50 @@
         ],
         "correct_option_index": 0,
         "explanation_vi": "Nói về tinh thần tương thân tương ái."
+      },
+      {
+        "question_stem": "Trong câu 'Ngoài sân trường, tiếng chim hót ríu rít', bộ phận 'Ngoài sân trường' là:",
+        "options": [
+          "Vị ngữ",
+          "Trạng ngữ chỉ nơi chốn",
+          "Trạng ngữ chỉ thời gian",
+          "Chủ ngữ"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Trả lời câu hỏi 'Ở đâu?' -> trạng ngữ chỉ nơi chốn."
+      },
+      {
+        "question_stem": "Chủ ngữ trong câu 'Những bông hoa bằng lăng tím biếc nở rộ khắp phố' là:",
+        "options": [
+          "nở rộ khắp phố",
+          "khắp phố",
+          "nở rộ",
+          "Những bông hoa bằng lăng tím biếc"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Trả lời cho câu hỏi 'Cái gì nở rộ khắp phố?'."
+      },
+      {
+        "question_stem": "Trạng ngữ trong câu 'Nhờ luyện tập đều đặn, bạn Minh chạy rất nhanh' bổ sung ý nghĩa gì?",
+        "options": [
+          "Phương tiện",
+          "Thời gian",
+          "Nguyên nhân",
+          "Nơi chốn"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Có từ 'Nhờ' -> trạng ngữ chỉ nguyên nhân."
+      },
+      {
+        "question_stem": "Tục ngữ 'Có công mài sắt, có ngày nên kim' khuyên chúng ta đức tính gì?",
+        "options": [
+          "Kiên trì, nhẫn nại",
+          "Trung thực",
+          "Khiêm tốn",
+          "Tiết kiệm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Kiên trì bền bỉ ắt sẽ thành công."
       }
     ],
     "fill_pool": [
@@ -3679,6 +4406,16 @@
         "sentence_with_blank": "Tục ngữ: Tốt gỗ hơn tốt nước _________.",
         "correct_word": "sơn",
         "first_letter_hint": "s"
+      },
+      {
+        "sentence_with_blank": "Bộ phận phụ nêu thời gian, nơi chốn, nguyên nhân trong câu gọi là _________ ngữ.",
+        "correct_word": "trạng",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Thành phần chính nêu đối tượng được nói đến trong câu là _________ ngữ.",
+        "correct_word": "chủ",
+        "first_letter_hint": "c"
       }
     ],
     "scramble_pool": [
@@ -3689,6 +4426,14 @@
       {
         "scrambled_text": "đã / Lớp 4A / hoàn thành / xuất sắc / nhiệm vụ / .",
         "correct_sentence": "Lớp 4A đã hoàn thành xuất sắc nhiệm vụ."
+      },
+      {
+        "scrambled_text": "núi / rừng / Vào / mùa / xuân, / trăm / hoa / đua / nở / rực / rỡ / khắp / .",
+        "correct_sentence": "Vào mùa xuân, trăm hoa đua nở rực rỡ khắp núi rừng."
+      },
+      {
+        "scrambled_text": "tận / tình / của / cô, / em / đã / tiến / bộ / rõ / rệt / Nhờ / sự / hướng / dẫn / .",
+        "correct_sentence": "Nhờ sự hướng dẫn tận tình của cô, em đã tiến bộ rõ rệt."
       }
     ],
     "reading_pool": [
@@ -3705,6 +4450,22 @@
             "id": 2,
             "question": "Đoạn văn miêu tả khung cảnh ở đâu?",
             "answer": "Ở một bản làng vùng cao vào buổi sáng."
+          }
+        ]
+      },
+      {
+        "passage_title": "Rừng tràm Trà Sư mùa nước nổi",
+        "passage_text": "Vào mùa nước nổi tháng Chín, rừng tràm Trà Sư khoác lên mình tấm thảm bèo xanh mướt trải dài bất tận. Trên những tán tràm cổ thụ, từng đàn cò trắng, diệc xám chao lượn rộn ràng. Ngồi trên chiếc xuồng nhỏ lướt nhẹ qua mặt nước, du khách cảm nhận rõ vẻ đẹp thanh bình hiếm có của miền Tây Nam Bộ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tìm trạng ngữ chỉ thời gian trong câu mở đầu đoạn văn.",
+            "answer": "Vào mùa nước nổi tháng Chín."
+          },
+          {
+            "id": 2,
+            "question": "Đoạn văn miêu tả vẻ đẹp của địa danh nào?",
+            "answer": "Rừng tràm Trà Sư (miền Tây Nam Bộ) vào mùa nước nổi."
           }
         ]
       }
@@ -3735,6 +4496,18 @@
         "phonetic": "",
         "meaning_vi": "Lặp lại từ ngữ để nhấn mạnh cảm xúc, ý nghĩa",
         "image_keyword": "book"
+      },
+      {
+        "word": "Từ đa nghĩa",
+        "phonetic": "",
+        "meaning_vi": "Một từ có một nghĩa gốc và một hay nhiều nghĩa chuyển có liên quan",
+        "image_keyword": "book"
+      },
+      {
+        "word": "Kết từ",
+        "phonetic": "",
+        "meaning_vi": "Và, nhưng, vì... nên, tuy... nhưng dùng nối các từ ngữ hoặc vế câu",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -3753,40 +4526,48 @@
       {
         "q": "Kết từ",
         "a": "và, nhưng, tuy, vì, nên"
+      },
+      {
+        "q": "Nghĩa gốc của từ 'chân'",
+        "a": "Chân em bé chạy rất nhanh"
+      },
+      {
+        "q": "Nghĩa chuyển của từ 'chân'",
+        "a": "Chân núi, chân bàn, chân mây"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Cặp từ nào sau đây là TỪ ĐỒNG NGHĨA?",
         "options": [
-          "bao la – mênh mông",
-          "nóng – lạnh",
           "nhanh – chậm",
-          "cao – thấp"
+          "cao – thấp",
+          "bao la – mênh mông",
+          "nóng – lạnh"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Bao la và mênh mông cùng chỉ không gian rộng lớn."
       },
       {
         "question_stem": "Trong câu 'Đôi mắt bé sáng long lanh' và 'Quả na đã mở mắt', từ 'mắt' là:",
         "options": [
-          "Từ đa nghĩa",
           "Từ trái nghĩa",
+          "Từ đa nghĩa",
           "Đại từ",
           "Kết từ"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'Mắt' (bộ phận cơ thể) là nghĩa gốc; 'mắt na' là nghĩa chuyển."
       },
       {
         "question_stem": "Từ nào sau đây là ĐẠI TỪ xưng hô?",
         "options": [
-          "chúng tôi",
-          "học sinh",
           "chăm chỉ",
-          "tuy nhiên"
+          "tuy nhiên",
+          "học sinh",
+          "chúng tôi"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'Chúng tôi' là đại từ xưng hô."
       },
       {
@@ -3803,24 +4584,57 @@
       {
         "question_stem": "Từ đồng nghĩa với 'bảo vệ' là:",
         "options": [
+          "bỏ mặc",
           "gìn giữ",
           "phá hủy",
-          "tấn công",
-          "bỏ mặc"
+          "tấn công"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Gìn giữ đồng nghĩa với bảo vệ."
       },
       {
         "question_stem": "Dấu gạch nối dùng để làm gì?",
         "options": [
-          "Nối các tiếng trong từ mượn gồm nhiều tiếng (VD: ra-đi-ô)",
-          "Đánh dấu lời thoại",
           "Kết thúc câu kể",
-          "Tách trạng ngữ"
+          "Tách trạng ngữ",
+          "Đánh dấu lời thoại",
+          "Nối các tiếng trong từ mượn gồm nhiều tiếng (VD: ra-đi-ô)"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dấu gạch nối ngắn hơn gạch ngang, dùng trong từ phiên âm."
+      },
+      {
+        "question_stem": "Trong câu 'Ngôi nhà nhỏ nép mình bên chân núi', từ 'chân' được dùng theo nghĩa nào?",
+        "options": [
+          "Từ đồng âm",
+          "Từ trái nghĩa",
+          "Nghĩa chuyển",
+          "Nghĩa gốc"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'chân núi' là phần dưới cùng tiếp giáp mặt đất -> nghĩa chuyển."
+      },
+      {
+        "question_stem": "Cặp từ nào sau đây là TỪ ĐỒNG ÂM (nghĩa hoàn toàn khác nhau)?",
+        "options": [
+          "đầu người — đầu giường",
+          "xây dựng — kiến thiết",
+          "con đường — bát đường phèn",
+          "mũi người — mũi thuyền"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "'đường' (lối đi) và 'đường' (vị ngọt) không liên quan nghĩa -> đồng âm."
+      },
+      {
+        "question_stem": "Trong câu 'Tuy trời mưa rất to nhưng bạn Nam vẫn đến lớp đúng giờ', cặp kết từ 'Tuy ... nhưng' biểu thị quan hệ gì?",
+        "options": [
+          "Tương phản",
+          "Điều kiện – kết quả",
+          "Tăng tiến",
+          "Nguyên nhân – kết quả"
         ],
         "correct_option_index": 0,
-        "explanation_vi": "Dấu gạch nối ngắn hơn gạch ngang, dùng trong từ phiên âm."
+        "explanation_vi": "Tuy ... nhưng biểu thị quan hệ tương phản."
       }
     ],
     "fill_pool": [
@@ -3843,6 +4657,16 @@
         "sentence_with_blank": "Cặp kết từ 'Tuy... nhưng...' biểu thị quan hệ _________.",
         "correct_word": "tương phản",
         "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Cặp kết từ biểu thị quan hệ nguyên nhân – kết quả là 'Vì ... _________'.",
+        "correct_word": "nên",
+        "first_letter_hint": "n"
+      },
+      {
+        "sentence_with_blank": "Từ có nghĩa giống nhau hoặc gần giống nhau gọi là từ _________ nghĩa.",
+        "correct_word": "đồng",
+        "first_letter_hint": "đ"
       }
     ],
     "scramble_pool": [
@@ -3853,6 +4677,14 @@
       {
         "scrambled_text": "là / Biển đảo / thiêng liêng / Tổ quốc / một phần / của / .",
         "correct_sentence": "Biển đảo là một phần thiêng liêng của Tổ quốc."
+      },
+      {
+        "scrambled_text": "sắc / Vì / chăm / chỉ / ôn / luyện / nên / bạn / Lan / đạt / kết / quả / xuất / .",
+        "correct_sentence": "Vì chăm chỉ ôn luyện nên bạn Lan đạt kết quả xuất sắc."
+      },
+      {
+        "scrambled_text": "nghĩa / gồm / nghĩa / gốc / và / một / hay / nhiều / nghĩa / chuyển / Từ / đa / .",
+        "correct_sentence": "Từ đa nghĩa gồm nghĩa gốc và một hay nhiều nghĩa chuyển."
       }
     ],
     "reading_pool": [
@@ -3869,6 +4701,22 @@
             "id": 2,
             "question": "Tìm kết từ nối hai câu trong đoạn văn trên.",
             "answer": "Ngoài ra."
+          }
+        ]
+      },
+      {
+        "passage_title": "Đôi bàn tay của bác thợ mộc",
+        "passage_text": "Bác Tư đã gắn bó với nghề mộc truyền thống hơn ba mươi năm. Tuy đôi bàn tay bác chai sần theo năm tháng nhưng từng đường đục, nét chạm trổ trên gỗ vẫn tinh xảo đến lạ kỳ. Dưới bàn tay khéo léo ấy, những khúc gỗ mộc mạc hóa thành bộ bàn ghế bền đẹp phục vụ bao gia đình.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tìm cặp kết từ trong câu thứ hai của đoạn văn và cho biết quan hệ ý nghĩa.",
+            "answer": "Cặp kết từ 'Tuy ... nhưng' — biểu thị quan hệ tương phản."
+          },
+          {
+            "id": 2,
+            "question": "Chi tiết nào thể hiện tay nghề khéo léo của bác Tư?",
+            "answer": "Từng đường đục, nét chạm tinh xảo biến khúc gỗ mộc mạc thành bàn ghế bền đẹp."
           }
         ]
       }
@@ -3899,6 +4747,12 @@
         "phonetic": "",
         "meaning_vi": "Lặp lại từ ngữ để nhấn mạnh cảm xúc, ý nghĩa",
         "image_keyword": "book"
+      },
+      {
+        "word": "Điệp từ, điệp ngữ",
+        "phonetic": "",
+        "meaning_vi": "Lặp lại có chủ ý một từ hay cụm từ để nhấn mạnh cảm xúc",
+        "image_keyword": "book"
       }
     ],
     "matching_pool": [
@@ -3917,6 +4771,14 @@
       {
         "q": "Tăng tiến",
         "a": "Không những... mà còn..."
+      },
+      {
+        "q": "Liên kết câu bằng phép lặp",
+        "a": "Lặp lại từ ngữ đã xuất hiện ở câu trước"
+      },
+      {
+        "q": "Liên kết câu bằng phép thế",
+        "a": "Dùng đại từ hoặc từ đồng nghĩa thay thế"
       }
     ],
     "mcq_pool": [
@@ -3924,9 +4786,9 @@
         "question_stem": "Câu nào dưới đây là CÂU GHÉP?",
         "options": [
           "Trời vừa hửng nắng, đàn bướm đã bay rập rờn ngoài vườn.",
-          "Đàn bướm bay rập rờn ngoài vườn hoa.",
           "Những bông hoa hồng nở rực rỡ.",
-          "Buổi sáng mùa xuân thật ấm áp."
+          "Buổi sáng mùa xuân thật ấm áp.",
+          "Đàn bướm bay rập rờn ngoài vườn hoa."
         ],
         "correct_option_index": 0,
         "explanation_vi": "Có 2 cụm C–V không bao chứa nhau: (Trời/vừa hửng nắng) và (đàn bướm/đã bay...)."
@@ -3934,21 +4796,21 @@
       {
         "question_stem": "Hai vế trong câu ghép 'Tuy nhà xa nhưng bạn Hùng luôn đi học đúng giờ' nối với nhau bằng:",
         "options": [
-          "Cặp kết từ 'Tuy... nhưng...'",
           "Dấu hai chấm",
           "Dấu chấm hỏi",
-          "Biện pháp so sánh"
+          "Biện pháp so sánh",
+          "Cặp kết từ 'Tuy... nhưng...'"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Cặp kết từ tương phản Tuy... nhưng..."
       },
       {
         "question_stem": "Biện pháp tu từ lặp lại từ ngữ để nhấn mạnh ý, tạo nhịp điệu gọi là:",
         "options": [
           "Điệp từ, điệp ngữ",
+          "Ẩn dụ",
           "So sánh",
-          "Nhân hóa",
-          "Ẩn dụ"
+          "Nhân hóa"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Lặp từ/cụm từ có chủ đích là điệp từ, điệp ngữ."
@@ -3967,24 +4829,68 @@
       {
         "question_stem": "Câu ghép 'Hễ trời nắng gắt thì mặt đường lại bốc hơi nóng' biểu thị quan hệ:",
         "options": [
-          "Điều kiện – kết quả",
-          "Tương phản",
           "Tăng tiến",
-          "Lựa chọn"
+          "Lựa chọn",
+          "Điều kiện – kết quả",
+          "Tương phản"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Cặp kết từ 'Hễ... thì...' chỉ điều kiện – kết quả."
       },
       {
         "question_stem": "Trong câu 'Không những Nam học giỏi Toán mà bạn ấy còn vẽ rất đẹp', cặp kết từ biểu thị quan hệ:",
         "options": [
+          "Giả thiết",
           "Tăng tiến",
           "Nguyên nhân – kết quả",
+          "Tương phản"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "'Không những... mà còn...' chỉ quan hệ tăng tiến."
+      },
+      {
+        "question_stem": "Câu nào sau đây là CÂU GHÉP?",
+        "options": [
+          "Mùa thu, bầu trời trong xanh và mát mẻ.",
+          "Em rất yêu mái trường tiểu học thân thương.",
+          "Những chiếc lá vàng rơi đầy sân trường.",
+          "Gió thổi nhẹ, những chiếc lá vàng khẽ rơi trên sân."
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Có 2 vế C-V: (1) Gió / thổi nhẹ; (2) những chiếc lá vàng / khẽ rơi trên sân."
+      },
+      {
+        "question_stem": "Trong câu 'Hễ trời nắng gắt thì bà em lại tưới rau vào chiều muộn', cặp kết từ 'Hễ ... thì' biểu thị quan hệ:",
+        "options": [
+          "Điều kiện – kết quả",
           "Tương phản",
-          "Giả thiết"
+          "Tăng tiến",
+          "Nguyên nhân – mục đích"
         ],
         "correct_option_index": 0,
-        "explanation_vi": "'Không những... mà còn...' chỉ quan hệ tăng tiến."
+        "explanation_vi": "Cặp 'Hễ ... thì' nêu quan hệ điều kiện/giả thiết – kết quả."
+      },
+      {
+        "question_stem": "Hai câu 'Bé Na có một chú mèo trắng. Chú rất thích nằm sưởi nắng ngoài hiên.' liên kết với nhau bằng cách nào?",
+        "options": [
+          "Thay thế từ ngữ ('Chú' thay cho 'chú mèo trắng')",
+          "Lặp nguyên cả câu",
+          "Không liên kết",
+          "Dùng câu hỏi tu từ"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Dùng đại từ 'Chú' thay cho 'chú mèo trắng' -> phép thế."
+      },
+      {
+        "question_stem": "Biện pháp điệp ngữ trong câu 'Yêu biết mấy những dòng sông xanh, yêu biết mấy những cánh đồng lúa chín' có tác dụng:",
+        "options": [
+          "Đặt câu hỏi cho người đọc",
+          "Nhấn mạnh tình yêu sâu sắc, tha thiết với quê hương",
+          "Liệt kê tên các tỉnh thành",
+          "Giải thích cấu tạo dòng sông"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Điệp ngữ 'Yêu biết mấy' nhấn mạnh cảm xúc yêu quê hương."
       }
     ],
     "fill_pool": [
@@ -4007,6 +4913,16 @@
         "sentence_with_blank": "Cặp kết từ 'Chẳng những... mà còn...' biểu thị quan hệ _________.",
         "correct_word": "tăng tiến",
         "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Câu do hai hoặc nhiều vế câu có đủ chủ ngữ – vị ngữ ghép lại gọi là câu _________.",
+        "correct_word": "ghép",
+        "first_letter_hint": "g"
+      },
+      {
+        "sentence_with_blank": "Biện pháp lặp lại có chủ ý một từ hoặc cụm từ để nhấn mạnh gọi là _________ ngữ.",
+        "correct_word": "điệp",
+        "first_letter_hint": "đ"
       }
     ],
     "scramble_pool": [
@@ -4017,6 +4933,14 @@
       {
         "scrambled_text": "nhưng / Tuy / trời lạnh / vẫn / các bạn / đi học sớm / .",
         "correct_sentence": "Tuy trời lạnh nhưng các bạn vẫn đi học sớm."
+      },
+      {
+        "scrambled_text": "đàn / chim / đã / cất / tiếng / hót / vang / Mặt / trời / vừa / ló / rạng, / .",
+        "correct_sentence": "Mặt trời vừa ló rạng, đàn chim đã cất tiếng hót vang."
+      },
+      {
+        "scrambled_text": "học / giỏi, / bạn / Hoa / còn / rất / tích / cực / giúp / đỡ / bạn / bè / Không / những / .",
+        "correct_sentence": "Không những học giỏi, bạn Hoa còn rất tích cực giúp đỡ bạn bè."
       }
     ],
     "reading_pool": [
@@ -4033,6 +4957,22 @@
             "id": 2,
             "question": "Biện pháp ấy giúp nhấn mạnh điều gì về cây tre Việt Nam?",
             "answer": "Nhấn mạnh vai trò to lớn và phẩm chất anh hùng, gắn bó của cây tre với dân tộc."
+          }
+        ]
+      },
+      {
+        "passage_title": "Mùa chia tay mái trường tiểu học",
+        "passage_text": "Tháng Năm về, những chùm hoa phượng đỏ thắm rực sáng một góc sân trường. Thời gian trôi thật nhanh, chẳng mấy chốc chúng em đã hoàn thành năm năm học tiểu học. Em nhớ biết bao giọng giảng ấm áp của thầy cô, nhớ biết bao những buổi chiều cùng bạn ôn bài dưới gốc bàng thân quen.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tìm biện pháp tu từ điệp ngữ trong câu cuối đoạn văn.",
+            "answer": "Điệp ngữ 'nhớ biết bao'."
+          },
+          {
+            "id": 2,
+            "question": "Xác định các vế câu của câu ghép mở đầu đoạn văn.",
+            "answer": "Vế 1: Tháng Năm / về; Vế 2: những chùm hoa phượng đỏ thắm / rực sáng một góc sân trường."
           }
         ]
       }
@@ -4098,34 +5038,34 @@
       {
         "question_stem": "Tiếng 'cá' có thanh gì?",
         "options": [
-          "Thanh sắc",
-          "Thanh huyền",
           "Thanh nặng",
-          "Thanh hỏi"
+          "Thanh hỏi",
+          "Thanh huyền",
+          "Thanh sắc"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Dấu sắc trên chữ a."
       },
       {
         "question_stem": "Trong các tiếng sau, tiếng nào có âm 'ô'?",
         "options": [
-          "cô",
           "ca",
           "co",
-          "cơ"
+          "cơ",
+          "cô"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'Cô' chứa nguyên âm ô."
       },
       {
         "question_stem": "Tiếng 'bể' có thanh gì?",
         "options": [
-          "Thanh hỏi",
+          "Thanh nặng",
           "Thanh ngã",
-          "Thanh sắc",
-          "Thanh nặng"
+          "Thanh hỏi",
+          "Thanh sắc"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "'Bể' mang dấu hỏi."
       }
     ],
@@ -4164,7 +5104,7 @@
     "reading_pool": [
       {
         "passage_title": "Bài tập đọc hiểu / lời văn (Tiếng Việt 1)",
-        "passage_text": "Bà cho bé quả na chín. Bé khoanh tay nói cảm ơn bà.",
+        "passage_text": "Chiều nay bà ra vườn hái cho bé một quả na chín thơm lừng. Bé vui vẻ đón bằng hai tay, khoanh tay lễ phép nói lời cảm ơn bà.",
         "questions": [
           {
             "id": 1,
@@ -4229,45 +5169,45 @@
       {
         "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?",
         "options": [
-          "lá cờ",
           "ná cờ",
           "lá cò",
+          "lá cờ",
           "lã cờ"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Viết đúng là 'lá cờ'."
       },
       {
         "question_stem": "Tiếng 'mẹ' có âm đầu là gì?",
         "options": [
-          "m",
           "e",
           "n",
-          "b"
+          "b",
+          "m"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Âm đầu là m, vần là e."
       },
       {
         "question_stem": "Từ nào chỉ con vật biết bay?",
         "options": [
-          "chim sẻ",
-          "con cá",
           "con rùa",
-          "con mèo"
+          "chim sẻ",
+          "con mèo",
+          "con cá"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Chim sẻ biết bay."
       },
       {
         "question_stem": "Trong câu 'Bố đi làm', tiếng có âm đầu 'đ' là:",
         "options": [
-          "đi",
-          "bố",
           "làm",
-          "không có"
+          "đi",
+          "không có",
+          "bố"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Tiếng 'đi' có âm đầu đ."
       }
     ],
@@ -4371,45 +5311,45 @@
       {
         "question_stem": "Điền g hay gh: 'con ...à mái'?",
         "options": [
-          "gà",
           "ghà",
+          "gà",
           "gàh",
           "ghả"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Trước a, o, ô, ơ, u, ư dùng 'g'."
       },
       {
         "question_stem": "Điền ng hay ngh: 'lắng ...e'?",
         "options": [
-          "nghe",
-          "nge",
           "ngê",
-          "ngẽ"
+          "ngẽ",
+          "nge",
+          "nghe"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Trước e, ê, i dùng 'ngh'."
       },
       {
         "question_stem": "Từ nào có âm đầu 'ch'?",
         "options": [
+          "tre xanh",
           "chú chim",
           "con trâu",
-          "trăng tròn",
-          "tre xanh"
+          "trăng tròn"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "'Chú chim' có âm đầu ch."
       },
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
-          "ghi nhớ",
+          "ghì nhớ",
           "gi nhớ",
           "gì nhớ",
-          "ghì nhớ"
+          "ghi nhớ"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "gh đứng trước i -> ghi nhớ."
       }
     ],
@@ -4525,9 +5465,9 @@
         "question_stem": "Từ nào có tiếng chứa vần 'ât'?",
         "options": [
           "mặt đất",
-          "bàn học",
           "cam sành",
-          "xe đạp"
+          "xe đạp",
+          "bàn học"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Đất = đ + ât + sắc."
@@ -4535,23 +5475,23 @@
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
-          "cẩn thận",
+          "cần thận",
           "cẩn thặn",
-          "cẫn thận",
-          "cần thận"
+          "cẩn thận",
+          "cẫn thận"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Viết đúng là 'cẩn thận'."
       },
       {
         "question_stem": "Trong câu 'Bé tập hát', tiếng có vần 'âp' là:",
         "options": [
-          "tập",
           "bé",
+          "tập",
           "hát",
           "không có"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "t + âp + nặng = tập."
       }
     ],
@@ -4656,9 +5596,9 @@
         "question_stem": "Tiếng 'sách' chứa vần gì?",
         "options": [
           "ach",
-          "anh",
           "ac",
-          "ang"
+          "ang",
+          "anh"
         ],
         "correct_option_index": 0,
         "explanation_vi": "s + ach + sắc = sách."
@@ -4666,21 +5606,21 @@
       {
         "question_stem": "Từ nào có tiếng chứa vần 'anh'?",
         "options": [
-          "cành chanh",
-          "bông hồng",
           "con công",
-          "đồng hồ"
+          "đồng hồ",
+          "bông hồng",
+          "cành chanh"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Cành, chanh đều có vần anh."
       },
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
           "sạch sẽ",
+          "xạch sẻ",
           "sạch sẻ",
-          "xạch sẽ",
-          "xạch sẻ"
+          "xạch sẽ"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Viết đúng là 'sạch sẽ'."
@@ -4688,12 +5628,12 @@
       {
         "question_stem": "Đồ vật nào dùng để đọc mỗi ngày?",
         "options": [
-          "quyển sách",
+          "cái nồi",
           "cái chổi",
-          "đôi dép",
-          "cái nồi"
+          "quyển sách",
+          "đôi dép"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Quyển sách dùng để đọc."
       }
     ],
@@ -4797,43 +5737,43 @@
       {
         "question_stem": "Từ nào chứa vần 'oa'?",
         "options": [
-          "bông hoa",
-          "cây tre",
           "quả cam",
-          "bút mực"
+          "bút mực",
+          "bông hoa",
+          "cây tre"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Hoa = h + oa."
       },
       {
         "question_stem": "Từ nào chứa vần 'uân'?",
         "options": [
-          "mùa xuân",
           "mùa thu",
           "mùa hè",
+          "mùa xuân",
           "mùa đông"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Xuân = x + uân."
       },
       {
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
+          "khõe mạnh",
           "khỏe mạnh",
           "khẻo mạnh",
-          "khỏe mạh",
-          "khõe mạnh"
+          "khỏe mạh"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Viết đúng là 'khỏe mạnh'."
       },
       {
         "question_stem": "Trong câu 'Chim oanh hót líu lo', tiếng có vần 'oanh' là:",
         "options": [
           "oanh",
-          "chim",
           "hót",
-          "líu"
+          "líu",
+          "chim"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Tiếng 'oanh' có vần oanh."
@@ -4939,21 +5879,21 @@
       {
         "question_stem": "Từ nào chỉ người thân trong gia đình?",
         "options": [
-          "ông bà",
           "cái bảng",
           "xe buýt",
-          "bông hoa"
+          "bông hoa",
+          "ông bà"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Ông bà là người thân."
       },
       {
         "question_stem": "Khi nhận quà từ người lớn, bé nên làm gì?",
         "options": [
           "Đưa hai tay nhận và nói lời cảm ơn",
-          "Cầm một tay rồi chạy đi",
           "Không nói gì",
-          "Bỏ xuống đất"
+          "Bỏ xuống đất",
+          "Cầm một tay rồi chạy đi"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Lễ phép nhận bằng hai tay và cảm ơn."
@@ -4962,9 +5902,9 @@
         "question_stem": "Từ nào viết ĐÚNG chính tả?",
         "options": [
           "yêu thương",
-          "iêu thương",
           "yêu thươg",
-          "iu thương"
+          "iu thương",
+          "iêu thương"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Viết đúng là 'yêu thương'."
@@ -4972,12 +5912,12 @@
       {
         "question_stem": "Câu nào thể hiện tình cảm yêu thương gia đình?",
         "options": [
-          "Em luôn giúp đỡ mẹ quét nhà.",
           "Em vứt đồ chơi bừa bãi.",
           "Em không nghe lời bố.",
-          "Em hay cãi nhau với em."
+          "Em hay cãi nhau với em.",
+          "Em luôn giúp đỡ mẹ quét nhà."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Giúp đỡ mẹ thể hiện lòng hiếu thảo."
       }
     ],
@@ -5081,32 +6021,32 @@
       {
         "question_stem": "Ai là người dạy dỗ chúng em ở trường?",
         "options": [
-          "Thầy cô giáo",
+          "Bác nông dân",
           "Bác thợ mộc",
           "Chú lái tàu",
-          "Bác nông dân"
+          "Thầy cô giáo"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Thầy cô giáo dạy dỗ học sinh."
       },
       {
         "question_stem": "Khi gặp thầy cô ở sân trường, em cần làm gì?",
         "options": [
-          "Khoanh tay lễ phép chào thầy cô",
-          "Quay mặt đi chỗ khác",
           "Chạy thật nhanh qua",
-          "Đứng im không nói"
+          "Khoanh tay lễ phép chào thầy cô",
+          "Đứng im không nói",
+          "Quay mặt đi chỗ khác"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Học sinh cần lễ phép chào hỏi thầy cô."
       },
       {
         "question_stem": "Từ nào chỉ đồ dùng học tập?",
         "options": [
           "thước kẻ",
-          "cái chảo",
           "chiếc gối",
-          "cái xô"
+          "cái xô",
+          "cái chảo"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Thước kẻ là đồ dùng học tập."
@@ -5114,12 +6054,12 @@
       {
         "question_stem": "Ở lớp, chúng em cần đối xử với bạn bè thế nào?",
         "options": [
-          "Đoàn kết, giúp đỡ nhau cùng tiến bộ",
-          "Trêu chọc bạn",
           "Không cho bạn mượn bút",
-          "Gây ồn ào"
+          "Gây ồn ào",
+          "Đoàn kết, giúp đỡ nhau cùng tiến bộ",
+          "Trêu chọc bạn"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Cần đoàn kết và giúp đỡ bạn."
       }
     ],
@@ -5224,9 +6164,9 @@
         "question_stem": "Hành động nào giúp bảo vệ môi trường?",
         "options": [
           "Bỏ rác đúng nơi quy định và trồng cây xanh",
-          "Vứt rác ra sân trường",
           "Bẻ cành hái hoa công viên",
-          "Để nước chảy lãng phí"
+          "Để nước chảy lãng phí",
+          "Vứt rác ra sân trường"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Bỏ rác đúng nơi và trồng cây bảo vệ môi trường."
@@ -5234,34 +6174,34 @@
       {
         "question_stem": "Cây xanh mang lại lợi ích gì cho con người?",
         "options": [
-          "Cho bóng mát, không khí trong lành và quả ngọt",
           "Làm bẩn đường phố",
           "Gây ồn ào",
-          "Không có ích gì"
+          "Không có ích gì",
+          "Cho bóng mát, không khí trong lành và quả ngọt"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Cây xanh giúp điều hòa không khí và cho bóng mát."
       },
       {
         "question_stem": "Từ nào chỉ hiện tượng thiên nhiên?",
         "options": [
-          "mưa rào",
           "cái cặp",
+          "mưa rào",
           "bàn học",
           "bút màu"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Mưa rào là hiện tượng thiên nhiên."
       },
       {
         "question_stem": "Tiếng 'gió' viết đúng âm đầu là:",
         "options": [
-          "gi",
-          "d",
           "r",
-          "tr"
+          "gi",
+          "tr",
+          "d"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Viết đúng là 'gió'."
       }
     ],
@@ -5365,34 +6305,34 @@
       {
         "question_stem": "Từ nào dưới đây viết ĐÚNG chính tả?",
         "options": [
-          "rèn luyện",
-          "dèn luyện",
           "rèn luyên",
-          "gièn luyện"
+          "gièn luyện",
+          "rèn luyện",
+          "dèn luyện"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Viết đúng là 'rèn luyện'."
       },
       {
         "question_stem": "Câu nào dưới đây có đủ ý và đúng chính tả?",
         "options": [
-          "Em đã hoàn thành chương trình lớp 1.",
-          "Em đã hoàn thành lớp.",
           "chương trình lớp 1 em.",
-          "em đi học lớp 1"
+          "em đi học lớp 1",
+          "Em đã hoàn thành lớp.",
+          "Em đã hoàn thành chương trình lớp 1."
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Đầu câu viết hoa, cuối câu có dấu chấm, đủ ý."
       },
       {
         "question_stem": "Từ trái nghĩa với 'chăm chỉ' là:",
         "options": [
-          "lười biếng",
           "ngoan ngoãn",
           "thật thà",
+          "lười biếng",
           "vui vẻ"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Chăm chỉ trái nghĩa lười biếng."
       },
       {

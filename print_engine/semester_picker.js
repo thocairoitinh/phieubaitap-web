@@ -192,7 +192,7 @@
         state.grade = "";
         try {
             const ctx = JSON.parse(document.getElementById("json-current-context")?.textContent || "{}");
-            if (ctx.lang && idxMap[ctx.lang] && !langName(ctx.lang).toLowerCase().includes("tiếng anh")) {
+            if (ctx.lang && idxMap[ctx.lang]) {
                 state.lang = ctx.lang;
             }
             state.grade = String(ctx.grade || "");

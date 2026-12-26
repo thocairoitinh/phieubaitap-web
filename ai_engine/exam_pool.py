@@ -270,7 +270,7 @@ def compose_reading_section(reading_candidates: List[dict], needed_questions: in
 DEFAULT_STYLE_CURRICULUM = {
     "exam_toeic": (db_router.TOEIC_BOOK, 3, "TOEIC 450+ Unit 1: Photographs & Office Routines (Part 1 & 2)"),
     "exam_toefl": (db_router.TOEFL_BOOK, 1, "TOEFL Primary Step 1: School Life & Everyday Objects"),
-    "exam_thpt": ("Global Success", 12, "Đề Thi Tốt Nghiệp THPT 2025 — Chuẩn Bộ GD&ĐT (40 Câu / 50 Phút)"),
+    "exam_thpt": ("Global Success", 12, "Đề Thi Tốt Nghiệp THPT 2026 — Chuẩn Bộ GD&ĐT (40 Câu / 50 Phút)"),
     "exam_lop10": ("Global Success", 9, "Đề Tuyển Sinh Vào Lớp 10 THPT (Chuẩn Sở GD&ĐT — 40 Câu)"),
     "exam_trangnguyen": ("Tiếng Việt Tiểu Học (Kết Nối Tri Thức)", 3, "Tuần 22: Biện Pháp So Sánh, Nhân Hóa & Luyện Thi Trạng Nguyên"),
     "exam_hsk12": ("Tiếng Trung HSK & Hán Ngữ", 1, "Bài 1: Xin chào (你好 - Nǐ hǎo)"),

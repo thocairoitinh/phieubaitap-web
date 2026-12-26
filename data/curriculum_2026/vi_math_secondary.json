@@ -48,45 +48,45 @@
       {
         "question_stem": "Kết quả của phép tính 3² · 3³ viết dưới dạng một lũy thừa là:",
         "options": [
-          "3⁵",
           "3⁶",
+          "3⁵",
           "9⁵",
           "6⁵"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Áp dụng công thức a^m · a^n = a^(m+n): 3² · 3³ = 3^(2+3) = 3⁵."
       },
       {
         "question_stem": "Giá trị của biểu thức 2⁴ + 5² - 2026⁰ là:",
         "options": [
+          "18",
           "40",
           "41",
-          "25",
-          "18"
+          "25"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "2⁴ = 16, 5² = 25, 2026⁰ = 1 -> 16 + 25 - 1 = 40."
       },
       {
         "question_stem": "Trong các số sau, số nào là số nguyên tố?",
         "options": [
-          "29",
-          "27",
           "35",
-          "39"
+          "39",
+          "29",
+          "27"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "29 chỉ có hai ước là 1 và 29 nên là số nguyên tố (27 ⋮ 3, 35 ⋮ 5, 39 ⋮ 3)."
       },
       {
         "question_stem": "Tìm chữ số x để số tự nhiên 45x chia hết cho cả 2, 3, 5 và 9.",
         "options": [
-          "x = 0",
-          "x = 5",
           "x = 9",
-          "x = 4"
+          "x = 0",
+          "x = 4",
+          "x = 5"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Chia hết cho cả 2 và 5 nên tận cùng x = 0; khi đó 4 + 5 + 0 = 9 chia hết cho 3 và 9."
       }
     ],
@@ -194,45 +194,45 @@
       {
         "question_stem": "Kết quả của phép tính (-24) + 16 là:",
         "options": [
-          "-8",
+          "40",
           "8",
           "-40",
-          "40"
+          "-8"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Hai số nguyên trái dấu: -(24 - 16) = -8."
       },
       {
         "question_stem": "Tính nhanh giá trị biểu thức: (-125) · 7 · (-8).",
         "options": [
-          "7000",
-          "-7000",
           "700",
-          "-700"
+          "-700",
+          "7000",
+          "-7000"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "[(-125) · (-8)] · 7 = 1000 · 7 = 7000."
       },
       {
         "question_stem": "Trong các hình sau: Hình vuông, Hình tròn, Hình chữ nhật, Hình bình hành, hình nào có tâm đối xứng nhưng KHÔNG có trục đối xứng (trong trường hợp tổng quát)?",
         "options": [
-          "Hình bình hành",
           "Hình vuông",
           "Hình chữ nhật",
-          "Hình tròn"
+          "Hình tròn",
+          "Hình bình hành"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Hình bình hành luôn nhận giao điểm hai đường chéo làm tâm đối xứng nhưng không có trục đối xứng."
       },
       {
         "question_stem": "Tìm x ∈ Z biết: 2x - 15 = -27.",
         "options": [
-          "x = -6",
-          "x = 6",
           "x = -21",
-          "x = 21"
+          "x = -6",
+          "x = 21",
+          "x = 6"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "2x = -27 + 15 = -12 => x = -12 : 2 = -6."
       }
     ],
@@ -340,45 +340,45 @@
       {
         "question_stem": "Tìm hai số x và y biết x/3 = y/5 và x + y = 32.",
         "options": [
-          "x = 12; y = 20",
+          "x = 10; y = 22",
           "x = 15; y = 17",
           "x = 9; y = 23",
-          "x = 10; y = 22"
+          "x = 12; y = 20"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Áp dụng tính chất dãy tỉ số bằng nhau: x/3 = y/5 = (x+y)/(3+5) = 32/8 = 4 => x = 12, y = 20."
       },
       {
         "question_stem": "Giá trị của biểu thức √49 + √25 - √16 là:",
         "options": [
+          "10",
           "8",
           "16",
-          "6",
-          "10"
+          "6"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "√49 = 7, √25 = 5, √16 = 4 => 7 + 5 - 4 = 8."
       },
       {
         "question_stem": "Trong các số sau: 3/7; -2,5; √2; 0, số nào là số vô tỉ?",
         "options": [
+          "0",
           "√2",
           "3/7",
-          "-2,5",
-          "0"
+          "-2,5"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "√2 = 1,41421356... là số thập phân vô hạn không tuần hoàn nên là số vô tỉ."
       },
       {
         "question_stem": "Cho tam giác ABC cân tại A có góc ở đỉnh A = 50°. Số đo góc ở đáy B là:",
         "options": [
-          "65°",
-          "50°",
           "80°",
-          "70°"
+          "70°",
+          "65°",
+          "50°"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Tam giác cân tại A nên góc B = góc C = (180° - 50°) : 2 = 65°."
       }
     ],
@@ -486,12 +486,12 @@
       {
         "question_stem": "Giá trị của biểu thức x² - 4x + 4 tại x = 102 là:",
         "options": [
-          "10.000",
           "1.000",
           "10.404",
-          "9.604"
+          "9.604",
+          "10.000"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Ta có x² - 4x + 4 = (x - 2)². Thay x = 102 ta được (102 - 2)² = 100² = 10.000."
       },
       {
@@ -508,12 +508,12 @@
       {
         "question_stem": "Cho tam giác ABC có M là trung điểm AB, N là trung điểm AC và cạnh BC = 16 cm. Độ dài đường trung bình MN bằng:",
         "options": [
-          "8 cm",
+          "4 cm",
           "16 cm",
           "32 cm",
-          "4 cm"
+          "8 cm"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Đường trung bình của tam giác song song với cạnh thứ ba và bằng nửa cạnh ấy: MN = BC : 2 = 8 (cm)."
       },
       {
@@ -632,45 +632,45 @@
       {
         "question_stem": "Phương trình bậc hai x² - 5x + 6 = 0 có tập nghiệm là:",
         "options": [
-          "S = {2; 3}",
           "S = {-2; -3}",
           "S = {1; 6}",
+          "S = {2; 3}",
           "S = {-1; -6}"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Ta có a + b + c = 1 - 5 + 6 ≠ 0; nhẩm theo Viète: x₁ + x₂ = 5 và x₁·x₂ = 6 => hai nghiệm là 2 và 3."
       },
       {
         "question_stem": "Parabol (P): y = x² và đường thẳng (d): y = 2x + 3 cắt nhau tại hai điểm có hoành độ là:",
         "options": [
-          "x = -1 và x = 3",
+          "x = -1 và x = -3",
           "x = 1 và x = -3",
-          "x = 1 và x = 3",
-          "x = -1 và x = -3"
+          "x = -1 và x = 3",
+          "x = 1 và x = 3"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Phương trình hoành độ giao điểm: x² - 2x - 3 = 0 (a - b + c = 0) => x₁ = -1, x₂ = 3."
       },
       {
         "question_stem": "Trong tam giác ABC vuông tại A, biết AB = 6 cm, AC = 8 cm. Giá trị của sin C bằng:",
         "options": [
-          "3/5 (0,6)",
-          "4/5 (0,8)",
           "3/4 (0,75)",
-          "4/3"
+          "3/5 (0,6)",
+          "4/3",
+          "4/5 (0,8)"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Cạnh huyền BC = √(6² + 8²) = 10 cm. Khi đó sin C = AB / BC = 6/10 = 3/5."
       },
       {
         "question_stem": "Tứ giác ABCD nội tiếp đường tròn (O) có góc A = 75°. Số đo của góc đối diện C bằng:",
         "options": [
-          "105°",
           "75°",
           "115°",
-          "95°"
+          "95°",
+          "105°"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Trong tứ giác nội tiếp, tổng hai góc đối diện bằng 180° nên góc C = 180° - 75° = 105°."
       }
     ],
@@ -754,6 +754,12 @@
         "phonetic": "",
         "meaning_vi": "8 × 9 = 72.",
         "image_keyword": "science"
+      },
+      {
+        "word": "Ước chung lớn nhất",
+        "phonetic": "",
+        "meaning_vi": "Số lớn nhất chia hết đồng thời hai số",
+        "image_keyword": "math"
       }
     ],
     "matching_pool": [
@@ -772,6 +778,14 @@
       {
         "q": "3⁴",
         "a": "81"
+      },
+      {
+        "q": "Số đối của -15",
+        "a": "15"
+      },
+      {
+        "q": "2³ × 2²",
+        "a": "2⁵ = 32"
       }
     ],
     "mcq_pool": [
@@ -779,9 +793,9 @@
         "question_stem": "Số nào sau đây là số nguyên tố?",
         "options": [
           "17",
-          "15",
           "21",
-          "27"
+          "27",
+          "15"
         ],
         "correct_option_index": 0,
         "explanation_vi": "17 chỉ chia hết cho 1 và 17."
@@ -789,43 +803,43 @@
       {
         "question_stem": "Ước chung lớn nhất của 18 và 24 là:",
         "options": [
+          "2",
           "6",
           "3",
-          "12",
-          "2"
+          "12"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "18 = 2×3², 24 = 2³×3 => ƯCLN = 6."
       },
       {
         "question_stem": "Kết quả của phép tính (-12) + 7 là:",
         "options": [
-          "-5",
-          "5",
           "-19",
-          "19"
+          "19",
+          "-5",
+          "5"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "(-12) + 7 = -5."
       },
       {
         "question_stem": "Giá trị của 2³ × 3² bằng:",
         "options": [
-          "72",
-          "36",
           "54",
-          "18"
+          "18",
+          "36",
+          "72"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "8 × 9 = 72."
       },
       {
         "question_stem": "Số nào chia hết cho cả 2, 3 và 5?",
         "options": [
           "120",
+          "135",
           "125",
-          "130",
-          "135"
+          "130"
         ],
         "correct_option_index": 0,
         "explanation_vi": "120 tận cùng 0 và 1+2+0=3 chia hết cho 3."
@@ -834,12 +848,100 @@
         "question_stem": "Chu vi hình lục giác đều có cạnh 5 cm là:",
         "options": [
           "30 cm",
+          "35 cm",
           "25 cm",
-          "20 cm",
-          "35 cm"
+          "20 cm"
         ],
         "correct_option_index": 0,
         "explanation_vi": "6 × 5 = 30 cm."
+      },
+      {
+        "question_stem": "Tập hợp các ước tự nhiên của 12 gồm bao nhiêu phần tử?",
+        "options": [
+          "6",
+          "5",
+          "8",
+          "4"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Ư(12) = {1; 2; 3; 4; 6; 12} -> 6 phần tử."
+      },
+      {
+        "question_stem": "Kết quả của phép tính (-18) + 25 là:",
+        "options": [
+          "7",
+          "-7",
+          "43",
+          "-43"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "25 - 18 = 7."
+      },
+      {
+        "question_stem": "Số nào sau đây chia hết cho cả 2, 3 và 5?",
+        "options": [
+          "115",
+          "130",
+          "145",
+          "120"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "120 tận cùng 0 (chia hết 2, 5) và 1+2+0=3 (chia hết 3)."
+      },
+      {
+        "question_stem": "Bội chung nhỏ nhất của 6 và 8 là:",
+        "options": [
+          "24",
+          "12",
+          "48",
+          "16"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "BCNN(6, 8) = 24."
+      },
+      {
+        "question_stem": "Hình bình hành có hai cạnh kề bằng 5 cm và 8 cm. Chu vi của hình bình hành là:",
+        "options": [
+          "40 cm",
+          "13 cm",
+          "20 cm",
+          "26 cm"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chu vi = 2 × (5 + 8) = 26 cm."
+      },
+      {
+        "question_stem": "Hình nào sau đây có cả trục đối xứng và tâm đối xứng?",
+        "options": [
+          "Hình thang cân",
+          "Tam giác đều",
+          "Hình chữ nhật",
+          "Hình bình hành không phải hình thoi"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Hình chữ nhật có 2 trục đối xứng và 1 tâm đối xứng."
+      },
+      {
+        "question_stem": "Giá trị của biểu thức 3² + 4 × 5 là:",
+        "options": [
+          "26",
+          "29",
+          "49",
+          "65"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "9 + 20 = 29."
+      },
+      {
+        "question_stem": "[Đúng/Sai - CV 7991] Phát biểu nào sau đây ĐÚNG về số nguyên?",
+        "options": [
+          "Tích hai số nguyên âm là số nguyên âm.",
+          "Tổng hai số nguyên đối nhau bằng 1.",
+          "Số 0 là số nguyên dương nhỏ nhất.",
+          "Mọi số nguyên âm đều nhỏ hơn 0."
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mọi số nguyên âm đều nhỏ hơn 0."
       }
     ],
     "fill_pool": [
@@ -862,6 +964,16 @@
         "sentence_with_blank": "Kết quả 5² - 10 là _________.",
         "correct_word": "15",
         "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Số nguyên tố chẵn duy nhất là số _________.",
+        "correct_word": "2",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Kết quả phép tính (-4) × (-7) là _________.",
+        "correct_word": "28",
+        "first_letter_hint": "2"
       }
     ],
     "scramble_pool": [
@@ -872,6 +984,14 @@
       {
         "scrambled_text": "0 / Tổng / hai số đối nhau / bằng / .",
         "correct_sentence": "Tổng hai số đối nhau bằng 0."
+      },
+      {
+        "scrambled_text": "nguyên / âm / đều / nhỏ / hơn / số / không / Mọi / số / .",
+        "correct_sentence": "Mọi số nguyên âm đều nhỏ hơn số không."
+      },
+      {
+        "scrambled_text": "bằng / không / Tổng / hai / số / nguyên / đối / nhau / luôn / .",
+        "correct_sentence": "Tổng hai số nguyên đối nhau luôn bằng không."
       }
     ],
     "reading_pool": [
@@ -888,6 +1008,22 @@
             "id": 2,
             "question": "Khi đó mỗi tổ có bao nhiêu nam và bao nhiêu nữ?",
             "answer": "4 nam và 3 nữ."
+          }
+        ]
+      },
+      {
+        "passage_title": "Chia nhóm học sinh đi trải nghiệm",
+        "passage_text": "Khối 6 có 36 bạn nam và 48 bạn nữ tham gia hoạt động trải nghiệm. Thầy tổng phụ trách muốn chia đều cả nam và nữ vào các tổ sao cho số tổ là nhiều nhất có thể.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Có thể chia được nhiều nhất bao nhiêu tổ?",
+            "answer": "12 tổ vì ƯCLN(36, 48) = 12."
+          },
+          {
+            "id": 2,
+            "question": "Khi đó mỗi tổ có bao nhiêu bạn nam và bao nhiêu bạn nữ?",
+            "answer": "3 bạn nam và 4 bạn nữ."
           }
         ]
       }
@@ -918,6 +1054,12 @@
         "phonetic": "",
         "meaning_vi": "|-3,5| = 3,5.",
         "image_keyword": "science"
+      },
+      {
+        "word": "Giá trị tuyệt đối |x|",
+        "phonetic": "",
+        "meaning_vi": "Khoảng cách từ điểm x đến điểm 0 trên trục số",
+        "image_keyword": "math"
       }
     ],
     "matching_pool": [
@@ -936,49 +1078,57 @@
       {
         "q": "Tổng 3 góc tam giác",
         "a": "180°"
+      },
+      {
+        "q": "√49",
+        "a": "7"
+      },
+      {
+        "q": "Hai góc đối đỉnh",
+        "a": "Luôn bằng nhau"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Căn bậc hai số học của 49 là:",
         "options": [
-          "7",
           "-7",
           "49",
-          "14"
+          "14",
+          "7"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "√49 = 7 (số không âm)."
       },
       {
         "question_stem": "Kết quả của phép tính (-1/2)³ là:",
         "options": [
-          "-1/8",
           "1/8",
+          "-1/8",
           "-1/6",
           "-3/2"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "(-1/2)³ = -1/8."
       },
       {
         "question_stem": "Tổng ba góc trong của một tam giác luôn bằng:",
         "options": [
-          "180°",
-          "90°",
           "360°",
-          "120°"
+          "120°",
+          "180°",
+          "90°"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Định lí tổng 3 góc trong tam giác = 180°."
       },
       {
         "question_stem": "Giá trị tuyệt đối |-3,5| bằng:",
         "options": [
           "3,5",
-          "-3,5",
           "0",
-          "7"
+          "7",
+          "-3,5"
         ],
         "correct_option_index": 0,
         "explanation_vi": "|-3,5| = 3,5."
@@ -986,24 +1136,101 @@
       {
         "question_stem": "Số nào sau đây là số vô tỉ?",
         "options": [
-          "√2",
           "0,5",
           "-3/4",
+          "√2",
           "√9"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "√2 là số thập phân vô hạn không tuần hoàn."
       },
       {
         "question_stem": "Hai góc đối đỉnh thì luôn:",
         "options": [
+          "Phụ nhau",
+          "Kề nhau",
+          "Bằng nhau",
+          "Bù nhau"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Hai góc đối đỉnh luôn bằng nhau."
+      },
+      {
+        "question_stem": "Giá trị của |-3,5| là:",
+        "options": [
+          "-3,5",
+          "0",
+          "3,5",
+          "35"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Giá trị tuyệt đối của số âm là số đối của nó: 3,5."
+      },
+      {
+        "question_stem": "Kết quả phép tính (2/3)³ là:",
+        "options": [
+          "8/27",
+          "6/9",
+          "8/9",
+          "6/27"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2³/3³ = 8/27."
+      },
+      {
+        "question_stem": "Nếu một đường thẳng cắt hai đường thẳng song song thì hai góc so le trong:",
+        "options": [
           "Bằng nhau",
           "Bù nhau",
           "Phụ nhau",
-          "Kề nhau"
+          "Có tổng bằng 90°"
         ],
         "correct_option_index": 0,
-        "explanation_vi": "Hai góc đối đỉnh luôn bằng nhau."
+        "explanation_vi": "Tính chất hai đường thẳng song song: hai góc so le trong bằng nhau."
+      },
+      {
+        "question_stem": "Cho ΔABC = ΔMNP, biết AB = 5 cm, góc B = 60°. Độ dài cạnh MN bằng:",
+        "options": [
+          "60 cm",
+          "10 cm",
+          "2,5 cm",
+          "5 cm"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Hai cạnh tương ứng của hai tam giác bằng nhau: MN = AB = 5 cm."
+      },
+      {
+        "question_stem": "Làm tròn số 3,14159 với độ chính xác 0,005 (hàng phần trăm) ta được:",
+        "options": [
+          "3,15",
+          "3,1",
+          "3,142",
+          "3,14"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Chữ số hàng phần nghìn là 1 < 5 -> giữ nguyên 3,14."
+      },
+      {
+        "question_stem": "Tổng số đo ba góc trong một tam giác luôn bằng:",
+        "options": [
+          "90°",
+          "360°",
+          "180°",
+          "270°"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Định lý tổng ba góc của tam giác bằng 180°."
+      },
+      {
+        "question_stem": "[Đúng/Sai - CV 7991] Phát biểu nào sau đây ĐÚNG về tiên đề Euclid?",
+        "options": [
+          "Hai góc đồng vị luôn bù nhau.",
+          "Qua một điểm nằm ngoài đường thẳng chỉ có duy nhất một đường thẳng song song với đường thẳng đó.",
+          "Qua một điểm ngoài đường thẳng kẻ được vô số đường song song.",
+          "Hai đường thẳng phân biệt luôn cắt nhau."
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Nội dung chính xác của Tiên đề Euclid."
       }
     ],
     "fill_pool": [
@@ -1026,6 +1253,11 @@
         "sentence_with_blank": "Nếu góc A = 50° và góc B = 60° thì góc C bằng _________ độ.",
         "correct_word": "70",
         "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Hai góc kề bù có tổng số đo bằng _________ độ.",
+        "correct_word": "180",
+        "first_letter_hint": "1"
       }
     ],
     "scramble_pool": [
@@ -1036,6 +1268,14 @@
       {
         "scrambled_text": "180 độ / bằng / Tổng ba góc / tam giác / của một / .",
         "correct_sentence": "Tổng ba góc của một tam giác bằng 180 độ."
+      },
+      {
+        "scrambled_text": "đỉnh / thì / luôn / có / số / đo / bằng / nhau / Hai / góc / đối / .",
+        "correct_sentence": "Hai góc đối đỉnh thì luôn có số đo bằng nhau."
+      },
+      {
+        "scrambled_text": "giác / bằng / 180 / độ / Tổng / số / đo / ba / góc / trong / tam / .",
+        "correct_sentence": "Tổng số đo ba góc trong tam giác bằng 180 độ."
       }
     ],
     "reading_pool": [
@@ -1052,6 +1292,22 @@
             "id": 2,
             "question": "Tính số đo góc ACD.",
             "answer": "30° (vì CD là tia phân giác góc C)."
+          }
+        ]
+      },
+      {
+        "passage_title": "Biểu đồ tỉ lệ học lực khối 7",
+        "passage_text": "Khối 7 của trường có 200 học sinh. Cuối học kỳ I, tỉ lệ học sinh đạt mức Tốt là 35%, mức Khá là 45%, còn lại là mức Đạt.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tỉ lệ phần trăm học sinh đạt mức Đạt là bao nhiêu?",
+            "answer": "20% (100% - 35% - 45%)."
+          },
+          {
+            "id": 2,
+            "question": "Có bao nhiêu học sinh khối 7 đạt mức Tốt?",
+            "answer": "70 học sinh (200 × 35%)."
           }
         ]
       }
@@ -1082,6 +1338,12 @@
         "phonetic": "",
         "meaning_vi": "Dấu hiệu nhận biết hình chữ nhật.",
         "image_keyword": "science"
+      },
+      {
+        "word": "Đường trung bình tam giác",
+        "phonetic": "",
+        "meaning_vi": "Song song cạnh thứ ba và bằng nửa cạnh ấy",
+        "image_keyword": "math"
       }
     ],
     "matching_pool": [
@@ -1100,40 +1362,44 @@
       {
         "q": "Hình thoi có 1 góc vuông",
         "a": "Hình vuông"
+      },
+      {
+        "q": "(a - b)²",
+        "a": "a² - 2ab + b²"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Khai triển hằng đẳng thức (x + 3)² ta được:",
         "options": [
-          "x² + 6x + 9",
-          "x² + 9",
           "x² + 3x + 9",
-          "x² - 6x + 9"
+          "x² - 6x + 9",
+          "x² + 9",
+          "x² + 6x + 9"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "(a+b)² = a² + 2ab + b²."
       },
       {
         "question_stem": "Phân tích đa thức x² - 25 thành nhân tử ta được:",
         "options": [
-          "(x - 5)(x + 5)",
           "(x - 5)²",
           "(x + 5)²",
-          "x(x - 25)"
+          "x(x - 25)",
+          "(x - 5)(x + 5)"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "a² - b² = (a-b)(a+b)."
       },
       {
         "question_stem": "Tổng số đo bốn góc của một tứ giác là:",
         "options": [
-          "360°",
-          "180°",
           "270°",
-          "540°"
+          "540°",
+          "180°",
+          "360°"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Tổng 4 góc tứ giác bằng 360°."
       },
       {
@@ -1150,24 +1416,101 @@
       {
         "question_stem": "Kết quả phép chia 12x³y² : 4xy là:",
         "options": [
-          "3x²y",
           "3xy",
           "8x²y",
+          "3x²y",
           "3x³y"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "12:4 = 3; x³:x = x²; y²:y = y."
       },
       {
         "question_stem": "Đường trung bình của tam giác có độ dài bằng:",
         "options": [
           "Nửa cạnh thứ ba",
+          "1/3 cạnh thứ ba",
           "Cạnh thứ ba",
-          "Gấp đôi cạnh thứ ba",
-          "1/3 cạnh thứ ba"
+          "Gấp đôi cạnh thứ ba"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Tính chất đường trung bình tam giác."
+      },
+      {
+        "question_stem": "Khai triển hằng đẳng thức (x - 3)² ta được:",
+        "options": [
+          "x² - 9",
+          "x² - 6x + 9",
+          "x² - 3x + 9",
+          "x² + 6x + 9"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "(a - b)² = a² - 2ab + b²."
+      },
+      {
+        "question_stem": "Phân tích đa thức 3x² - 6x thành nhân tử ta được:",
+        "options": [
+          "3x(x - 6)",
+          "3(x² - 2)",
+          "3x(x - 2)",
+          "x(3x - 2)"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Đặt nhân tử chung 3x."
+      },
+      {
+        "question_stem": "Tổng số đo bốn góc của một tứ giác lồi luôn bằng:",
+        "options": [
+          "270°",
+          "540°",
+          "180°",
+          "360°"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Định lý tổng các góc của tứ giác bằng 360°."
+      },
+      {
+        "question_stem": "Tứ giác có hai đường chéo bằng nhau và cắt nhau tại trung điểm mỗi đường là:",
+        "options": [
+          "Hình bình hành thường",
+          "Hình thoi",
+          "Hình thang cân",
+          "Hình chữ nhật"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dấu hiệu nhận biết hình chữ nhật."
+      },
+      {
+        "question_stem": "Cho ΔABC có M, N lần lượt là trung điểm AB, AC và BC = 14 cm. Độ dài MN là:",
+        "options": [
+          "7 cm",
+          "14 cm",
+          "3,5 cm",
+          "28 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "MN là đường trung bình => MN = BC/2 = 7 cm."
+      },
+      {
+        "question_stem": "Giá trị của biểu thức x² + 2x + 1 tại x = 99 là:",
+        "options": [
+          "10 000",
+          "9 900",
+          "9 801",
+          "1 000"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "(x + 1)² = 100² = 10 000."
+      },
+      {
+        "question_stem": "[Đúng/Sai - CV 7991] Phát biểu nào sau đây ĐÚNG về hình thoi?",
+        "options": [
+          "Hình thoi không phải là hình bình hành.",
+          "Hai đường chéo hình thoi luôn bằng nhau.",
+          "Hai đường chéo hình thoi vuông góc với nhau tại trung điểm mỗi đường.",
+          "Hình thoi luôn có bốn góc vuông."
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tính chất đường chéo của hình thoi."
       }
     ],
     "fill_pool": [
@@ -1190,6 +1533,16 @@
         "sentence_with_blank": "Bậc của đơn thức 5x²y³ là _________.",
         "correct_word": "5",
         "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Phân tích đa thức 4x² - 9 thành (2x - 3)(2x + _________).",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Tổng bốn góc trong một tứ giác bằng _________ độ.",
+        "correct_word": "360",
+        "first_letter_hint": "3"
       }
     ],
     "scramble_pool": [
@@ -1200,6 +1553,14 @@
       {
         "scrambled_text": "song song / Đường trung bình / cạnh thứ ba / và bằng nửa / .",
         "correct_sentence": "Đường trung bình song song và bằng nửa cạnh thứ ba."
+      },
+      {
+        "scrambled_text": "bằng / nửa / cạnh / đáy / Đường / trung / bình / tam / giác / song / song / và / .",
+        "correct_sentence": "Đường trung bình tam giác song song và bằng nửa cạnh đáy."
+      },
+      {
+        "scrambled_text": "nhau / Hai / đường / chéo / của / hình / thoi / vuông / góc / với / .",
+        "correct_sentence": "Hai đường chéo của hình thoi vuông góc với nhau."
       }
     ],
     "reading_pool": [
@@ -1216,6 +1577,22 @@
             "id": 2,
             "question": "Tính độ dài đoạn thẳng MN.",
             "answer": "MN = 7 cm (bằng 1/2 BC)."
+          }
+        ]
+      },
+      {
+        "passage_title": "Tính khoảng cách bằng định lý Thalès",
+        "passage_text": "Để đo chiều rộng DE của một con kênh mà không cần lội qua, bạn Hùng dựng tam giác ABC sao cho D là trung điểm AB, E là trung điểm AC và đo được đoạn BC = 24 m.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Đoạn thẳng DE là đường gì của tam giác ABC?",
+            "answer": "Đường trung bình của tam giác ABC."
+          },
+          {
+            "id": 2,
+            "question": "Chiều rộng DE của con kênh bằng bao nhiêu mét?",
+            "answer": "12 m (24 : 2)."
           }
         ]
       }
@@ -1246,6 +1623,12 @@
         "phonetic": "",
         "meaning_vi": "2√3 + 3√3 = 5√3.",
         "image_keyword": "science"
+      },
+      {
+        "word": "Căn bậc ba ∛a",
+        "phonetic": "",
+        "meaning_vi": "Số x duy nhất thỏa mãn x³ = a",
+        "image_keyword": "math"
       }
     ],
     "matching_pool": [
@@ -1264,62 +1647,66 @@
       {
         "q": "sin²α + cos²α",
         "a": "1"
+      },
+      {
+        "q": "tan α × cot α",
+        "a": "1"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Điều kiện xác định của biểu thức √(x - 3) là:",
         "options": [
-          "x ≥ 3",
-          "x > 3",
           "x ≤ 3",
-          "x ≠ 3"
+          "x ≥ 3",
+          "x ≠ 3",
+          "x > 3"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Biểu thức dưới dấu căn không âm: x - 3 ≥ 0."
       },
       {
         "question_stem": "Nghiệm của hệ phương trình {x + y = 5; x - y = 1} là:",
         "options": [
-          "(3; 2)",
           "(2; 3)",
           "(4; 1)",
+          "(3; 2)",
           "(1; 4)"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "2x = 6 => x = 3, y = 2."
       },
       {
         "question_stem": "Trong tam giác vuông, tỉ số giữa cạnh đối và cạnh huyền của góc nhọn α là:",
         "options": [
-          "sin α",
-          "cos α",
           "tan α",
-          "cot α"
+          "cot α",
+          "cos α",
+          "sin α"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "sin α = đối / huyền."
       },
       {
         "question_stem": "Giá trị của biểu thức √12 + √27 bằng:",
         "options": [
-          "5√3",
+          "4√3",
           "√39",
-          "6√3",
-          "4√3"
+          "5√3",
+          "6√3"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "2√3 + 3√3 = 5√3."
       },
       {
         "question_stem": "Giá trị của sin 30° bằng:",
         "options": [
+          "1",
           "1/2",
           "√3/2",
-          "√2/2",
-          "1"
+          "√2/2"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "sin 30° = 0,5 = 1/2."
       },
       {
@@ -1332,6 +1719,94 @@
         ],
         "correct_option_index": 0,
         "explanation_vi": "Dấu hiệu nhận biết tiếp tuyến."
+      },
+      {
+        "question_stem": "Giá trị của biểu thức √(49) - √(16) là:",
+        "options": [
+          "33",
+          "3",
+          "11",
+          "5"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "7 - 4 = 3."
+      },
+      {
+        "question_stem": "Căn bậc ba của -27 bằng:",
+        "options": [
+          "-9",
+          "9",
+          "-3",
+          "3"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "(-3)³ = -27."
+      },
+      {
+        "question_stem": "Bất phương trình 3x - 9 > 0 có nghiệm là:",
+        "options": [
+          "x > -3",
+          "x < 3",
+          "x > 3",
+          "x ≥ 3"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "3x > 9 <=> x > 3."
+      },
+      {
+        "question_stem": "Hệ phương trình {2x + y = 5; x - y = 1} có nghiệm (x; y) là:",
+        "options": [
+          "(1; 2)",
+          "(2; 1)",
+          "(3; -1)",
+          "(2; 3)"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cộng hai phương trình: 3x = 6 => x = 2, y = 1."
+      },
+      {
+        "question_stem": "Với hai góc nhọn phụ nhau α + β = 90°, đẳng thức nào ĐÚNG?",
+        "options": [
+          "cos α = -sin β",
+          "sin α = cos β",
+          "sin α = sin β",
+          "tan α = tan β"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Hai góc phụ nhau thì sin góc này bằng cos góc kia."
+      },
+      {
+        "question_stem": "Trong tam giác vuông, nếu tan α = 3/4 thì cot α bằng:",
+        "options": [
+          "3/4",
+          "3/5",
+          "4/5",
+          "4/3"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "cot α = 1 / tan α = 4/3."
+      },
+      {
+        "question_stem": "Đường thẳng d tiếp xúc với đường tròn (O; R) khi khoảng cách từ O đến d thỏa mãn:",
+        "options": [
+          "OH = 2R",
+          "OH = R",
+          "OH < R",
+          "OH > R"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Điều kiện tiếp xúc: khoảng cách từ tâm đến đường thẳng bằng bán kính R."
+      },
+      {
+        "question_stem": "[Đúng/Sai - CV 7991] Phát biểu nào sau đây ĐÚNG về tiếp tuyến của đường tròn?",
+        "options": [
+          "Tiếp tuyến vuông góc với bán kính đi qua tiếp điểm.",
+          "Tiếp tuyến cắt đường tròn tại hai điểm phân biệt.",
+          "Từ một điểm ngoài đường tròn chỉ kẻ được đúng một tiếp tuyến.",
+          "Tiếp tuyến luôn đi qua tâm đường tròn."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Định lý cơ bản về tiếp tuyến đường tròn."
       }
     ],
     "fill_pool": [
@@ -1354,6 +1829,16 @@
         "sentence_with_blank": "Điều kiện xác định của √(2x - 4) là x ≥ _________.",
         "correct_word": "2",
         "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Với mọi số thực a, √(a²) bằng giá trị _________ của a.",
+        "correct_word": "tuyệt đối",
+        "first_letter_hint": "t"
+      },
+      {
+        "sentence_with_blank": "Giá trị của sin 30° bằng _________ (viết dạng phân số).",
+        "correct_word": "1/2",
+        "first_letter_hint": "1"
       }
     ],
     "scramble_pool": [
@@ -1364,6 +1849,14 @@
       {
         "scrambled_text": "vuông góc / Tiếp tuyến / bán kính / tại tiếp điểm / với / .",
         "correct_sentence": "Tiếp tuyến vuông góc với bán kính tại tiếp điểm."
+      },
+      {
+        "scrambled_text": "góc / với / bán / kính / tại / tiếp / điểm / Tiếp / tuyến / của / đường / tròn / vuông / .",
+        "correct_sentence": "Tiếp tuyến của đường tròn vuông góc với bán kính tại tiếp điểm."
+      },
+      {
+        "scrambled_text": "góc / này / bằng / cos / góc / kia / Hai / góc / nhọn / phụ / nhau / có / sin / .",
+        "correct_sentence": "Hai góc nhọn phụ nhau có sin góc này bằng cos góc kia."
       }
     ],
     "reading_pool": [
@@ -1380,6 +1873,22 @@
             "id": 2,
             "question": "Chiều cao đầu thang chạm tường là bao nhiêu mét (làm tròn 1 chữ số)?",
             "answer": "Khoảng 4,3 m (vì 5 × sin 60° ≈ 4,33 m)."
+          }
+        ]
+      },
+      {
+        "passage_title": "Tính chiều cao tòa nhà bằng góc nâng",
+        "passage_text": "Một bạn học sinh đứng cách chân cột điện 10 m, nhìn lên đỉnh cột theo góc nâng 45° so với phương ngang (bỏ qua chiều cao mắt).",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Giá trị tan 45° bằng bao nhiêu?",
+            "answer": "Bằng 1."
+          },
+          {
+            "id": 2,
+            "question": "Chiều cao cột điện bằng bao nhiêu mét?",
+            "answer": "10 m (10 × tan 45° = 10 m)."
           }
         ]
       }
@@ -1410,6 +1919,12 @@
         "phonetic": "",
         "meaning_vi": "Có số đo bằng 180°",
         "image_keyword": "math"
+      },
+      {
+        "word": "Tia gốc O",
+        "phonetic": "",
+        "meaning_vi": "Gồm điểm O và một phần đường thẳng bị chia ra bởi O",
+        "image_keyword": "math"
       }
     ],
     "matching_pool": [
@@ -1428,29 +1943,37 @@
       {
         "q": "Góc vuông",
         "a": "Số đo 90°"
+      },
+      {
+        "q": "Số thập phân 0,25",
+        "a": "Phân số 1/4"
+      },
+      {
+        "q": "Góc nhọn",
+        "a": "Nhỏ hơn 90°"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Số đối của phân số -3/7 là:",
         "options": [
-          "3/7",
-          "7/3",
           "-7/3",
-          "-3/7"
+          "-3/7",
+          "7/3",
+          "3/7"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Số đối của -a là a."
       },
       {
         "question_stem": "Giá trị của 3/4 của 60 là:",
         "options": [
-          "45",
+          "80",
           "40",
           "15",
-          "80"
+          "45"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "60 × 3 / 4 = 45."
       },
       {
@@ -1474,6 +1997,94 @@
         ],
         "correct_option_index": 0,
         "explanation_vi": "IA = 12 / 2 = 6 cm."
+      },
+      {
+        "question_stem": "Phân số nào sau đây bằng phân số -2/5?",
+        "options": [
+          "6/15",
+          "-4/15",
+          "-6/15",
+          "-2/10"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Nhân cả tử và mẫu với 3 được -6/15."
+      },
+      {
+        "question_stem": "Kết quả của phép tính 2/3 + 5/6 là:",
+        "options": [
+          "3/2",
+          "7/9",
+          "7/6",
+          "1"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "4/6 + 5/6 = 9/6 = 3/2."
+      },
+      {
+        "question_stem": "Hỗn số 2 3/4 viết dưới dạng phân số là:",
+        "options": [
+          "14/4",
+          "9/4",
+          "11/4",
+          "6/4"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "2 × 4 + 3 = 11 -> 11/4."
+      },
+      {
+        "question_stem": "Một cửa hàng giảm 10% giá chiếc áo 300 000 đồng. Số tiền được giảm là:",
+        "options": [
+          "3 000 đồng",
+          "30 000 đồng",
+          "60 000 đồng",
+          "270 000 đồng"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "300 000 × 10% = 30 000 đồng."
+      },
+      {
+        "question_stem": "Cho ba điểm A, B, C thẳng hàng sao cho B nằm giữa A và C, AB = 4 cm, BC = 7 cm. Độ dài AC là:",
+        "options": [
+          "14 cm",
+          "3 cm",
+          "28 cm",
+          "11 cm"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "AC = AB + BC = 4 + 7 = 11 cm."
+      },
+      {
+        "question_stem": "Góc có số đo 135° là loại góc nào?",
+        "options": [
+          "Góc vuông",
+          "Góc bẹt",
+          "Góc nhọn",
+          "Góc tù"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "90° < 135° < 180° nên là góc tù."
+      },
+      {
+        "question_stem": "Tung xúc xắc 30 lần, có 6 lần ra mặt 6 chấm. Xác suất thực nghiệm của sự kiện ra mặt 6 chấm là:",
+        "options": [
+          "1/6",
+          "1/3",
+          "1/5",
+          "2/5"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "6/30 = 1/5."
+      },
+      {
+        "question_stem": "[Đúng/Sai - CV 7991] Phát biểu nào ĐÚNG về hai tia đối nhau?",
+        "options": [
+          "Hai tia có chung điểm đầu bất kỳ.",
+          "Hai tia không có điểm chung nào.",
+          "Hai tia chung gốc và tạo thành một đường thẳng.",
+          "Hai tia luôn tạo thành góc vuông."
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Hai tia đối nhau chung gốc và nằm trên một đường thẳng."
       }
     ],
     "fill_pool": [
@@ -1496,6 +2107,16 @@
         "sentence_with_blank": "Kết quả -1,5 + 3,5 là _________.",
         "correct_word": "2",
         "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Phân số nghịch đảo của 5/7 là _________.",
+        "correct_word": "7/5",
+        "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Góc vuông có số đo đúng bằng _________ độ.",
+        "correct_word": "90",
+        "first_letter_hint": "9"
       }
     ],
     "scramble_pool": [
@@ -1506,6 +2127,14 @@
       {
         "scrambled_text": "100 / phần trăm / có mẫu / Tỉ số / là / .",
         "correct_sentence": "Tỉ số phần trăm có mẫu là 100."
+      },
+      {
+        "scrambled_text": "hơn / góc / vuông / và / nhỏ / hơn / góc / bẹt / Góc / tù / có / số / đo / lớn / .",
+        "correct_sentence": "Góc tù có số đo lớn hơn góc vuông và nhỏ hơn góc bẹt."
+      },
+      {
+        "scrambled_text": "của / nó / Trung / điểm / đoạn / thẳng / cách / đều / hai / đầu / mút / .",
+        "correct_sentence": "Trung điểm đoạn thẳng cách đều hai đầu mút của nó."
       }
     ],
     "reading_pool": [
@@ -1522,6 +2151,22 @@
             "id": 2,
             "question": "Tỉ số phần trăm học sinh thích bóng đá là bao nhiêu?",
             "answer": "45% (18 : 40 × 100%)."
+          }
+        ]
+      },
+      {
+        "passage_title": "Đọc sách trong tuần",
+        "passage_text": "Bạn Lan đọc một quyển truyện dày 120 trang. Ngày thứ nhất Lan đọc 1/4 số trang sách, ngày thứ hai Lan đọc 2/5 số trang sách của quyển truyện.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Ngày thứ nhất bạn Lan đọc được bao nhiêu trang?",
+            "answer": "30 trang (120 × 1/4)."
+          },
+          {
+            "id": 2,
+            "question": "Bạn Lan còn lại bao nhiêu trang sách chưa đọc?",
+            "answer": "42 trang (120 - 30 - 48)."
           }
         ]
       }
@@ -1552,6 +2197,12 @@
         "phonetic": "",
         "meaning_vi": "Tổng hai cạnh luôn lớn hơn cạnh thứ ba",
         "image_keyword": "math"
+      },
+      {
+        "word": "Trọng tâm tam giác",
+        "phonetic": "",
+        "meaning_vi": "Giao điểm ba đường trung tuyến của tam giác",
+        "image_keyword": "math"
       }
     ],
     "matching_pool": [
@@ -1570,6 +2221,14 @@
       {
         "q": "Đường trung tuyến tam giác",
         "a": "Đi qua đỉnh và trung điểm cạnh đối"
+      },
+      {
+        "q": "Bậc của 4x⁵ - x + 2",
+        "a": "Bậc 5"
+      },
+      {
+        "q": "Tỉ lệ thức a/b = c/d",
+        "a": "a × d = b × c"
       }
     ],
     "mcq_pool": [
@@ -1577,9 +2236,9 @@
         "question_stem": "Giá trị của biểu thức 3x² - 2x + 1 tại x = 2 là:",
         "options": [
           "9",
+          "5",
           "11",
-          "7",
-          "5"
+          "7"
         ],
         "correct_option_index": 0,
         "explanation_vi": "3×4 - 4 + 1 = 9."
@@ -1587,23 +2246,23 @@
       {
         "question_stem": "Nghiệm của đa thức P(x) = 3x - 12 là:",
         "options": [
+          "x = 3",
           "x = 4",
           "x = -4",
-          "x = 9",
-          "x = 3"
+          "x = 9"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "3x - 12 = 0 => x = 4."
       },
       {
         "question_stem": "Bộ ba độ dài nào sau đây là ba cạnh của một tam giác?",
         "options": [
-          "3 cm; 4 cm; 5 cm",
           "1 cm; 2 cm; 4 cm",
           "2 cm; 3 cm; 5 cm",
-          "1 cm; 3 cm; 5 cm"
+          "1 cm; 3 cm; 5 cm",
+          "3 cm; 4 cm; 5 cm"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "3 + 4 > 5 thỏa bất đẳng thức tam giác."
       },
       {
@@ -1616,6 +2275,94 @@
         ],
         "correct_option_index": 0,
         "explanation_vi": "Có 2 số {5, 10} -> 2/10 = 1/5."
+      },
+      {
+        "question_stem": "Từ đẳng thức 2 × 9 = 3 × 6, tỉ lệ thức nào sau đây ĐÚNG?",
+        "options": [
+          "3/9 = 6/2",
+          "2/9 = 3/6",
+          "2/3 = 6/9",
+          "2/6 = 9/3"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "2 × 9 = 3 × 6 -> 2/3 = 6/9."
+      },
+      {
+        "question_stem": "Đại lượng y tỉ lệ thuận với x theo hệ số k = 4. Khi x = -3 thì y bằng:",
+        "options": [
+          "12",
+          "-7",
+          "-12",
+          "7"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "y = 4 × (-3) = -12."
+      },
+      {
+        "question_stem": "Cho hai đại lượng x, y tỉ lệ nghịch; khi x = 2 thì y = 6. Khi x = 3 thì y bằng:",
+        "options": [
+          "9",
+          "4",
+          "12",
+          "2"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "x × y = 12 => y = 12 / 3 = 4."
+      },
+      {
+        "question_stem": "Tổng của hai đa thức A(x) = 2x² + 3x - 1 và B(x) = x² - 3x + 5 là:",
+        "options": [
+          "3x² + 6x + 4",
+          "x² + 4",
+          "3x² - 6",
+          "3x² + 4"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "(2+1)x² + (3-3)x + (-1+5) = 3x² + 4."
+      },
+      {
+        "question_stem": "Hệ số tự do của đa thức Q(x) = -4x³ + 2x² - 7 là:",
+        "options": [
+          "-7",
+          "-4",
+          "2",
+          "3"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hạng tử không chứa biến là -7."
+      },
+      {
+        "question_stem": "Trong tam giác ABC có AB = 5 cm, BC = 7 cm, AC = 9 cm. Góc lớn nhất của tam giác là:",
+        "options": [
+          "Góc A",
+          "Góc C",
+          "Ba góc bằng nhau",
+          "Góc B"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Góc đối diện cạnh lớn nhất AC là góc B."
+      },
+      {
+        "question_stem": "Một hình lăng trụ đứng tam giác có diện tích đáy 12 cm² và chiều cao 10 cm. Thể tích là:",
+        "options": [
+          "60 cm³",
+          "40 cm³",
+          "120 cm³",
+          "240 cm³"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "V = S_đáy × h = 12 × 10 = 120 cm³."
+      },
+      {
+        "question_stem": "[Đúng/Sai - CV 7991] Nhận định nào ĐÚNG về trọng tâm G của tam giác ABC?",
+        "options": [
+          "Trọng tâm G cách mỗi đỉnh một khoảng bằng 2/3 độ dài đường trung tuyến đi qua đỉnh ấy.",
+          "Trọng tâm là giao điểm ba đường cao.",
+          "Trọng tâm luôn nằm ngoài tam giác tù.",
+          "Trọng tâm cách đều ba cạnh tam giác."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Tính chất ba đường trung tuyến của tam giác."
       }
     ],
     "fill_pool": [
@@ -1638,6 +2385,16 @@
         "sentence_with_blank": "Tổng xác suất của biến cố chắc chắn là _________.",
         "correct_word": "1",
         "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Nếu x/3 = 8/6 thì giá trị của x là _________.",
+        "correct_word": "4",
+        "first_letter_hint": "4"
+      },
+      {
+        "sentence_with_blank": "Bậc của đa thức 7x⁴ - 3x² + 9 là _________.",
+        "correct_word": "4",
+        "first_letter_hint": "4"
       }
     ],
     "scramble_pool": [
@@ -1648,6 +2405,14 @@
       {
         "scrambled_text": "x = 5 / Nghiệm của / là / đa thức x - 5 / .",
         "correct_sentence": "Nghiệm của đa thức x - 5 là x = 5."
+      },
+      {
+        "scrambled_text": "trung / tuyến / là / trọng / tâm / tam / giác / Giao / điểm / ba / đường / .",
+        "correct_sentence": "Giao điểm ba đường trung tuyến là trọng tâm tam giác."
+      },
+      {
+        "scrambled_text": "tam / giác / góc / đối / diện / cạnh / lớn / hơn / thì / lớn / hơn / Trong / .",
+        "correct_sentence": "Trong tam giác góc đối diện cạnh lớn hơn thì lớn hơn."
       }
     ],
     "reading_pool": [
@@ -1664,6 +2429,22 @@
             "id": 2,
             "question": "Tính thể tích bể cá theo đơn vị lít (1 lít = 1 000 cm³).",
             "answer": "72 lít (72 000 cm³)."
+          }
+        ]
+      },
+      {
+        "passage_title": "Chia phần thưởng tỉ lệ thuận",
+        "passage_text": "Ba lớp 7A, 7B, 7C quyên góp được tổng cộng 120 quyển vở theo tỉ lệ 3 : 4 : 5 để tặng học sinh vùng cao.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tổng số phần bằng nhau là bao nhiêu?",
+            "answer": "12 phần (3 + 4 + 5)."
+          },
+          {
+            "id": 2,
+            "question": "Mỗi lớp 7A, 7B, 7C quyên góp được bao nhiêu quyển vở?",
+            "answer": "7A: 30 quyển, 7B: 40 quyển, 7C: 50 quyển."
           }
         ]
       }
@@ -1694,6 +2475,12 @@
         "phonetic": "",
         "meaning_vi": "V = 1/3 × S_đáy × h",
         "image_keyword": "math"
+      },
+      {
+        "word": "Điều kiện xác định phân thức",
+        "phonetic": "",
+        "meaning_vi": "Mẫu thức khác 0",
+        "image_keyword": "math"
       }
     ],
     "matching_pool": [
@@ -1712,52 +2499,148 @@
       {
         "q": "V hình chóp S=15, h=4",
         "a": "20"
+      },
+      {
+        "q": "Hai đường thẳng song song",
+        "a": "a = a' và b ≠ b'"
+      },
+      {
+        "q": "Định lý Pythagore",
+        "a": "c² = a² + b²"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Nghiệm của phương trình 3x - 9 = 0 là:",
         "options": [
-          "x = 3",
-          "x = -3",
           "x = 6",
-          "x = 1/3"
+          "x = 3",
+          "x = 1/3",
+          "x = -3"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "3x = 9 => x = 3."
       },
       {
         "question_stem": "Đồ thị hàm số y = 2x + 5 có hệ số góc bằng:",
         "options": [
-          "2",
           "5",
           "-2",
-          "2/5"
+          "2/5",
+          "2"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Hệ số góc a = 2."
       },
       {
         "question_stem": "Hai tam giác đồng dạng theo tỉ số k = 2 thì tỉ số diện tích của chúng là:",
         "options": [
+          "8",
           "4",
           "2",
-          "1/2",
-          "8"
+          "1/2"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Tỉ số diện tích bằng k² = 4."
       },
       {
         "question_stem": "Hình chóp tứ giác đều có đáy cạnh 6 cm, chiều cao 5 cm thì thể tích là:",
         "options": [
-          "60 cm³",
+          "120 cm³",
           "180 cm³",
           "30 cm³",
-          "120 cm³"
+          "60 cm³"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "V = 1/3 × 36 × 5 = 60 cm³."
+      },
+      {
+        "question_stem": "Điều kiện xác định của phân thức (x + 1)/(x - 4) là:",
+        "options": [
+          "x ≠ -4",
+          "x > 4",
+          "x ≠ -1",
+          "x ≠ 4"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Mẫu thức x - 4 ≠ 0 <=> x ≠ 4."
+      },
+      {
+        "question_stem": "Rút gọn phân thức (x² - 9)/(x + 3) với x ≠ -3 ta được:",
+        "options": [
+          "x - 3",
+          "3 - x",
+          "x + 3",
+          "x - 9"
         ],
         "correct_option_index": 0,
-        "explanation_vi": "V = 1/3 × 36 × 5 = 60 cm³."
+        "explanation_vi": "(x - 3)(x + 3)/(x + 3) = x - 3."
+      },
+      {
+        "question_stem": "Đồ thị hàm số y = -2x + 6 cắt trục tung tại điểm có tọa độ:",
+        "options": [
+          "(0; -2)",
+          "(3; 0)",
+          "(6; 0)",
+          "(0; 6)"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Thay x = 0 được y = 6 -> (0; 6)."
+      },
+      {
+        "question_stem": "Đường thẳng nào sau đây song song với đường thẳng y = 4x - 3?",
+        "options": [
+          "y = 3x - 3",
+          "y = 4x + 2",
+          "y = 4x - 3",
+          "y = -4x - 3"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Cùng hệ số góc a = 4 và tung độ gốc khác nhau (2 ≠ -3)."
+      },
+      {
+        "question_stem": "Tam giác vuông có cạnh huyền 13 cm và một cạnh góc vuông 5 cm. Cạnh góc vuông còn lại dài:",
+        "options": [
+          "10 cm",
+          "12 cm",
+          "18 cm",
+          "8 cm"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "√(13² - 5²) = √144 = 12 cm."
+      },
+      {
+        "question_stem": "Rút ngẫu nhiên 1 thẻ trong 12 thẻ ghi số 1 đến 12. Xác suất rút được số chẵn là:",
+        "options": [
+          "1/3",
+          "1/2",
+          "1/4",
+          "2/3"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Có 6 số chẵn trên 12 -> 6/12 = 1/2."
+      },
+      {
+        "question_stem": "Nếu ΔABC ∽ ΔDEF theo tỉ số đồng dạng k = 3 và chu vi ΔDEF bằng 15 cm thì chu vi ΔABC là:",
+        "options": [
+          "30 cm",
+          "5 cm",
+          "45 cm",
+          "135 cm"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tỉ số chu vi bằng k = 3 => 15 × 3 = 45 cm."
+      },
+      {
+        "question_stem": "[Đúng/Sai - CV 7991] Nhận định nào ĐÚNG về hàm số bậc nhất y = ax + b (a ≠ 0)?",
+        "options": [
+          "Đồ thị luôn là một đường thẳng cắt trục tung tại điểm (0; b).",
+          "Hệ số góc của đường thẳng là b.",
+          "Đường thẳng song song với trục hoành.",
+          "Đồ thị luôn đi qua gốc tọa độ O(0; 0)."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Đồ thị y = ax + b là đường thẳng cắt trục Oy tại (0; b)."
       }
     ],
     "fill_pool": [
@@ -1780,6 +2663,16 @@
         "sentence_with_blank": "Thể tích hình chóp có S_đáy = 30 cm², h = 7 cm là _________ cm³.",
         "correct_word": "70",
         "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Nghiệm của phương trình 4x - 20 = 0 là x = _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Đường thẳng y = 3x - 6 cắt trục hoành tại điểm có hoành độ x = _________.",
+        "correct_word": "2",
+        "first_letter_hint": "2"
       }
     ],
     "scramble_pool": [
@@ -1790,6 +2683,14 @@
       {
         "scrambled_text": "là a / của đường thẳng y = ax + b / Hệ số góc / .",
         "correct_sentence": "Hệ số góc của đường thẳng y = ax + b là a."
+      },
+      {
+        "scrambled_text": "song / có / cùng / hệ / số / góc / Hai / đường / thẳng / song / .",
+        "correct_sentence": "Hai đường thẳng song song có cùng hệ số góc."
+      },
+      {
+        "scrambled_text": "dạng / bằng / tỉ / số / đồng / dạng / Tỉ / số / chu / vi / hai / tam / giác / đồng / .",
+        "correct_sentence": "Tỉ số chu vi hai tam giác đồng dạng bằng tỉ số đồng dạng."
       }
     ],
     "reading_pool": [
@@ -1806,6 +2707,22 @@
             "id": 2,
             "question": "Tính độ dài quãng đường AB.",
             "answer": "30 km (x/12 - x/15 = 0,5 => x = 30)."
+          }
+        ]
+      },
+      {
+        "passage_title": "Đo chiều cao cột cờ bằng bóng nắng",
+        "passage_text": "Vào lúc 9 giờ sáng, một cọc tiêu cao 1,5 m cắm thẳng đứng có bóng dài 1 m trên sân trường. Cùng thời điểm đó, bóng của cột cờ dài 6 m.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Hai tam giác tạo bởi vật và bóng nắng có quan hệ gì?",
+            "answer": "Đồng dạng với nhau (góc – góc)."
+          },
+          {
+            "id": 2,
+            "question": "Chiều cao thực tế của cột cờ là bao nhiêu mét?",
+            "answer": "9 m (1,5 × 6 : 1)."
           }
         ]
       }
@@ -1836,6 +2753,12 @@
         "phonetic": "",
         "meaning_vi": "V = (1/3)πR²h",
         "image_keyword": "math"
+      },
+      {
+        "word": "Tần số ghép nhóm",
+        "phonetic": "",
+        "meaning_vi": "Số liệu được chia thành các khoảng [a; b) liên tiếp",
+        "image_keyword": "math"
       }
     ],
     "matching_pool": [
@@ -1854,6 +2777,14 @@
       {
         "q": "Thể tích hình cầu",
         "a": "(4/3)πR³"
+      },
+      {
+        "q": "x² - 9x + 14 = 0",
+        "a": "Tổng nghiệm = 9, tích = 14"
+      },
+      {
+        "q": "Bán kính ngoại tiếp tam giác vuông",
+        "a": "Bằng nửa cạnh huyền"
       }
     ],
     "mcq_pool": [
@@ -1861,9 +2792,9 @@
         "question_stem": "Biệt thức Δ của phương trình x² - 4x + 3 = 0 bằng:",
         "options": [
           "4",
-          "28",
           "16",
-          "-4"
+          "-4",
+          "28"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Δ = (-4)² - 4×1×3 = 4."
@@ -1872,9 +2803,9 @@
         "question_stem": "Theo hệ thức Viète, tổng hai nghiệm của phương trình 2x² - 8x + 5 = 0 là:",
         "options": [
           "4",
-          "-4",
           "5/2",
-          "-5/2"
+          "-5/2",
+          "-4"
         ],
         "correct_option_index": 0,
         "explanation_vi": "x₁ + x₂ = -(-8)/2 = 4."
@@ -1882,24 +2813,112 @@
       {
         "question_stem": "Góc nội tiếp chắn nửa đường tròn có số đo luôn bằng:",
         "options": [
-          "90°",
+          "45°",
           "180°",
-          "60°",
-          "45°"
+          "90°",
+          "60°"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Bằng nửa góc ở tâm 180° = 90°."
       },
       {
         "question_stem": "Một hình trụ có bán kính đáy R = 3 cm, chiều cao h = 5 cm. Thể tích hình trụ là:",
         "options": [
           "45π cm³",
-          "15π cm³",
           "30π cm³",
-          "9π cm³"
+          "9π cm³",
+          "15π cm³"
         ],
         "correct_option_index": 0,
         "explanation_vi": "V = π × 3² × 5 = 45π cm³."
+      },
+      {
+        "question_stem": "Phương trình x² - 5x + 6 = 0 có tập nghiệm là:",
+        "options": [
+          "{-1; 6}",
+          "{2; 3}",
+          "{-2; -3}",
+          "{1; 6}"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "(x - 2)(x - 3) = 0 => x ∈ {2; 3}."
+      },
+      {
+        "question_stem": "Phương trình nào sau đây vô nghiệm?",
+        "options": [
+          "x² - 4 = 0",
+          "x² - 3x + 2 = 0",
+          "2x² - x - 1 = 0",
+          "x² + 2x + 5 = 0"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Δ = 4 - 20 = -16 < 0 -> vô nghiệm."
+      },
+      {
+        "question_stem": "Hàm số y = -3x² có đồ thị nằm ở góc phần tư nào?",
+        "options": [
+          "Góc phần tư III và IV",
+          "Góc phần tư I và II",
+          "Góc phần tư I và III",
+          "Góc phần tư II và IV"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Vì a = -3 < 0 nên y ≤ 0, đồ thị nằm dưới trục Ox (phần tư III và IV)."
+      },
+      {
+        "question_stem": "Cho đường tròn ngoại tiếp tam giác vuông có cạnh huyền dài 10 cm. Bán kính đường tròn là:",
+        "options": [
+          "2,5 cm",
+          "10 cm",
+          "20 cm",
+          "5 cm"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Tâm là trung điểm cạnh huyền -> R = 10/2 = 5 cm."
+      },
+      {
+        "question_stem": "Hình trụ có đường kính đáy 8 cm, chiều cao 5 cm. Thể tích hình trụ là:",
+        "options": [
+          "80π cm³",
+          "160π cm³",
+          "320π cm³",
+          "40π cm³"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "R = 4 cm -> V = π × 4² × 5 = 80π cm³."
+      },
+      {
+        "question_stem": "Hình cầu có bán kính R = 3 cm thì thể tích bằng:",
+        "options": [
+          "12π cm³",
+          "108π cm³",
+          "27π cm³",
+          "36π cm³"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "V = (4/3)π × 3³ = 36π cm³."
+      },
+      {
+        "question_stem": "Gieo 2 đồng xu cân đối cùng lúc. Xác suất để cả hai đồng xu đều ra mặt ngửa là:",
+        "options": [
+          "1/3",
+          "1/4",
+          "1/2",
+          "3/4"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Không gian mẫu {NN, NS, SN, SS} -> 1/4."
+      },
+      {
+        "question_stem": "[Đúng/Sai - CV 7991] Nhận định nào ĐÚNG về tứ giác nội tiếp đường tròn?",
+        "options": [
+          "Hình chữ nhật và hình thang cân luôn nội tiếp được đường tròn.",
+          "Mọi hình thoi đều nội tiếp được đường tròn.",
+          "Mọi hình bình hành đều nội tiếp được đường tròn.",
+          "Tổng hai góc kề của tứ giác nội tiếp luôn bằng 180°."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Hình chữ nhật và hình thang cân có tổng hai góc đối bằng 180° nên luôn nội tiếp."
       }
     ],
     "fill_pool": [
@@ -1922,6 +2941,16 @@
         "sentence_with_blank": "Tần số tương đối của tất cả các nhóm giá trị luôn cộng lại bằng _________ %.",
         "correct_word": "100",
         "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Nếu a + b + c = 0 thì phương trình ax² + bx + c = 0 luôn có một nghiệm x = _________.",
+        "correct_word": "1",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Hình cầu bán kính R = 5 cm có diện tích mặt cầu là _________ π cm².",
+        "correct_word": "100",
+        "first_letter_hint": "1"
       }
     ],
     "scramble_pool": [
@@ -1932,6 +2961,14 @@
       {
         "scrambled_text": "bằng c/a / của phương trình bậc hai / luôn / Tích hai nghiệm / .",
         "correct_sentence": "Tích hai nghiệm của phương trình bậc hai luôn bằng c/a."
+      },
+      {
+        "scrambled_text": "được / trong / một / đường / tròn / Hình / chữ / nhật / luôn / nội / tiếp / .",
+        "correct_sentence": "Hình chữ nhật luôn nội tiếp được trong một đường tròn."
+      },
+      {
+        "scrambled_text": "tích / hình / trụ / cùng / đáy / và / chiều / cao / Thể / tích / hình / nón / bằng / một / phần / ba / thể / .",
+        "correct_sentence": "Thể tích hình nón bằng một phần ba thể tích hình trụ cùng đáy và chiều cao."
       }
     ],
     "reading_pool": [
@@ -1948,6 +2985,22 @@
             "id": 2,
             "question": "Tính tần số tương đối học sinh thích vị sô-cô-la.",
             "answer": "70% (35 / 50 × 100%)."
+          }
+        ]
+      },
+      {
+        "passage_title": "Thống kê thời gian tự học mỗi tối",
+        "passage_text": "Khảo sát 40 học sinh lớp 9B về thời gian tự học mỗi tối: 8 bạn học dưới 1 giờ, 20 bạn học từ 1 đến 2 giờ, và 12 bạn học trên 2 giờ.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tần số tương đối của nhóm học sinh tự học từ 1 đến 2 giờ là bao nhiêu?",
+            "answer": "50% (20 : 40 × 100%)."
+          },
+          {
+            "id": 2,
+            "question": "Chọn ngẫu nhiên 1 học sinh lớp 9B, tính xác suất bạn đó tự học trên 2 giờ.",
+            "answer": "3/10 hay 30% (12/40)."
           }
         ]
       }
@@ -1978,6 +3031,18 @@
         "phonetic": "",
         "meaning_vi": "P(A) = n(A) / n(Ω)",
         "image_keyword": "math"
+      },
+      {
+        "word": "Tần số tương đối",
+        "phonetic": "",
+        "meaning_vi": "f = (m / n) × 100% (m là tần số, n là cỡ mẫu)",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Hàm số bậc hai y = ax²",
+        "phonetic": "",
+        "meaning_vi": "Đồ thị là Parabol nhận trục Oy làm trục đối xứng",
+        "image_keyword": "math"
       }
     ],
     "matching_pool": [
@@ -1996,52 +3061,244 @@
       {
         "q": "Nghiệm kép Δ = 0",
         "a": "x = -b / (2a)"
+      },
+      {
+        "q": "Phương trình x² - 7x + 12 = 0",
+        "a": "Hai nghiệm x = 3 và x = 4"
+      },
+      {
+        "q": "Diện tích xung quanh hình trụ",
+        "a": "S_xq = 2πRh"
+      },
+      {
+        "q": "Thể tích hình nón",
+        "a": "V = (1/3)πR²h"
+      },
+      {
+        "q": "Góc nội tiếp chắn nửa đường tròn",
+        "a": "Bằng 90°"
       }
     ],
     "mcq_pool": [
       {
         "question_stem": "Một chiếc áo giá niêm yết 300 000 đồng được giảm giá 20%. Giá bán sau khi giảm là:",
         "options": [
-          "240 000 đồng",
-          "280 000 đồng",
           "260 000 đồng",
-          "60 000 đồng"
+          "240 000 đồng",
+          "60 000 đồng",
+          "280 000 đồng"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "300 000 × 80% = 240 000 đồng."
       },
       {
         "question_stem": "Giá trị của biểu thức √((3 - √5)²) bằng:",
         "options": [
-          "3 - √5",
-          "√5 - 3",
           "9 - 5",
-          "4"
+          "3 - √5",
+          "4",
+          "√5 - 3"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Vì 3 > √5 nên |3 - √5| = 3 - √5."
       },
       {
         "question_stem": "Gieo đồng thời hai con xúc xắc cân đối. Số kết quả có thể xảy ra (n(Ω)) là:",
         "options": [
-          "36",
-          "12",
           "6",
-          "18"
+          "36",
+          "18",
+          "12"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "6 × 6 = 36 kết quả."
       },
       {
         "question_stem": "Biết x₁, x₂ là hai nghiệm của x² - 6x + 4 = 0. Giá trị của x₁² + x₂² là:",
         "options": [
           "28",
-          "36",
           "32",
-          "20"
+          "20",
+          "36"
         ],
         "correct_option_index": 0,
         "explanation_vi": "(x₁ + x₂)² - 2x₁x₂ = 36 - 8 = 28."
+      },
+      {
+        "question_stem": "Điều kiện xác định của căn thức √(2x - 6) là:",
+        "options": [
+          "x ≥ 3",
+          "x ≤ 3",
+          "x ≥ -3",
+          "x > 3"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "2x - 6 ≥ 0 <=> x ≥ 3."
+      },
+      {
+        "question_stem": "Nghiệm của hệ phương trình {x + y = 7; x - y = 3} là:",
+        "options": [
+          "(5; 2)",
+          "(2; 5)",
+          "(4; 3)",
+          "(6; 1)"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Cộng hai phương trình: 2x = 10 => x = 5, y = 2."
+      },
+      {
+        "question_stem": "Điểm nào sau đây thuộc đồ thị hàm số y = 2x²?",
+        "options": [
+          "D(3; 12)",
+          "B(2; 4)",
+          "A(2; 8)",
+          "C(-1; -2)"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Thay x = 2: y = 2 × 2² = 8."
+      },
+      {
+        "question_stem": "Theo định lý Viète, tích hai nghiệm của phương trình x² - 6x + 8 = 0 là:",
+        "options": [
+          "-6",
+          "-8",
+          "6",
+          "8"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "x₁·x₂ = c/a = 8."
+      },
+      {
+        "question_stem": "Gieo một xúc xắc cân đối 6 mặt một lần. Xác suất xuất hiện mặt có số chấm chia hết cho 3 là:",
+        "options": [
+          "1/6",
+          "2/3",
+          "1/3",
+          "1/2"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Có 2 kết quả thuận lợi {3, 6} trên 6 -> 2/6 = 1/3."
+      },
+      {
+        "question_stem": "Khảo sát 50 học sinh lớp 9, có 15 bạn chọn học chuyên Toán. Tần số tương đối của nhóm này là:",
+        "options": [
+          "35%",
+          "30%",
+          "15%",
+          "25%"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "15 : 50 × 100% = 30%."
+      },
+      {
+        "question_stem": "Một lon nước hình trụ có bán kính đáy R = 3 cm và chiều cao h = 10 cm. Thể tích lon nước là:",
+        "options": [
+          "30π cm³",
+          "60π cm³",
+          "90π cm³",
+          "180π cm³"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "V = πR²h = π × 9 × 10 = 90π cm³."
+      },
+      {
+        "question_stem": "Cho tam giác ABC vuông tại A có AB = 6 cm, AC = 8 cm. Giá trị sin B bằng:",
+        "options": [
+          "4/5",
+          "4/3",
+          "3/5",
+          "3/4"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "BC = 10 cm => sin B = AC/BC = 8/10 = 4/5."
+      },
+      {
+        "question_stem": "Trong đường tròn (O; 5 cm), dây cung lớn nhất có độ dài bằng:",
+        "options": [
+          "5 cm",
+          "15 cm",
+          "25 cm",
+          "10 cm"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dây cung lớn nhất là đường kính 2R = 10 cm."
+      },
+      {
+        "question_stem": "Tứ giác ABCD nội tiếp đường tròn có góc A = 75°. Số đo góc C là:",
+        "options": [
+          "95°",
+          "75°",
+          "105°",
+          "115°"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tổng hai góc đối bằng 180° -> góc C = 180° - 75° = 105°."
+      },
+      {
+        "question_stem": "Giá trị rút gọn của biểu thức √18 + √32 - √50 bằng:",
+        "options": [
+          "4√2",
+          "0",
+          "3√2",
+          "2√2"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "3√2 + 4√2 - 5√2 = 2√2."
+      },
+      {
+        "question_stem": "Phương trình x² - 4x + m = 0 có nghiệm kép khi và chỉ khi m bằng:",
+        "options": [
+          "2",
+          "-4",
+          "4",
+          "16"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Δ' = 4 - m = 0 <=> m = 4."
+      },
+      {
+        "question_stem": "Một chiếc nón lá hình nón có bán kính đáy 20 cm, đường sinh 30 cm. Diện tích xung quanh là:",
+        "options": [
+          "300π cm²",
+          "600π cm²",
+          "400π cm²",
+          "1200π cm²"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "S_xq = πRl = π × 20 × 30 = 600π cm²."
+      },
+      {
+        "question_stem": "Một cửa hàng giảm giá 20% một chiếc balo niêm yết 250 000 đồng. Giá bán sau giảm là:",
+        "options": [
+          "225 000 đồng",
+          "230 000 đồng",
+          "180 000 đồng",
+          "200 000 đồng"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "250 000 × 0,8 = 200 000 đồng."
+      },
+      {
+        "question_stem": "[Đúng/Sai - CV 7991] Nhận định nào sau đây ĐÚNG về phương trình bậc hai ax² + bx + c = 0 (a ≠ 0)?",
+        "options": [
+          "Nếu a và c trái dấu thì phương trình luôn có hai nghiệm phân biệt.",
+          "Phương trình luôn vô nghiệm khi b = 0.",
+          "Tổng hai nghiệm luôn bằng b/a.",
+          "Đồ thị y = ax² luôn nằm phía trên trục hoành."
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Khi a·c < 0 thì Δ = b² - 4ac > 0 nên phương trình luôn có 2 nghiệm phân biệt."
+      },
+      {
+        "question_stem": "Một quả bóng đá hình cầu có bán kính R = 11 cm. Công thức diện tích bề mặt quả bóng là:",
+        "options": [
+          "4πR²",
+          "(4/3)πR³",
+          "2πR²",
+          "πR²"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Diện tích mặt cầu S = 4πR²."
       }
     ],
     "fill_pool": [
@@ -2064,6 +3321,21 @@
         "sentence_with_blank": "Phương trình x² - 7x + 12 = 0 có tổng hai nghiệm bằng _________.",
         "correct_word": "7",
         "first_letter_hint": "7"
+      },
+      {
+        "sentence_with_blank": "Tích hai nghiệm của phương trình 2x² - 7x + 6 = 0 bằng _________.",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Thể tích hình nón có R = 3 cm, h = 4 cm là _________ π cm³.",
+        "correct_word": "12",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Số đo góc nội tiếp chắn cung 120° bằng _________ độ.",
+        "correct_word": "60",
+        "first_letter_hint": "6"
       }
     ],
     "scramble_pool": [
@@ -2074,6 +3346,22 @@
       {
         "scrambled_text": "36 kết quả / có / Hai con xúc xắc / khi gieo cùng lúc / .",
         "correct_sentence": "Hai con xúc xắc có 36 kết quả khi gieo cùng lúc."
+      },
+      {
+        "scrambled_text": "luôn / là / góc / vuông / Góc / nội / tiếp / chắn / nửa / đường / tròn / .",
+        "correct_sentence": "Góc nội tiếp chắn nửa đường tròn luôn là góc vuông."
+      },
+      {
+        "scrambled_text": "180 / độ / Tổng / hai / góc / đối / của / tứ / giác / nội / tiếp / bằng / .",
+        "correct_sentence": "Tổng hai góc đối của tứ giác nội tiếp bằng 180 độ."
+      },
+      {
+        "scrambled_text": "tỉ / số / phần / trăm / giữa / tần / số / và / cỡ / mẫu / Tần / số / tương / đối / bằng / .",
+        "correct_sentence": "Tần số tương đối bằng tỉ số phần trăm giữa tần số và cỡ mẫu."
+      },
+      {
+        "scrambled_text": "trục / đối / xứng / Đồ / thị / hàm / số / bậc / hai / nhận / trục / tung / làm / .",
+        "correct_sentence": "Đồ thị hàm số bậc hai nhận trục tung làm trục đối xứng."
       }
     ],
     "reading_pool": [
@@ -2090,6 +3378,642 @@
             "id": 2,
             "question": "Tính số ngày mỗi đội làm một mình để xong toàn bộ công trình.",
             "answer": "Đội A: 20 ngày; Đội B: 30 ngày."
+          }
+        ]
+      },
+      {
+        "passage_title": "Bài toán thực tế mua sắm & lãi suất (Chuẩn Tuyển sinh 10 năm 2026)",
+        "passage_text": "Nhân dịp khai giảng năm học 2026–2027, nhà sách giảm 10% giá bộ sách giáo khoa và 20% giá cặp học sinh. Bạn An mua một bộ sách giáo khoa có giá niêm yết 200 000 đồng và một chiếc cặp có giá niêm yết 300 000 đồng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Số tiền bạn An phải trả cho bộ sách giáo khoa sau khi giảm 10% là bao nhiêu?",
+            "answer": "180 000 đồng (200 000 × 0,9)."
+          },
+          {
+            "id": 2,
+            "question": "Số tiền bạn An phải trả cho chiếc cặp sau khi giảm 20% là bao nhiêu?",
+            "answer": "240 000 đồng (300 000 × 0,8)."
+          },
+          {
+            "id": 3,
+            "question": "Tổng số tiền bạn An thanh toán cho nhà sách là bao nhiêu?",
+            "answer": "420 000 đồng (180 000 + 240 000)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|7|Chuyên đề 2: Đa thức một biến, Biến cố – Xác suất & Hình hộp chữ nhật – Lăng trụ đứng": {
+    "tracing_pool": [
+      {
+        "word": "Đa thức một biến",
+        "phonetic": "",
+        "meaning_vi": "Tổng của những đơn thức cùng một biến",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Bậc của đa thức",
+        "phonetic": "",
+        "meaning_vi": "Số mũ lớn nhất của biến ở dạng thu gọn",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Biến cố chắc chắn",
+        "phonetic": "",
+        "meaning_vi": "Biến cố luôn xảy ra, xác suất bằng 1",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Biến cố không thể",
+        "phonetic": "",
+        "meaning_vi": "Biến cố không bao giờ xảy ra, xác suất bằng 0",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Thể tích lăng trụ đứng",
+        "phonetic": "",
+        "meaning_vi": "V = S_đáy × h",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "P(x) = 3x - 9 có nghiệm",
+        "a": "x = 3"
+      },
+      {
+        "q": "Hệ số cao nhất của -2x⁴ + x",
+        "a": "-2"
+      },
+      {
+        "q": "Diện tích xung quanh lập phương cạnh a",
+        "a": "4a²"
+      },
+      {
+        "q": "Xác suất biến cố chắc chắn",
+        "a": "1"
+      },
+      {
+        "q": "Xác suất biến cố không thể",
+        "a": "0"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Bậc của đa thức M(x) = 5x³ - 2x⁵ + 4x - 1 là:",
+        "options": [
+          "5",
+          "4",
+          "1",
+          "3"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "Số mũ cao nhất của biến x là 5."
+      },
+      {
+        "question_stem": "Nghiệm của đa thức A(x) = 4x + 8 là:",
+        "options": [
+          "x = 2",
+          "x = -4",
+          "x = -2",
+          "x = 4"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "4x + 8 = 0 <=> x = -2."
+      },
+      {
+        "question_stem": "Giá trị của biểu thức 2x² - 3x + 5 tại x = -1 là:",
+        "options": [
+          "6",
+          "4",
+          "0",
+          "10"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "2(1) - 3(-1) + 5 = 2 + 3 + 5 = 10."
+      },
+      {
+        "question_stem": "Rút 1 viên bi từ hộp chỉ có 5 bi đỏ. Biến cố 'rút được bi xanh' có xác suất là:",
+        "options": [
+          "1/5",
+          "4/5",
+          "0",
+          "1"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Biến cố không thể -> xác suất bằng 0."
+      },
+      {
+        "question_stem": "Thể tích hình lập phương có cạnh 5 cm là:",
+        "options": [
+          "25 cm³",
+          "150 cm³",
+          "125 cm³",
+          "75 cm³"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "V = 5³ = 125 cm³."
+      },
+      {
+        "question_stem": "Kết quả phép nhân 3x² × (-4x³) là:",
+        "options": [
+          "-12x⁶",
+          "12x⁵",
+          "-7x⁵",
+          "-12x⁵"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "3 × (-4) = -12 và x²·x³ = x⁵."
+      },
+      {
+        "question_stem": "Trong tam giác ABC có AB = 4 cm, AC = 7 cm. Độ dài cạnh BC có thể là:",
+        "options": [
+          "5 cm",
+          "12 cm",
+          "2 cm",
+          "3 cm"
+        ],
+        "correct_option_index": 0,
+        "explanation_vi": "7 - 4 < BC < 7 + 4 <=> 3 < BC < 11 -> 5 cm thỏa mãn."
+      },
+      {
+        "question_stem": "Số cạnh của một hình hộp chữ nhật là:",
+        "options": [
+          "10 cạnh",
+          "8 cạnh",
+          "12 cạnh",
+          "6 cạnh"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Hình hộp chữ nhật có 6 mặt, 8 đỉnh, 12 cạnh."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Nghiệm của đa thức 2x - 10 là x = _________.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Hình lập phương có _________ mặt đều là hình vuông.",
+        "correct_word": "6",
+        "first_letter_hint": "6"
+      },
+      {
+        "sentence_with_blank": "Diện tích toàn phần lập phương cạnh 2 cm là _________ cm².",
+        "correct_word": "24",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Tổng của 5x² và -2x² là _________ x².",
+        "correct_word": "3",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Xác suất của một biến cố luôn nằm trong đoạn từ 0 đến _________.",
+        "correct_word": "1",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "làm / cho / giá / trị / đa / thức / bằng / không / Nghiệm / của / đa / thức / .",
+        "correct_sentence": "Nghiệm của đa thức làm cho giá trị đa thức bằng không."
+      },
+      {
+        "scrambled_text": "nhật / có / sáu / mặt / đều / là / hình / chữ / nhật / Hình / hộp / chữ / .",
+        "correct_sentence": "Hình hộp chữ nhật có sáu mặt đều là hình chữ nhật."
+      },
+      {
+        "scrambled_text": "có / xác / suất / bằng / một / Biến / cố / chắc / chắn / luôn / .",
+        "correct_sentence": "Biến cố chắc chắn luôn có xác suất bằng một."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Hộp quà hình hộp chữ nhật",
+        "passage_text": "Bạn Mai làm một chiếc hộp quà hình hộp chữ nhật có chiều dài 20 cm, chiều rộng 15 cm và chiều cao 10 cm bằng bìa cứng.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Tính diện tích xung quanh của chiếc hộp quà.",
+            "answer": "700 cm² (2 × (20 + 15) × 10)."
+          },
+          {
+            "id": 2,
+            "question": "Tính thể tích không gian bên trong hộp quà.",
+            "answer": "3 000 cm³ (20 × 15 × 10)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|8|Chuyên đề 2: Hàm số bậc nhất, Phương trình bậc nhất & Tam giác đồng dạng": {
+    "tracing_pool": [
+      {
+        "word": "Hàm số bậc nhất",
+        "phonetic": "",
+        "meaning_vi": "y = ax + b với a ≠ 0",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Định lý Thalès đảo",
+        "phonetic": "",
+        "meaning_vi": "Tạo ra đoạn thẳng tỉ lệ thì song song cạnh còn lại",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Ba trường hợp đồng dạng",
+        "phonetic": "",
+        "meaning_vi": "c.c.c, c.g.c và g.g",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Hình chóp tam giác đều",
+        "phonetic": "",
+        "meaning_vi": "Đáy là tam giác đều, 3 mặt bên là tam giác cân bằng nhau",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Hệ số góc a",
+        "phonetic": "",
+        "meaning_vi": "Quyết định góc tạo bởi đường thẳng với trục Ox",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "Nghiệm 5x - 15 = 0",
+        "a": "x = 3"
+      },
+      {
+        "q": "y = -x + 4 cắt Oy tại",
+        "a": "(0; 4)"
+      },
+      {
+        "q": "Tỉ số diện tích hai Δ đồng dạng tỉ số k",
+        "a": "k²"
+      },
+      {
+        "q": "V hình chóp đều",
+        "a": "(1/3) × S_đáy × h"
+      },
+      {
+        "q": "Đường thẳng song song y = 2x + 1",
+        "a": "y = 2x - 5"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Nghiệm của phương trình 2(x - 3) = 8 là:",
+        "options": [
+          "x = 11",
+          "x = 7",
+          "x = 5",
+          "x = 1"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "x - 3 = 4 => x = 7."
+      },
+      {
+        "question_stem": "Hàm số nào sau đây là hàm số bậc nhất?",
+        "options": [
+          "y = 5",
+          "y = 2/x + 1",
+          "y = x² + 3",
+          "y = 3x - 2"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "Dạng y = ax + b với a = 3 ≠ 0."
+      },
+      {
+        "question_stem": "Điểm M(2; 5) thuộc đường thẳng y = ax + 1 khi a bằng:",
+        "options": [
+          "3",
+          "2",
+          "1",
+          "4"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "5 = 2a + 1 => a = 2."
+      },
+      {
+        "question_stem": "Hai đường thẳng y = 3x + 1 và y = (m - 1)x + 5 song song khi m bằng:",
+        "options": [
+          "3",
+          "2",
+          "5",
+          "4"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "m - 1 = 3 => m = 4."
+      },
+      {
+        "question_stem": "Cho ΔABC ∽ ΔA'B'C' có AB = 6 cm, A'B' = 9 cm. Tỉ số đồng dạng k của ΔABC và ΔA'B'C' là:",
+        "options": [
+          "3/2",
+          "4/9",
+          "2/3",
+          "1/3"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "k = AB/A'B' = 6/9 = 2/3."
+      },
+      {
+        "question_stem": "Hình chóp tứ giác đều có cạnh đáy 4 cm, chiều cao 6 cm thì thể tích là:",
+        "options": [
+          "24 cm³",
+          "96 cm³",
+          "32 cm³",
+          "48 cm³"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "V = 1/3 × 16 × 6 = 32 cm³."
+      },
+      {
+        "question_stem": "Phân thức nào đối của phân thức 3/(x - 2)?",
+        "options": [
+          "-3/(2 - x)",
+          "-3/(x - 2)",
+          "3/(x + 2)",
+          "(x - 2)/3"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Thêm dấu trừ trước phân thức."
+      },
+      {
+        "question_stem": "Góc tạo bởi đường thẳng y = x + 3 và trục Ox là góc:",
+        "options": [
+          "60°",
+          "45°",
+          "90°",
+          "30°"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Hệ số góc a = 1 = tan 45°."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Nghiệm của phương trình 7x + 14 = 0 là x = _________.",
+        "correct_word": "-2",
+        "first_letter_hint": "-"
+      },
+      {
+        "sentence_with_blank": "Hai tam giác đồng dạng tỉ số k = 3 có tỉ số diện tích bằng _________.",
+        "correct_word": "9",
+        "first_letter_hint": "9"
+      },
+      {
+        "sentence_with_blank": "Thể tích hình chóp có S_đáy = 21 cm², h = 5 cm là _________ cm³.",
+        "correct_word": "35",
+        "first_letter_hint": "3"
+      },
+      {
+        "sentence_with_blank": "Hệ số góc của đường thẳng y = -5x + 2 là _________.",
+        "correct_word": "-5",
+        "first_letter_hint": "-"
+      },
+      {
+        "sentence_with_blank": "Đồ thị hàm số y = 2x đi qua gốc tọa độ O(0; _________).",
+        "correct_word": "0",
+        "first_letter_hint": "0"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "hai / cặp / góc / bằng / nhau / thì / đồng / dạng / Hai / tam / giác / có / .",
+        "correct_sentence": "Hai tam giác có hai cặp góc bằng nhau thì đồng dạng."
+      },
+      {
+        "scrambled_text": "trái / sang / phải / Hệ / số / góc / dương / thì / đường / thẳng / đi / lên / từ / .",
+        "correct_sentence": "Hệ số góc dương thì đường thẳng đi lên từ trái sang phải."
+      },
+      {
+        "scrambled_text": "phần / ba / diện / tích / đáy / nhân / chiều / cao / Thể / tích / hình / chóp / bằng / một / .",
+        "correct_sentence": "Thể tích hình chóp bằng một phần ba diện tích đáy nhân chiều cao."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Cước taxi theo hàm số bậc nhất",
+        "passage_text": "Một hãng taxi công nghệ tính giá mở cửa 12 000 đồng cho km đầu tiên và mỗi km tiếp theo tính 10 000 đồng. Tổng tiền y (nghìn đồng) khi đi x km (x ≥ 1) là y = 12 + 10(x - 1).",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Rút gọn công thức hàm số y theo x.",
+            "answer": "y = 10x + 2 (nghìn đồng)."
+          },
+          {
+            "id": 2,
+            "question": "Nếu khách đi quãng đường 8 km thì phải trả bao nhiêu tiền?",
+            "answer": "82 000 đồng (10 × 8 + 2 = 82 nghìn đồng)."
+          }
+        ]
+      }
+    ]
+  },
+  "Toán THCS & Ôn Thi Vào Lớp 10 (Lớp 6 – Lớp 9)|9|Chuyên đề 2: Phương trình bậc hai, Hệ thức Viète, Thống kê – Xác suất & Hình khối (Ôn Thi Vào 10)": {
+    "tracing_pool": [
+      {
+        "word": "Biệt thức thu gọn Δ'",
+        "phonetic": "",
+        "meaning_vi": "Δ' = b'² - ac với b' = b/2",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Nhẩm nghiệm a - b + c = 0",
+        "phonetic": "",
+        "meaning_vi": "x₁ = -1 và x₂ = -c/a",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Đa giác đều nội tiếp",
+        "phonetic": "",
+        "meaning_vi": "Các đỉnh cách đều tâm đường tròn ngoại tiếp",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Hình nón tròn xoay",
+        "phonetic": "",
+        "meaning_vi": "Có đường sinh l² = R² + h²",
+        "image_keyword": "math"
+      },
+      {
+        "word": "Không gian mẫu Ω",
+        "phonetic": "",
+        "meaning_vi": "Tập hợp tất cả các kết quả có thể xảy ra",
+        "image_keyword": "math"
+      }
+    ],
+    "matching_pool": [
+      {
+        "q": "x² - 8x + 15 = 0",
+        "a": "Nghiệm x = 3 và x = 5"
+      },
+      {
+        "q": "Diện tích xung quanh hình trụ",
+        "a": "2πRh"
+      },
+      {
+        "q": "Diện tích xung quanh hình nón",
+        "a": "πRl"
+      },
+      {
+        "q": "Thể tích hình cầu",
+        "a": "(4/3)πR³"
+      },
+      {
+        "q": "x² + x - 2 = 0 có a+b+c=0",
+        "a": "x₁ = 1, x₂ = -2"
+      }
+    ],
+    "mcq_pool": [
+      {
+        "question_stem": "Phương trình x² - 7x + 10 = 0 có tổng và tích hai nghiệm lần lượt là:",
+        "options": [
+          "7 và -10",
+          "7 và 10",
+          "-7 và 10",
+          "10 và 7"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "S = -b/a = 7; P = c/a = 10."
+      },
+      {
+        "question_stem": "Với phương trình 3x² - 5x + 2 = 0, nhẩm nhanh hai nghiệm là:",
+        "options": [
+          "1 và -2/3",
+          "2 và 1/3",
+          "1 và 2/3",
+          "-1 và -2/3"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "a + b + c = 3 - 5 + 2 = 0 => x₁ = 1, x₂ = c/a = 2/3."
+      },
+      {
+        "question_stem": "Cho hình nón có R = 6 cm, h = 8 cm. Độ dài đường sinh l là:",
+        "options": [
+          "48 cm",
+          "14 cm",
+          "12 cm",
+          "10 cm"
+        ],
+        "correct_option_index": 3,
+        "explanation_vi": "l = √(6² + 8²) = 10 cm."
+      },
+      {
+        "question_stem": "Diện tích xung quanh hình trụ có R = 5 cm, h = 4 cm là:",
+        "options": [
+          "100π cm²",
+          "40π cm²",
+          "80π cm²",
+          "20π cm²"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "S_xq = 2πRh = 2π × 5 × 4 = 40π cm²."
+      },
+      {
+        "question_stem": "Phương trình x² - 6x + m = 0 có hai nghiệm phân biệt khi:",
+        "options": [
+          "m = 9",
+          "m < 9",
+          "m > 9",
+          "m ≤ 9"
+        ],
+        "correct_option_index": 1,
+        "explanation_vi": "Δ' = 9 - m > 0 <=> m < 9."
+      },
+      {
+        "question_stem": "Nếu x₁, x₂ là nghiệm của x² - 4x + 1 = 0 thì giá trị x₁² + x₂² bằng:",
+        "options": [
+          "16",
+          "18",
+          "14",
+          "12"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "(x₁ + x₂)² - 2x₁x₂ = 16 - 2 = 14."
+      },
+      {
+        "question_stem": "Một hộp có 3 bi đỏ, 5 bi xanh và 2 bi vàng. Lấy ngẫu nhiên 1 bi, xác suất lấy được bi đỏ là:",
+        "options": [
+          "3/7",
+          "1/2",
+          "3/10",
+          "1/5"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Tổng 10 bi -> xác suất 3/10."
+      },
+      {
+        "question_stem": "Tứ giác ABCD nội tiếp đường tròn (O) có góc B = 110°. Số đo góc D bằng:",
+        "options": [
+          "90°",
+          "110°",
+          "70°",
+          "80°"
+        ],
+        "correct_option_index": 2,
+        "explanation_vi": "Góc B + góc D = 180° => góc D = 70°."
+      }
+    ],
+    "fill_pool": [
+      {
+        "sentence_with_blank": "Biệt thức Δ của phương trình x² - 6x + 5 = 0 bằng _________.",
+        "correct_word": "16",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Đường sinh hình nón có R = 3 cm, h = 4 cm dài _________ cm.",
+        "correct_word": "5",
+        "first_letter_hint": "5"
+      },
+      {
+        "sentence_with_blank": "Nếu x₁ + x₂ = 5 và x₁·x₂ = 6 thì x₁² + x₂² bằng _________.",
+        "correct_word": "13",
+        "first_letter_hint": "1"
+      },
+      {
+        "sentence_with_blank": "Thể tích hình trụ có R = 2 cm, h = 5 cm là _________ π cm³.",
+        "correct_word": "20",
+        "first_letter_hint": "2"
+      },
+      {
+        "sentence_with_blank": "Tổng các tần số tương đối của tất cả các nhóm luôn bằng _________ %.",
+        "correct_word": "100",
+        "first_letter_hint": "1"
+      }
+    ],
+    "scramble_pool": [
+      {
+        "scrambled_text": "thì / phương / trình / có / nghiệm / bằng / một / Nếu / tổng / ba / hệ / số / bằng / không / .",
+        "correct_sentence": "Nếu tổng ba hệ số bằng không thì phương trình có nghiệm bằng một."
+      },
+      {
+        "scrambled_text": "và / chiều / cao / Đường / sinh / hình / nón / bằng / căn / bậc / hai / tổng / bình / phương / bán / kính / .",
+        "correct_sentence": "Đường sinh hình nón bằng căn bậc hai tổng bình phương bán kính và chiều cao."
+      },
+      {
+        "scrambled_text": "hình / tròn / lớn / Diện / tích / mặt / cầu / bằng / bốn / lần / diện / tích / .",
+        "correct_sentence": "Diện tích mặt cầu bằng bốn lần diện tích hình tròn lớn."
+      }
+    ],
+    "reading_pool": [
+      {
+        "passage_title": "Bồn nước inox hình trụ trên sân thượng",
+        "passage_text": "Một bồn nước hình trụ có bán kính đáy R = 0,5 m và chiều dài (chiều cao) h = 2 m. Dùng công thức V = πR²h với π ≈ 3,14 để tính dung tích bồn nước.",
+        "questions": [
+          {
+            "id": 1,
+            "question": "Thể tích bồn nước tính theo m³ là bao nhiêu?",
+            "answer": "1,57 m³ (3,14 × 0,25 × 2)."
+          },
+          {
+            "id": 2,
+            "question": "Bồn nước chứa được tối đa bao nhiêu lít nước (1 m³ = 1 000 lít)?",
+            "answer": "1 570 lít."
           }
         ]
       }

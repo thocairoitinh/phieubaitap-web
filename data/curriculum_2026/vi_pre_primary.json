@@ -68,65 +68,65 @@
       {
         "question_stem": "Bảng chữ cái Tiếng Việt chuẩn có tất cả bao nhiêu chữ cái?",
         "options": [
-          "29 chữ cái",
-          "24 chữ cái",
           "26 chữ cái",
-          "30 chữ cái"
+          "29 chữ cái",
+          "30 chữ cái",
+          "24 chữ cái"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Bảng chữ cái Tiếng Việt gồm đúng 29 chữ cái từ a đến y."
       },
       {
         "question_stem": "Từ 'con cá' bắt đầu bằng chữ cái nào?",
         "options": [
-          "Chữ c",
-          "Chữ b",
           "Chữ d",
-          "Chữ m"
+          "Chữ m",
+          "Chữ c",
+          "Chữ b"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Tiếng 'con' và 'cá' đều bắt đầu bằng phụ âm c."
       },
       {
         "question_stem": "Từ 'bông hoa' có tiếng 'hoa' bắt đầu bằng chữ cái nào?",
         "options": [
-          "Chữ h",
           "Chữ k",
           "Chữ l",
+          "Chữ h",
           "Chữ n"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Tiếng 'hoa' bắt đầu bằng chữ cái h."
       },
       {
         "question_stem": "Chữ cái nào dưới đây có đội chiếc mũ nhọn trên đầu?",
         "options": [
-          "Chữ â",
           "Chữ a",
           "Chữ ă",
-          "Chữ o"
+          "Chữ o",
+          "Chữ â"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Trong nhóm a, ă, â thì chữ â có dấu mũ nhọn trên đầu."
       },
       {
         "question_stem": "Tiếng 'bà' sử dụng dấu thanh nào trong Tiếng Việt?",
         "options": [
-          "Dấu huyền (`)",
-          "Dấu sắc (´)",
           "Dấu hỏi (?)",
-          "Dấu ngã (~)"
+          "Dấu ngã (~)",
+          "Dấu huyền (`)",
+          "Dấu sắc (´)"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Tiếng 'bà' đánh vần là bờ-a-ba-huyền-bà, dùng dấu huyền."
       },
       {
         "question_stem": "Trong các chữ cái sau, chữ cái nào đứng đầu tiên trong bảng chữ cái Tiếng Việt?",
         "options": [
           "Chữ a",
+          "Chữ đ",
           "Chữ b",
-          "Chữ c",
-          "Chữ đ"
+          "Chữ c"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Chữ a là chữ cái đầu tiên trong bảng 29 chữ cái Tiếng Việt."
@@ -256,21 +256,21 @@
       {
         "question_stem": "Khi ghép phụ âm 'b' với nguyên âm 'e' và thêm dấu sắc (´), bé được tiếng gì?",
         "options": [
-          "bé",
           "bè",
           "bẻ",
+          "bé",
           "bẹ"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "bờ - e - be - sắc - bé."
       },
       {
         "question_stem": "Khi ghép phụ âm 'c' với nguyên âm 'ô', bé đọc thành tiếng gì?",
         "options": [
           "cô",
-          "co",
           "cơ",
-          "ca"
+          "ca",
+          "co"
         ],
         "correct_option_index": 0,
         "explanation_vi": "cờ - ô - cô."
@@ -301,9 +301,9 @@
         "question_stem": "Nét chữ tròn khép kín dùng để viết chữ 'o' được gọi là nét gì?",
         "options": [
           "Nét cong kín",
+          "Nét móc ngược",
           "Nét sổ thẳng",
-          "Nét ngang",
-          "Nét móc ngược"
+          "Nét ngang"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Chữ o được tạo bởi 1 nét cong kín."
@@ -311,12 +311,12 @@
       {
         "question_stem": "Ghép tiếng 'cá' với tiếng 'cờ' ta được từ gì?",
         "options": [
+          "cô ca",
           "cá cờ",
           "cà cơ",
-          "ca co",
-          "cô ca"
+          "ca co"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Ghép hai tiếng 'cá' và 'cờ' thành từ 'cá cờ'."
       }
     ],
@@ -444,43 +444,43 @@
       {
         "question_stem": "Bàn tay phải của bé có tất cả mấy ngón tay?",
         "options": [
-          "5 ngón tay",
           "4 ngón tay",
           "6 ngón tay",
-          "10 ngón tay"
+          "10 ngón tay",
+          "5 ngón tay"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Mỗi bàn tay có 5 ngón tay; cả hai bàn tay mới là 10 ngón."
       },
       {
         "question_stem": "Trong các số: 3, 9, 1, 7, số nào là số LỚN NHẤT?",
         "options": [
-          "9",
           "7",
           "3",
+          "9",
           "1"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "So sánh các số trong phạm vi 10: 1 < 3 < 7 < 9, vậy 9 là số lớn nhất."
       },
       {
         "question_stem": "Trong các số: 8, 2, 5, 0, số nào là số BÉ NHẤT?",
         "options": [
+          "8",
           "0",
           "2",
-          "5",
-          "8"
+          "5"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Số 0 là số tự nhiên bé nhất trong dãy số từ 0 đến 10."
       },
       {
         "question_stem": "Điền dấu thích hợp vào chỗ chấm: 7 ... 4",
         "options": [
           ">",
+          "+",
           "<",
-          "=",
-          "+"
+          "="
         ],
         "correct_option_index": 0,
         "explanation_vi": "Vì 7 lớn hơn 4 nên ta điền dấu > (7 > 4)."
@@ -488,21 +488,21 @@
       {
         "question_stem": "Bé Mai có 3 quả táo, mẹ cho thêm 4 quả táo nữa. Hỏi bé Mai có tất cả mấy quả táo?",
         "options": [
-          "7 quả táo",
-          "6 quả táo",
           "8 quả táo",
-          "5 quả táo"
+          "5 quả táo",
+          "6 quả táo",
+          "7 quả táo"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Thực hiện phép cộng: 3 + 4 = 7 (quả táo)."
       },
       {
         "question_stem": "Trên cành cây có 8 con chim, sau đó 3 con chim bay đi. Hỏi trên cành còn lại mấy con chim?",
         "options": [
           "5 con chim",
+          "7 con chim",
           "4 con chim",
-          "6 con chim",
-          "7 con chim"
+          "6 con chim"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Thực hiện phép trừ: 8 - 3 = 5 (con chim)."
@@ -632,65 +632,65 @@
       {
         "question_stem": "Chiếc bánh chưng ngày Tết thường có dạng hình gì?",
         "options": [
-          "Hình vuông",
           "Hình tròn",
           "Hình tam giác",
-          "Hình ngôi sao"
+          "Hình ngôi sao",
+          "Hình vuông"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Bánh chưng truyền thống có 4 cạnh bằng nhau là dạng hình vuông."
       },
       {
         "question_stem": "Hình tam giác có tất cả mấy cạnh?",
         "options": [
-          "3 cạnh",
+          "5 cạnh",
           "4 cạnh",
           "2 cạnh",
-          "5 cạnh"
+          "3 cạnh"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "'Tam' nghĩa là ba: hình tam giác có 3 cạnh và 3 góc."
       },
       {
         "question_stem": "Tìm số tiếp theo đúng quy luật của dãy số chẵn: 2, 4, 6, 8, ...",
         "options": [
-          "10",
-          "9",
           "7",
-          "11"
+          "11",
+          "10",
+          "9"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Dãy số đếm thêm 2 đơn vị: 2, 4, 6, 8, 10."
       },
       {
         "question_stem": "Tìm hình tiếp theo đúng quy luật lặp lại: Tròn – Vuông – Tròn – Vuông – Tròn – ...",
         "options": [
-          "Vuông",
           "Tròn",
           "Tam giác",
+          "Vuông",
           "Ngôi sao"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Quy luật xen kẽ Tròn rồi đến Vuông, nên sau hình Tròn là hình Vuông."
       },
       {
         "question_stem": "Con cá sống ở đâu?",
         "options": [
-          "Dưới nước",
+          "Trong tổ chim",
           "Trên ngọn cây",
           "Trên bầu trời",
-          "Trong tổ chim"
+          "Dưới nước"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Cá thở bằng mang và bơi dưới nước."
       },
       {
         "question_stem": "Một tuần lễ có tất cả bao nhiêu ngày?",
         "options": [
           "7 ngày",
-          "5 ngày",
           "6 ngày",
-          "10 ngày"
+          "10 ngày",
+          "5 ngày"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Một tuần có 7 ngày: từ Thứ Hai đến Chủ Nhật."
@@ -812,9 +812,9 @@
         "question_stem": "Tiếng 'bà' mang dấu thanh gì?",
         "options": [
           "Dấu huyền",
-          "Dấu sắc",
           "Dấu hỏi",
-          "Dấu nặng"
+          "Dấu nặng",
+          "Dấu sắc"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Dấu huyền đặt trên chữ a."
@@ -833,12 +833,12 @@
       {
         "question_stem": "Chữ nào có thêm chiếc mũ nhọn ở trên?",
         "options": [
-          "Chữ â",
-          "Chữ a",
           "Chữ e",
-          "Chữ u"
+          "Chữ â",
+          "Chữ u",
+          "Chữ a"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Chữ â có dấu mũ ở trên."
       }
     ],
@@ -942,34 +942,34 @@
       {
         "question_stem": "Bé có 3 quả bóng, thêm 2 quả bóng nữa. Bé có tất cả:",
         "options": [
-          "5 quả bóng",
-          "4 quả bóng",
           "6 quả bóng",
-          "1 quả bóng"
+          "5 quả bóng",
+          "1 quả bóng",
+          "4 quả bóng"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "3 gộp 2 được 5."
       },
       {
         "question_stem": "Số liền sau của số 7 khi đếm 1 đến 10 là:",
         "options": [
-          "8",
           "6",
           "9",
-          "5"
+          "5",
+          "8"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "6, 7, 8."
       },
       {
         "question_stem": "Trong các số 4, 9, 2, 6, số lớn nhất là:",
         "options": [
-          "9",
-          "6",
           "4",
-          "2"
+          "2",
+          "9",
+          "6"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "9 lớn nhất."
       },
       {
@@ -1084,45 +1084,45 @@
       {
         "question_stem": "Hình nào có 3 cạnh nhọn?",
         "options": [
-          "Hình tam giác",
-          "Hình tròn",
           "Hình vuông",
-          "Hình bầu dục"
+          "Hình tam giác",
+          "Hình bầu dục",
+          "Hình tròn"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Tam giác có 3 cạnh."
       },
       {
         "question_stem": "Quả dưa hấu chín ruột thường có màu gì?",
         "options": [
-          "Màu đỏ",
+          "Màu đen",
           "Màu tím",
-          "Màu xanh dương",
-          "Màu đen"
+          "Màu đỏ",
+          "Màu xanh dương"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Ruột dưa hấu màu đỏ."
       },
       {
         "question_stem": "Pha màu đỏ với màu vàng ta được màu gì?",
         "options": [
-          "Màu cam",
+          "Màu trắng",
           "Màu xanh lá",
-          "Màu đen",
-          "Màu trắng"
+          "Màu cam",
+          "Màu đen"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 2,
         "explanation_vi": "Đỏ + vàng = cam."
       },
       {
         "question_stem": "Lá cây xanh tươi thường có màu gì?",
         "options": [
-          "Màu xanh lá",
           "Màu hồng",
+          "Màu xanh lá",
           "Màu nâu",
           "Màu cam"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 1,
         "explanation_vi": "Lá cây màu xanh lá."
       }
     ],
@@ -1227,9 +1227,9 @@
         "question_stem": "Con vật nào có cái cổ cao hơn con thỏ?",
         "options": [
           "Hươu cao cổ",
-          "Con chuột",
           "Con kiến",
-          "Con rùa"
+          "Con rùa",
+          "Con chuột"
         ],
         "correct_option_index": 0,
         "explanation_vi": "Hươu cao cổ cao hơn hẳn."
@@ -1248,12 +1248,12 @@
       {
         "question_stem": "Khi vào lớp học, nghe tiếng trống báo hiệu em cần:",
         "options": [
-          "Ngồi ngay ngắn vào bàn học",
           "Chạy ra ngoài sân",
           "Nói chuyện thật to",
-          "Nằm ngủ trên ghế"
+          "Nằm ngủ trên ghế",
+          "Ngồi ngay ngắn vào bàn học"
         ],
-        "correct_option_index": 0,
+        "correct_option_index": 3,
         "explanation_vi": "Ngồi ngay ngắn chuẩn bị học."
       },
       {
