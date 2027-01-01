@@ -7,10 +7,11 @@ Endpoints:
 """
 from typing import Optional
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Request
 from pydantic import BaseModel, Field
 
 from ai_engine.tts_service import get_tts_service
+from auth.dependencies import is_local_dev_request
 
 router = APIRouter(prefix="/api/tts", tags=["Hybrid TTS Engine"])
 
@@ -51,6 +52,8 @@ def generate_tts_audio(payload: TTSGenerateRequest):
 
 
 @router.post("/release")
-def release_tts_models():
-    """Trả engine TTS về trạng thái nhàn rỗi sau khi tạo xong gói âm thanh."""
+def release_tts_models(request: Request):
+    """Trả engine TTS về trạng thái nhàn rỗi (chỉ cho phép từ máy cục bộ)."""
+    if not is_local_dev_request(request):
+        raise HTTPException(status_code=403, detail="Thao tác này chỉ khả dụng trên ứng dụng cục bộ.")
     return get_tts_service().release_models()

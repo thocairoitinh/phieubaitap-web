@@ -268,10 +268,11 @@ def query_exam_repository(q: str = "", page: int = 1, per_page: int = 36, level:
             like_kw = f"%{kw}%"
             qry = qry.filter((Worksheet.title.ilike(like_kw)) | (Worksheet.book_series.ilike(like_kw)) | (Worksheet.unit_name.ilike(like_kw)))
         filtered_total = qry.count() if (kw or (level or "").strip()) else total_all
-        p = max(1, int(page or 1))
+        total_pages = max(1, (filtered_total + per_page - 1) // per_page)
+        p = min(max(1, int(page or 1)), total_pages)
         rows = qry.order_by(Worksheet.created_at.desc()).offset((p - 1) * per_page).limit(per_page).all()
         exams = [{"id": r[0], "title": r[1], "book_series": r[2], "grade": r[3], "unit_name": r[4], "url": f"/worksheet/{r[0]}", "md_url": f"/worksheet/{r[0]}.md"} for r in rows]
-        return {"total_all": total_all, "filtered_total": filtered_total, "page": p, "total_pages": max(1, (filtered_total + per_page - 1) // per_page), "exams": exams}
+        return {"total_all": total_all, "filtered_total": filtered_total, "page": p, "total_pages": total_pages, "exams": exams}
     except Exception:
         return {"total_all": 0, "filtered_total": 0, "page": 1, "total_pages": 1, "exams": []}
     finally:

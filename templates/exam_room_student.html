@@ -583,7 +583,8 @@
                         <div class="mob-wordbank-chips">
                             {% for w in worksheet.fill_blank_section.word_bank %}
                             <button type="button" class="mob-wb-chip" :disabled="phase === 'submitted'"
-                                onclick="window.PBTMobileExam && PBTMobileExam.tapWordBankChip(this, '{{ item.id }}', '{{ w }}')">
+                                data-fill-id="{{ item.id }}" data-word="{{ w }}"
+                                onclick="window.PBTMobileExam && PBTMobileExam.tapWordBankChip(this, this.dataset.fillId, this.dataset.word)">
                                 + {{ w }}
                             </button>
                             {% endfor %}

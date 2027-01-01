@@ -1,4 +1,5 @@
 import re
+from urllib.parse import urlencode
 
 from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import RedirectResponse
@@ -123,7 +124,10 @@ def redirect_kho_de_to_danh_muc():
 @router.get("/practice/{wid}")
 def open_student_practice_mode(wid: str, style: str = "standard"):
     """Đường dẫn gọn cho Giáo viên gửi Học sinh làm bài trực tuyến (không lộ đáp án trong DOM)."""
-    return RedirectResponse(url=f"/?wid={wid}&style={style}&mode=student", status_code=302)
+    safe_wid = re.sub(r"[^a-zA-Z0-9_-]", "", str(wid or ""))[:32] or "8f2a9"
+    safe_style = re.sub(r"[^a-zA-Z0-9_-]", "", str(style or ""))[:32] or "standard"
+    qs = urlencode({"wid": safe_wid, "style": safe_style, "mode": "student"})
+    return RedirectResponse(url=f"/?{qs}", status_code=302)
 
 
 @router.post("/api/v1/worksheets/check-answers")

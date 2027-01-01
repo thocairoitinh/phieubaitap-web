@@ -27,6 +27,12 @@
         .cat-pack-teal { border-top: 3px solid #0d9488; }
         .cat-ws-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding: 1rem; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
         .cat-ws-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(15,23,42,.07); border-color: #bfdbfe; }
+        .cat-ws-top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin-bottom: .5rem; }
+        .cat-ws-tags { display: flex; align-items: center; gap: .25rem; flex-wrap: wrap; min-width: 0; }
+        .cat-ws-book { font-size: .75rem; font-weight: 600; color: #64748b; background: #f1f5f9; padding: .18rem .48rem; border-radius: 6px; max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .cat-ws-title { font-size: .98rem; line-height: 1.38; font-weight: 700; margin: 0 0 .25rem; }
+        .cat-ws-title a { color: #0f172a; text-decoration: none; }
+        .cat-ws-title a:hover { color: #1d4ed8; }
         .cat-pill { display: inline-flex; align-items: center; padding: 0.22rem 0.65rem; border-radius: 999px; font-size: 0.76rem; font-weight: 800; letter-spacing: .01em; }
         .pill-blue { background: #dbeafe; color: #1d4ed8; }
         .pill-green { background: #dcfce7; color: #15803d; }
@@ -216,39 +222,11 @@
             </div>
 
             <div class="row g-3" id="independent-exams-grid">
-                {% for ex in exam_repo.exams %}
-                <div class="col-12 col-md-6 col-lg-4" data-level="{{ ex.level_bucket }}">
-                    <article class="cat-ws-card">
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-                                <div class="d-flex align-items-center gap-1 flex-wrap">
-                                    <span class="cat-pill {{ ex.subject_pill_cls }}">{{ ex.subject_pill }}</span>
-                                    <span class="badge bg-secondary-lt text-secondary fw-semibold text-truncate" style="max-width: 145px;" title="{{ ex.book_series }}">{{ ex.book_series }}</span>
-                                </div>
-                                <span class="badge bg-dark text-white fw-bold flex-shrink-0">#{{ ex.id }}</span>
-                            </div>
-                            <h3 class="h4 fw-bold text-dark mb-1" style="font-size: 0.98rem; line-height: 1.38;">
-                                <a href="{{ ex.url }}" class="text-decoration-none text-dark">{{ ex.title }}</a>
-                            </h3>
-                            <div class="cat-meta mb-1 text-truncate" title="{{ ex.unit_name }}">
-                                <i class="ti ti-book text-primary me-1"></i>{{ ex.unit_name }}
-                            </div>
-                            <div class="cat-meta">
-                                <i class="ti ti-circle-check text-success me-1"></i>Chuẩn A4 · Có đáp án
-                            </div>
-                        </div>
-                        <div class="cat-actions">
-                            <a href="{{ ex.url }}" class="cat-btn-print">🖨️ Mở &amp; In A4</a>
-                            <a href="{{ ex.student_url }}" class="cat-btn-student">Làm bài có chấm điểm ›</a>
-                            <a href="{{ ex.md_url }}" target="_blank" class="d-none" title="Bản Markdown sạch cho AI">.md</a>
-                        </div>
-                    </article>
-                </div>
-                {% else %}
-                <div class="col-12">
-                    <div class="alert alert-info fw-semibold mb-0">Chưa có mã đề độc lập nào khớp với bộ lọc hiện tại.</div>
-                </div>
-                {% endfor %}
+                {%- for ex in exam_repo.exams %}
+                <div class="col-12 col-md-6 col-lg-4" data-level="{{ ex.level_bucket }}"><article class="cat-ws-card"><div><div class="cat-ws-top"><div class="cat-ws-tags"><span class="cat-pill {{ ex.subject_pill_cls }}">{{ ex.subject_pill }}</span><span class="cat-ws-book" title="{{ ex.book_series }}">{{ ex.book_series }}</span></div><span class="badge bg-dark text-white fw-bold flex-shrink-0">#{{ ex.id }}</span></div><h3 class="cat-ws-title"><a href="{{ ex.url }}">{{ ex.title }}</a></h3><div class="cat-meta mb-1 text-truncate" title="{{ ex.unit_name }}">{{ ex.unit_name }}</div><div class="cat-meta">✓ Chuẩn A4 · Có đáp án</div></div><div class="cat-actions"><a href="{{ ex.url }}" class="cat-btn-print">🖨️ Mở &amp; In A4</a><a href="{{ ex.student_url }}" class="cat-btn-student">Làm bài có chấm điểm ›</a></div></article></div>
+                {%- else %}
+                <div class="col-12"><div class="alert alert-info fw-semibold mb-0">Chưa có mã đề độc lập nào khớp với bộ lọc hiện tại.</div></div>
+                {%- endfor %}
             </div>
         </section>
 
@@ -259,39 +237,11 @@
                 <i class="ti ti-bookmarks text-primary me-1"></i>Danh Mục {{ items | length }} Chuyên Đề Chuẩn SGK &amp; Chứng Chỉ Quốc Tế
             </h2>
             <div class="row g-3" id="catalog-units-grid">
-                {% for it in items %}
-                <div class="col-12 col-md-6 col-lg-4" data-level="{{ it.level_bucket }}">
-                    <article class="cat-ws-card">
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
-                                <div class="d-flex align-items-center gap-1 flex-wrap">
-                                    <span class="cat-pill {{ it.subject_pill_cls }}">{{ it.subject_pill }}</span>
-                                    <span class="badge bg-secondary-lt text-secondary fw-semibold text-truncate" style="max-width: 150px;" title="{{ it.book_series }}">{{ it.book_series }}</span>
-                                </div>
-                                <span class="badge bg-green-lt text-green fw-bold flex-shrink-0">{{ it.question_count }} câu</span>
-                            </div>
-                            <h3 class="h4 fw-bold text-dark mb-1" style="font-size: 0.98rem; line-height: 1.38;">
-                                <a href="{{ it.url }}" class="text-decoration-none text-dark">{{ it.unit_name }}</a>
-                            </h3>
-                            <div class="cat-meta mb-1">
-                                <i class="ti ti-award text-primary me-1"></i>{{ it.educational_level }}
-                            </div>
-                            <div class="cat-meta">
-                                <i class="ti ti-circle-check text-success me-1"></i>Chuẩn A4 · Có đáp án
-                            </div>
-                        </div>
-                        <div class="cat-actions">
-                            <a href="{{ it.url }}" class="cat-btn-print">🖨️ Mở &amp; In A4</a>
-                            <a href="{{ it.student_url }}" class="cat-btn-student">Làm bài có chấm điểm ›</a>
-                            <a href="{{ it.md_url }}" target="_blank" class="d-none" title="Bản Markdown sạch cho AI">.md</a>
-                        </div>
-                    </article>
-                </div>
-                {% else %}
-                <div class="col-12">
-                    <div class="alert alert-info fw-semibold">Không tìm thấy chuyên đề phù hợp với từ khóa "{{ query }}".</div>
-                </div>
-                {% endfor %}
+                {%- for it in items %}
+                <div class="col-12 col-md-6 col-lg-4" data-level="{{ it.level_bucket }}"><article class="cat-ws-card"><div><div class="cat-ws-top"><div class="cat-ws-tags"><span class="cat-pill {{ it.subject_pill_cls }}">{{ it.subject_pill }}</span><span class="cat-ws-book" title="{{ it.book_series }}">{{ it.book_series }}</span></div><span class="badge bg-green-lt text-green fw-bold flex-shrink-0">{{ it.question_count }} câu</span></div><h3 class="cat-ws-title"><a href="{{ it.url }}">{{ it.unit_name }}</a></h3><div class="cat-meta mb-1">{{ it.educational_level }}</div><div class="cat-meta">✓ Chuẩn A4 · Có đáp án</div></div><div class="cat-actions"><a href="{{ it.url }}" class="cat-btn-print">🖨️ Mở &amp; In A4</a><a href="{{ it.student_url }}" class="cat-btn-student">Làm bài có chấm điểm ›</a></div></article></div>
+                {%- else %}
+                <div class="col-12"><div class="alert alert-info fw-semibold">Không tìm thấy chuyên đề phù hợp với từ khóa "{{ query }}".</div></div>
+                {%- endfor %}
             </div>
         </section>
         {% endif %}

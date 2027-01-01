@@ -132,6 +132,7 @@ def build_worksheet_schemas(
     md_url: str,
     og_image_url: str,
     shard_slug: str = "sgk_global_success",
+    student_mode: bool = False,
 ) -> Markup:
     """Sinh cặp thẻ JSON-LD chuẩn cho trang Phiếu bài tập / Đề thi (LearningResource+Quiz & FAQ+Breadcrumb)."""
     title = f"{ws.worksheet_title} — {ws.book_series} Lớp {ws.grade}"
@@ -158,7 +159,7 @@ def build_worksheet_schemas(
         "about": [{"@type": "Thing", "name": ws.book_series}, {"@type": "Thing", "name": ws.unit_topic}],
         "provider": {"@type": "EducationalOrganization", "name": settings.BRAND_DISPLAY, "url": base_url},
         "encoding": {"@type": "MediaObject", "encodingFormat": "text/markdown", "contentUrl": md_url},
-        "hasPart": extract_sample_questions(ws, limit=5),
+        **({} if student_mode else {"hasPart": extract_sample_questions(ws, limit=5)}),
     }
 
     breadcrumbs = {

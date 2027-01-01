@@ -7,7 +7,7 @@ from typing import Deque, Dict
 
 from fastapi import Request
 from fastapi.responses import HTMLResponse, JSONResponse
-from starlette.middleware.base import BaseHTTPMiddleware
+from starlette.datastructures import MutableHeaders
 
 from core.config import settings
 
@@ -114,75 +114,82 @@ def _friendly_error_response(request: Request, status_code: int, message: str, r
     return HTMLResponse(content=html, status_code=status_code, headers=headers)
 
 
-def _attach_security_headers(response, path: str = "", has_version: bool = False):
-    response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
-    response.headers.setdefault("Content-Security-Policy", "frame-ancestors 'self';")
-    response.headers.setdefault("X-Content-Type-Options", "nosniff")
-    response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
-    response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+def _attach_security_headers(headers: MutableHeaders, path: str = "", has_version: bool = False):
+    headers.setdefault("X-Frame-Options", "SAMEORIGIN")
+    headers.setdefault("Content-Security-Policy", "frame-ancestors 'self';")
+    headers.setdefault("X-Content-Type-Options", "nosniff")
+    headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
     if settings.is_local_dev and not path.startswith("/static/audio/cache/"):
-        response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
-        response.headers["Pragma"] = "no-cache"
-        response.headers["Expires"] = "0"
+        headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+        headers["Pragma"] = "no-cache"
+        headers["Expires"] = "0"
     elif not settings.is_local_dev:
-        response.headers.setdefault("Strict-Transport-Security", "max-age=31536000; includeSubDomains")
-        if "cache-control" not in response.headers:
+        headers.setdefault("Strict-Transport-Security", "max-age=31536000; includeSubDomains")
+        if "cache-control" not in headers:
             if path.startswith("/static/audio/cache/"):
-                response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+                headers["Cache-Control"] = "public, max-age=31536000, immutable"
             elif path.startswith(("/print_engine/", "/static/")):
                 max_age = 604800 if (has_version or path.startswith("/static/img/")) else 3600
-                response.headers["Cache-Control"] = f"public, max-age={max_age}, stale-while-revalidate=86400"
+                headers["Cache-Control"] = f"public, max-age={max_age}, stale-while-revalidate=86400"
             elif path in ("/sitemap.xml", "/robots.txt", "/llms.txt", "/llms-full.txt"):
-                response.headers["Cache-Control"] = "public, max-age=3600, s-maxage=3600"
+                headers["Cache-Control"] = "public, max-age=3600, s-maxage=3600"
             elif path == "/danh-muc" or path.startswith("/danh-muc/"):
-                response.headers["Cache-Control"] = "public, max-age=300, s-maxage=1800, stale-while-revalidate=3600"
-    return response
+                headers["Cache-Control"] = "public, max-age=300, s-maxage=1800, stale-while-revalidate=3600"
 
 
-class SecurityShieldMiddleware(BaseHTTPMiddleware):
-    """Middleware chống cào dữ liệu hàng loạt, giới hạn tần suất theo IP và gắn Security Headers."""
+class SecurityShieldMiddleware:
+    """Pure ASGI Middleware chống cào dữ liệu, rate-limit theo IP và gắn Security/Cache Headers không tốn overhead BaseHTTPMiddleware."""
 
-    async def dispatch(self, request: Request, call_next):
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http":
+            await self.app(scope, receive, send)
+            return
+
+        request = Request(scope, receive)
         path = request.url.path
         has_ver = bool(request.query_params.get("v"))
+
+        async def _send_with_headers(message):
+            if message["type"] == "http.response.start":
+                _attach_security_headers(MutableHeaders(scope=message), path, has_version=has_ver)
+            await send(message)
+
         if path.startswith(("/static/", "/print_engine/", "/favicon.ico")):
-            resp = await call_next(request)
-            return _attach_security_headers(resp, path, has_version=has_ver)
+            await self.app(scope, receive, _send_with_headers)
+            return
 
         ua_lower = (request.headers.get("user-agent") or "").lower()
         client_ip = _extract_client_ip(request)
 
         # 1. Cho phép tuyệt đối Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot...
-        if _is_seo_or_ai_bot(ua_lower):
-            resp = await call_next(request)
-            return _attach_security_headers(resp)
+        if _is_seo_or_ai_bot(ua_lower) or _is_local_debug_bypass(request, client_ip):
+            await self.app(scope, receive, _send_with_headers)
+            return
 
-        # 2. Chế độ Bypass dành riêng cho kiểm thử tự động tại localhost (?debug_guard=off)
-        if _is_local_debug_bypass(request, client_ip):
-            resp = await call_next(request)
-            return _attach_security_headers(resp)
-
-        # 3. Chặn cứng các công cụ cào web hàng loạt (Scrapy, HTTrack, sqlmap...)
+        # 2. Chặn cứng các công cụ cào web hàng loạt (Scrapy, HTTrack, sqlmap...)
         if any(bad in ua_lower for bad in HARD_BLOCK_SCRAPERS):
             resp = _friendly_error_response(
-                request,
-                403,
+                request, 403,
                 "Hệ thống từ chối truy cập từ công cụ thu thập dữ liệu tự động nhằm bảo vệ bản quyền học liệu.",
             )
-            return _attach_security_headers(resp)
+            _attach_security_headers(resp.headers, path, has_version=has_ver)
+            await resp(scope, receive, send)
+            return
 
-        is_harvest_route = any(path.startswith(pref) for pref in PROTECTED_HARVEST_PREFIXES)
-        if is_harvest_route:
-            # Chặn script cào trực tiếp vào endpoint tạo đề / API kho câu hỏi
+        if any(path.startswith(pref) for pref in PROTECTED_HARVEST_PREFIXES):
             if any(cli in ua_lower for cli in AUTOMATION_CLI_UAS):
                 resp = _friendly_error_response(
-                    request,
-                    403,
+                    request, 403,
                     "Vui lòng tạo và làm bài tập trực tiếp trên trình duyệt tại PhieuBaiTap.net.",
                 )
-                return _attach_security_headers(resp)
+                _attach_security_headers(resp.headers, path, has_version=has_ver)
+                await resp(scope, receive, send)
+                return
 
-            # Sliding-window Rate Limit: tối đa 15 lượt tạo đề / gọi API mỗi phút trên 1 IP
             now = time.monotonic()
             with _rate_lock:
                 if len(_ip_windows) > 512:
@@ -194,16 +201,16 @@ class SecurityShieldMiddleware(BaseHTTPMiddleware):
                     dq.popleft()
                 if len(dq) >= MAX_GENERATIONS_PER_MINUTE:
                     resp = _friendly_error_response(
-                        request,
-                        429,
+                        request, 429,
                         "Thầy/cô thao tác hơi nhanh (vượt quá 15 yêu cầu/phút). Vui lòng đợi khoảng 1 phút rồi thử lại nhé!",
                         retry_after=60,
                     )
-                    return _attach_security_headers(resp)
+                    _attach_security_headers(resp.headers, path, has_version=has_ver)
+                    await resp(scope, receive, send)
+                    return
                 dq.append(now)
 
-        resp = await call_next(request)
-        return _attach_security_headers(resp, path, has_version=has_ver)
+        await self.app(scope, receive, _send_with_headers)
 
 
 def build_security_context(

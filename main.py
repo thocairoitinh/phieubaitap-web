@@ -1,5 +1,6 @@
 import json
 import logging
+import re
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
@@ -116,7 +117,12 @@ def preview_a4_worksheet(
             worksheet_data = mix_worksheet_from_library(
                 worksheet_data.book_series, worksheet_data.grade, worksheet_data.unit_topic, style=eff_style
             )["worksheet"]
-    seo_ctx = build_worksheet_seo_context(request, worksheet_data, short_id=short_id, style=eff_style)
+    wm_ctx = resolve_effective_watermark(request, None)
+    sec_ctx = build_security_context(request, None, short_id=short_id, wm_ctx=wm_ctx)
+    seo_ctx = build_worksheet_seo_context(
+        request, worksheet_data, short_id=short_id, style=eff_style,
+        student_mode=bool(sec_ctx.get("student_mode")),
+    )
     if (format or "").strip().lower() == "md":
         md = render_worksheet_markdown(
             worksheet_data,
@@ -129,8 +135,6 @@ def preview_a4_worksheet(
 
     custom_header = None
     custom_footer = None
-    wm_ctx = resolve_effective_watermark(request, None)
-    sec_ctx = build_security_context(request, None, short_id=short_id, wm_ctx=wm_ctx)
 
     lang_tree_json, units_tree_json, pool_keys_json = _get_curriculum_json_cached()
     return templates.TemplateResponse(
@@ -173,19 +177,20 @@ def qr_audio_landing_page(
     format: str = None,
 ):
     """Trang phụ huynh/học sinh quét QR: nghe phát âm + tự làm bài kiểm tra (Zero Answer Leakage)."""
-    ws = load_worksheet_for_qr(short_id)
-    seo_ctx = build_worksheet_seo_context(request, ws, short_id=short_id, style="standard")
+    safe_id = re.sub(r"[^a-zA-Z0-9_-]", "", str(short_id or ""))[:32] or "8f2a9"
+    ws = load_worksheet_for_qr(safe_id)
+    seo_ctx = build_worksheet_seo_context(request, ws, short_id=safe_id, style="standard", student_mode=True)
     if (format or "").strip().lower() == "md":
         md = render_worksheet_markdown(
             ws,
             seo_ctx["seo_info"],
             canonical_url=f"{seo_ctx['seo_info']['canonical_url']}",
             md_url=seo_ctx["seo_info"]["md_url"],
-            qr_url=settings.get_short_qr_url(short_id),
+            qr_url=settings.get_short_qr_url(safe_id),
         )
         return PlainTextResponse(content=md, media_type="text/markdown; charset=utf-8")
     wm_ctx = resolve_effective_watermark(request, None)
-    sec_ctx = build_security_context(request, None, short_id=short_id, wm_ctx=wm_ctx)
+    sec_ctx = build_security_context(request, None, short_id=safe_id, wm_ctx=wm_ctx)
     right = {
         r.right_column_match.split(".", 1)[0].strip(): r.right_column_match.split(".", 1)[-1].strip()
         for r in ws.matching_section
@@ -196,7 +201,7 @@ def qr_audio_landing_page(
         name="qr_landing.html",
         context={
             "ws": ws,
-            "short_id": short_id,
+            "short_id": safe_id,
             "user": None,
             "current_user": None,
             "dialogues": [d for d in dialogues if d[1]],

@@ -18,15 +18,15 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
 
     <!-- CSS nội bộ của dự án -->
-    <link rel="stylesheet" href="/print_engine/ads.css">
-    <link rel="stylesheet" href="/print_engine/voice.css">
-    <link rel="stylesheet" href="/static/css/mobile-exam.css">
+    <link rel="stylesheet" href="/print_engine/ads.css?v={{ asset_v }}">
+    <link rel="stylesheet" href="/print_engine/voice.css?v={{ asset_v }}">
+    <link rel="stylesheet" href="/static/css/mobile-exam.css?v={{ asset_v }}">
     {% include "partials/security_head.html" %}
     {{ ad_head }}
 
-    <script src="/static/js/ad_manager.js"></script>
-    <script defer src="/static/js/mobile-exam.js"></script>
-    <script defer src="/static/js/student-practice.js"></script>
+    <script src="/static/js/ad_manager.js?v={{ asset_v }}"></script>
+    <script defer src="/static/js/mobile-exam.js?v={{ asset_v }}"></script>
+    <script defer src="/static/js/student-practice.js?v={{ asset_v }}"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/js/tabler.min.js"></script>
 
@@ -155,6 +155,7 @@
         </div>
 
         <!-- Phần 1: Từ vựng nghe phát âm -->
+        {% if ws.audio_vocabulary_list %}
         <div class="card shadow-sm mb-3">
             <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2 bg-white">
                 <h3 class="card-title fw-extrabold m-0">
@@ -172,6 +173,7 @@
                 {% endfor %}
             </div>
         </div>
+        {% endif %}
 
         <!-- Phần 2: Hội thoại hỏi - đáp -->
         {% if dialogues %}
@@ -262,7 +264,8 @@
                     <div class="mob-wordbank-chips">
                         {% for w in ws.fill_blank_section.word_bank %}
                         <button type="button" class="mob-wb-chip"
-                                onclick="window.PBTMobileExam && PBTMobileExam.tapWordBankChip(this, '{{ f.id }}', '{{ w }}')">
+                                data-fill-id="{{ f.id }}" data-word="{{ w }}"
+                                onclick="window.PBTMobileExam && PBTMobileExam.tapWordBankChip(this, this.dataset.fillId, this.dataset.word)">
                             + {{ w }}
                         </button>
                         {% endfor %}
@@ -273,12 +276,14 @@
 
                 <div class="d-flex flex-wrap gap-2 mt-3">
                     <button type="button" id="btn-check-student-answers" class="btn btn-primary fw-bold"
-                            onclick="window.PBTStudentPractice && PBTStudentPractice.submit('{{ short_id | default('8f2a9') }}', false)">
+                            data-wid="{{ short_id | default('8f2a9') }}"
+                            onclick="window.PBTStudentPractice && PBTStudentPractice.submit(this.dataset.wid, false)">
                         <i class="ti ti-circle-check me-1"></i>Nộp bài &amp; Chấm điểm
                     </button>
                     <button type="button" class="btn btn-outline-success fw-bold"
+                            data-wid="{{ short_id | default('8f2a9') }}"
                             :disabled="keyLoading"
-                            @click="keyLoading = true; fetch('/api/v1/worksheets/check-answers', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({worksheet_id: '{{ short_id | default('8f2a9') }}', answers: {}, include_key: true})}).then(r => r.json()).then(d => { keyData = d.summary || null; keyLoading = false; }).catch(() => { keyLoading = false; })">
+                            @click="keyLoading = true; fetch('/api/v1/worksheets/check-answers', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({worksheet_id: $el.dataset.wid || '8f2a9', answers: {}, include_key: true})}).then(r => r.json()).then(d => { keyData = d.summary || null; keyLoading = false; }).catch(() => { keyLoading = false; })">
                         <i class="ti ti-key me-1"></i><span x-text="keyData ? 'Đã mở Bảng đáp án' : 'Đối chiếu Đáp án (Phụ huynh)'">Đối chiếu Đáp án (Phụ huynh)</span>
                     </button>
                 </div>
@@ -308,8 +313,8 @@
     </main>
 
     <script id="qr-ctx" type="application/json">{{ {"lang": speech_lang, "grade": ws.grade} | tojson | safe }}</script>
-    <script src="/print_engine/voice.js"></script>
-    <script src="/print_engine/voice_prefetch.js"></script>
+    <script src="/print_engine/voice.js?v={{ asset_v }}"></script>
+    <script src="/print_engine/voice_prefetch.js?v={{ asset_v }}"></script>
     <script>
         const QR_CTX = JSON.parse(document.getElementById("qr-ctx").textContent);
         const QR_LANG = QR_CTX.lang || "en-US";

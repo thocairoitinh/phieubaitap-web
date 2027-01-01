@@ -49,7 +49,8 @@
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(payload),
             });
-            const data = await res.json();
+            let data = {};
+            try { data = await res.json(); } catch (_e) { data = {}; }
             if (!res.ok || !data.ok) {
                 if (badge) {
                     badge.textContent = data.detail || "Không thể kiểm tra đáp án lúc này.";
@@ -68,6 +69,8 @@
                 inp.classList.add(row.is_correct ? "is-ans-correct" : "is-ans-wrong");
                 if (!row.is_correct && row.expected) {
                     inp.title = "Đáp án đúng: " + row.expected;
+                } else {
+                    inp.removeAttribute("title");
                 }
             });
 
@@ -90,6 +93,12 @@
                 badge.className = "badge bg-green text-white fw-bold px-3 py-2";
             }
             return data;
+        } catch (_err) {
+            if (badge) {
+                badge.textContent = "Mất kết nối máy chủ chấm điểm. Vui lòng thử lại.";
+                badge.className = "badge bg-red-lt text-red fw-bold px-3 py-2";
+            }
+            return { ok: false };
         } finally {
             if (btn) btn.disabled = false;
         }

@@ -51,7 +51,8 @@
 
     function tapScrambleToken(chipEl, qId) {
         const inp = document.querySelector(
-            'input.er-ans-inp[data-q-sec="scramble"][data-q-id="' + qId + '"]'
+            'input.er-ans-inp[data-q-sec="scramble"][data-q-id="' + qId + '"], ' +
+            'input.student-ans-input[data-q-sec="scramble"][data-q-id="' + qId + '"]'
         );
         if (!inp || inp.disabled) return;
         const token = (chipEl.dataset.token || "").trim();
@@ -98,7 +99,8 @@
 
     function clearScrambleInput(qId) {
         const inp = document.querySelector(
-            'input.er-ans-inp[data-q-sec="scramble"][data-q-id="' + qId + '"]'
+            'input.er-ans-inp[data-q-sec="scramble"][data-q-id="' + qId + '"], ' +
+            'input.student-ans-input[data-q-sec="scramble"][data-q-id="' + qId + '"]'
         );
         if (!inp || inp.disabled) return;
         inp.value = "";

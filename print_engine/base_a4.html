@@ -396,7 +396,8 @@ request.query_params.get('wid') else '/' -%}
                         <div class="d-flex align-items-center gap-2">
                             <button type="button" id="btn-check-student-answers"
                                 class="btn btn-success btn-sm fw-bold px-3"
-                                onclick="window.PBTStudentPractice && PBTStudentPractice.submit('{{ short_id }}', false)">
+                                data-wid="{{ short_id }}"
+                                onclick="window.PBTStudentPractice && PBTStudentPractice.submit(this.dataset.wid, false)">
                                 <i class="ti ti-circle-check me-1"></i>Nộp bài &amp; Chấm điểm
                             </button>
                             <a href="/?wid={{ short_id }}&style={{ style | default('standard') }}"

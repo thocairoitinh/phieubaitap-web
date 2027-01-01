@@ -1,5 +1,7 @@
+from collections import OrderedDict
 import json
 import secrets
+import threading
 from typing import Optional, Tuple
 
 from sqlalchemy.exc import IntegrityError
@@ -9,7 +11,10 @@ from core.database import SavedWorksheet, SessionLocal, UserSessionLocal, Worksh
 from ai_engine.schemas import WorksheetSchema
 
 _WS_ID_ALPHABET = "23456789abcdefghjkmnpqrstuvwxyz"
-_EPHEMERAL_WORKSHEETS: dict[str, WorksheetSchema] = {}
+_EPHEMERAL_MAX = 1500
+_EPHEMERAL_LOCK = threading.Lock()
+_EPHEMERAL_WORKSHEETS: OrderedDict[str, WorksheetSchema] = OrderedDict()
+_MOCK_CACHE: Optional[WorksheetSchema] = None
 
 
 def detect_speech_lang(book_series: str) -> str:
@@ -26,15 +31,20 @@ def detect_speech_lang(book_series: str) -> str:
 
 
 def load_mock_worksheet() -> WorksheetSchema:
-    raw = (BASE_DIR / "data" / "mock_worksheet.json").read_text(encoding="utf-8")
-    return WorksheetSchema(**json.loads(raw))
+    global _MOCK_CACHE
+    if _MOCK_CACHE is None:
+        raw = (BASE_DIR / "data" / "mock_worksheet.json").read_text(encoding="utf-8")
+        _MOCK_CACHE = WorksheetSchema(**json.loads(raw))
+    return _MOCK_CACHE.model_copy(deep=True)
 
 
 def get_worksheet_by_id(wid: str) -> Tuple[str, Optional[WorksheetSchema]]:
     if wid == "8f2a9":
         return "8f2a9", load_mock_worksheet()
-    if wid in _EPHEMERAL_WORKSHEETS:
-        return wid, _EPHEMERAL_WORKSHEETS[wid]
+    with _EPHEMERAL_LOCK:
+        if wid in _EPHEMERAL_WORKSHEETS:
+            _EPHEMERAL_WORKSHEETS.move_to_end(wid)
+            return wid, _EPHEMERAL_WORKSHEETS[wid]
     if wid and wid.startswith("cab_"):
         udb = UserSessionLocal()
         try:
@@ -68,8 +78,10 @@ def get_worksheet_by_id(wid: str) -> Tuple[str, Optional[WorksheetSchema]]:
 
 
 def load_worksheet_for_qr(short_id: str) -> WorksheetSchema:
-    if short_id in _EPHEMERAL_WORKSHEETS:
-        return _EPHEMERAL_WORKSHEETS[short_id]
+    with _EPHEMERAL_LOCK:
+        if short_id in _EPHEMERAL_WORKSHEETS:
+            _EPHEMERAL_WORKSHEETS.move_to_end(short_id)
+            return _EPHEMERAL_WORKSHEETS[short_id]
     db = SessionLocal()
     try:
         row = db.query(Worksheet).filter(Worksheet.id == short_id).first()
@@ -99,12 +111,13 @@ def _insert_worksheet_with_retry(db, **kwargs) -> str:
 
 
 def save_library_worksheet(owner_email: str, book: str, grade: int, unit_name: str, ws_obj: WorksheetSchema) -> str:
-    """Giữ đề tạm trong RAM cho phiên render; không ghi DB và không lưu email."""
+    """Giữ đề tạm trong RAM (LRU thread-safe 1500 đề) cho phiên render; không ghi DB và không lưu email."""
     short_id = "".join(secrets.choice(_WS_ID_ALPHABET) for _ in range(8))
-    _EPHEMERAL_WORKSHEETS[short_id] = ws_obj
-    if len(_EPHEMERAL_WORKSHEETS) > 100:
-        oldest = next(iter(_EPHEMERAL_WORKSHEETS))
-        _EPHEMERAL_WORKSHEETS.pop(oldest, None)
+    with _EPHEMERAL_LOCK:
+        _EPHEMERAL_WORKSHEETS[short_id] = ws_obj
+        _EPHEMERAL_WORKSHEETS.move_to_end(short_id)
+        while len(_EPHEMERAL_WORKSHEETS) > _EPHEMERAL_MAX:
+            _EPHEMERAL_WORKSHEETS.popitem(last=False)
     return short_id
 
 

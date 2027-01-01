@@ -203,7 +203,8 @@
             pack = _buildShuffledFallback(wrapper, n);
         }
 
-        const keySheets = buildMasterKeySheets(pack.ansByLabel, pack.labels, titleText, fontClass, fontScale);
+        const includeKey = !document.body.classList.contains("hide-answer-key");
+        const keySheets = includeKey ? buildMasterKeySheets(pack.ansByLabel, pack.labels, titleText, fontClass, fontScale) : [];
         pack.clones.forEach(function (c) { wrapper.appendChild(c); });
         keySheets.forEach(function (ks) { wrapper.appendChild(ks); });
         document.body.classList.add("is-batch-pack-printing");

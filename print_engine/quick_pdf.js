@@ -109,6 +109,7 @@
 
     // Đặt ảnh tờ phiếu vào đúng 1 trang A4: tờ chuẩn phủ kín trang; tờ dài hơn thì thu nhỏ vừa trang.
     function _placeOnPage(pdf, img) {
+        if (!img || !img.w || !img.h) return;
         let w = PAGE_W;
         let h = PAGE_W * img.h / img.w;
         if (h > PAGE_H) {

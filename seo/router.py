@@ -12,7 +12,7 @@ import json
 import random
 from typing import Optional, Tuple
 
-from fastapi import APIRouter, Depends, HTTPException, Request
+from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import HTMLResponse, PlainTextResponse, Response
 from fastapi.templating import Jinja2Templates
 
@@ -20,7 +20,6 @@ from ai_engine.generator import detect_language_label, get_available_units_tree,
 from ai_engine.schemas import WorksheetSchema
 from ai_engine.service import detect_speech_lang, get_worksheet_by_id, load_mock_worksheet
 from analytics.ads import ads_context
-from auth.dependencies import get_current_user_optional
 from auth.watermark import resolve_effective_watermark
 from core import db_router, perf_cache
 from core.config import BASE_DIR, settings
@@ -78,6 +77,7 @@ def build_worksheet_seo_context(
     short_id: str,
     style: str = "standard",
     canonical_slug: Optional[str] = None,
+    student_mode: bool = False,
 ) -> dict:
     base_url = resolve_base_url(request)
     metrics = summarize_worksheet_metrics(ws, style=style)
@@ -126,7 +126,10 @@ def build_worksheet_seo_context(
     return {
         "seo_title": page_title,
         "seo_meta": build_seo_meta_tags(page_title, description, canonical_url, og_image_url, og_type="article", md_url=md_url),
-        "schema_json": build_worksheet_schemas(ws, metrics, base_url, canonical_url, md_url, og_image_url, shard_slug=shard_slug),
+        "schema_json": build_worksheet_schemas(
+            ws, metrics, base_url, canonical_url, md_url, og_image_url,
+            shard_slug=shard_slug, student_mode=student_mode,
+        ),
         "seo_info": seo_info,
         "related_worksheets": get_related_worksheets(ws.book_series, ws.grade, ws.unit_topic, limit=6),
     }
@@ -193,7 +196,6 @@ def worksheet_canonical_page(
     request: Request,
     style: Optional[str] = None,
     format: Optional[str] = None,
-    current_user=Depends(get_current_user_optional),
 ):
     if (format or "").strip().lower() == "md" or identifier.endswith(".md"):
         return worksheet_markdown_endpoint(identifier.removesuffix(".md"), request, style=style)
@@ -204,15 +206,15 @@ def worksheet_canonical_page(
     cid, ws, eff_style, is_slug = resolved
     qr_short_id = "8f2a9" if is_slug else cid
 
-    custom_header = current_user.build_a4_header_line() if current_user else None
-    custom_footer = (
-        current_user.custom_footer_contact.strip()
-        if (current_user and current_user.custom_footer_contact and current_user.custom_footer_contact.strip())
-        else None
+    current_user = None
+    custom_header = None
+    custom_footer = None
+    wm_ctx = resolve_effective_watermark(request, None)
+    sec_ctx = build_security_context(request, None, short_id=qr_short_id, wm_ctx=wm_ctx)
+    seo_ctx = build_worksheet_seo_context(
+        request, ws, short_id=qr_short_id, style=eff_style,
+        canonical_slug=(cid if is_slug else None), student_mode=bool(sec_ctx.get("student_mode")),
     )
-    wm_ctx = resolve_effective_watermark(request, current_user)
-    sec_ctx = build_security_context(request, current_user, short_id=qr_short_id, wm_ctx=wm_ctx)
-    seo_ctx = build_worksheet_seo_context(request, ws, short_id=qr_short_id, style=eff_style, canonical_slug=(cid if is_slug else None))
 
     lang_tree_json, units_tree_json, pool_keys_json = perf_cache.get_cached_curriculum_payload(
         db_router._shards_signature(),
@@ -257,8 +259,8 @@ def catalog_hub_page(
     q: str = "",
     level: str = "",
     page: int = 1,
-    current_user=Depends(get_current_user_optional),
 ):
+    current_user = None
     base_url = resolve_base_url(request)
     shards = list_shard_summaries()
     active_shard = next((s for s in shards if s["slug"] == shard_slug), None) if shard_slug else None
