@@ -3,33 +3,8 @@
   "regions": ["sin1"],
   "functions": {
     "main.py": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "excludeFiles": "{static/audio/**,models/**,databases/**,data/archive/**,data/raw_pools/**,data/curriculum_2026/**,data/official_exams/**,scripts/**,tests/**,tools/**,backups/**,dist/**,build/**,billing/**,docs/**,*.db*}"
     }
-  },
-  "excludeFiles": [
-    ".git/**",
-    ".venv/**",
-    ".venv-dev/**",
-    "models/**",
-    "static/audio/**",
-    "databases/**",
-    "data/archive/**",
-    "data/raw_pools/**",
-    "data/curriculum_2026/**",
-    "data/official_exams/**",
-    "scripts/**",
-    "tests/**",
-    "tools/**",
-    "backups/**",
-    "exports_for_ai/**",
-    "test_artifacts/**",
-    "dist/**",
-    "build/**",
-    "billing/**",
-    "docs/**",
-    "*.db*",
-    "*.bat",
-    "*.log",
-    ".env*"
-  ]
+  }
 }
