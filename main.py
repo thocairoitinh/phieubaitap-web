@@ -32,6 +32,7 @@ from core.config import BASE_DIR, settings
 from core.database import init_db
 from monitor import SecurityShieldMiddleware, build_security_context, router as monitor_router
 from seo import build_worksheet_seo_context, router as seo_router
+from seo.grade_hubs import router as grade_hubs_router
 from seo.markdown_mirror import render_worksheet_markdown
 
 init_db()
@@ -77,6 +78,7 @@ app.include_router(ai_router)
 app.include_router(tts_router)
 app.include_router(monitor_router)
 app.include_router(seo_router)
+app.include_router(grade_hubs_router)
 
 
 @app.get("/api/app-version", include_in_schema=False)

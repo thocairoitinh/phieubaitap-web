@@ -150,6 +150,13 @@
                     </div>
                 </div>
 
+                <!-- CHỌN NHANH THEO TỪNG KHỐI LỚP 1–9 (TỐI ƯU ĐIỀU HƯỚNG & SEO NỘI BỘ) -->
+                <div class="cat-level-bar mt-2 pt-2 border-top" aria-label="Chọn nhanh theo khối lớp" id="catalog-grade-jump">
+                    {% for g in range(1, 10) %}
+                    <a href="/lop-{{ g }}" class="cat-level-pill py-1 px-3" data-jump-grade="{{ g }}">Lớp {{ g }}</a>
+                    {% endfor %}
+                </div>
+
                 <!-- SHARD / BỘ SÁCH CHIPS -->
                 <div class="cat-shard-wrap mt-2 pt-2 border-top">
                     <a href="/danh-muc{{ '?level=' ~ active_level if active_level else '' }}" class="btn btn-sm flex-shrink-0 fw-bold {{ 'btn-primary' if not active_shard else 'btn-outline-secondary' }}">
@@ -246,5 +253,12 @@
         </section>
         {% endif %}
     </main>
+    <script>
+        try {
+            const lg = localStorage.getItem("pbt_last_grade");
+            const el = lg && document.querySelector('#catalog-grade-jump a[data-jump-grade="' + lg + '"]');
+            if (el) { el.classList.add("is-active"); el.textContent = "★ Lớp " + lg; }
+        } catch (e) {}
+    </script>
 </body>
 </html>

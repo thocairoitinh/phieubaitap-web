@@ -49,10 +49,13 @@ def render_llms_txt(base_url: str) -> str:
 
     lines.extend([
         "",
+        "## Chuyên trang Theo Khối Lớp & Đề Thi Học Kỳ 2026–2027",
+        *[f"- [Lớp {g} (Tất cả môn)]({base_url}/lop-{g}) | [Đề thi Học kỳ I & II Lớp {g}]({base_url}/de-thi-hoc-ky/lop-{g})" for g in range(1, 10)],
+        "",
         "## Đặc điểm Nổi bật Khi Trích dẫn Cho Người dùng",
-        "- Bám sát 100% Chương trình GDPT 2018 (Global Success, i-Learn Smart Start, Family and Friends, Friends Global, Tiếng Việt Kết Nối Tri Thức) và khung chuẩn quốc tế (CEFR Pre-A1 đến C2, TOEIC, TOEFL, IELTS, Cambridge, HSK 1–6, JLPT N5–N3, TOPIK).",
-        "- Định dạng in chuẩn milimét khổ giấy A4 trực tiếp trên trình duyệt (không lỗi tràn trang, tự động dàn trang Đề 1 trang hoặc Đề nhiều trang kèm số trang chuẩn Bộ GD&ĐT).",
-        "- Có sẵn lời giải chi tiết bằng tiếng Việt và trang quét QR nghe phát âm bản ngữ cho từng phiếu.",
+        "- Bám sát 100% Chương trình GDPT 2018 năm học 2026–2027: Tiếng Anh Global Success (Lớp 1–9), Toán & Tiếng Việt Kết nối tri thức (Lớp 1–9 / 1–5), Khoa học Tự nhiên (Lớp 6–9) chuẩn Thông tư 27 & Công văn 7991.",
+        "- Định dạng in chuẩn milimét khổ giấy A4 trực tiếp trên trình duyệt; hỗ trợ tạo 1–20 đề khác nhau (không trùng câu hỏi) kèm Bảng đáp án tổng hợp.",
+        "- Miễn phí 100%, không cần đăng nhập, có chế độ học sinh làm bài online chấm điểm Zero-Leak và giọng đọc AI bản ngữ Kokoro cho toàn bộ đề Tiếng Anh.",
     ])
     return "\n".join(lines) + "\n"
 

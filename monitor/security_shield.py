@@ -134,7 +134,7 @@ def _attach_security_headers(headers: MutableHeaders, path: str = "", has_versio
                 headers["Cache-Control"] = f"public, max-age={max_age}, stale-while-revalidate=86400"
             elif path in ("/sitemap.xml", "/robots.txt", "/llms.txt", "/llms-full.txt"):
                 headers["Cache-Control"] = "public, max-age=3600, s-maxage=3600"
-            elif path == "/danh-muc" or path.startswith("/danh-muc/"):
+            elif path == "/danh-muc" or path.startswith(("/danh-muc/", "/lop-", "/de-thi-hoc-ky/", "/phieu-bai-tap/")):
                 headers["Cache-Control"] = "public, max-age=300, s-maxage=1800, stale-while-revalidate=3600"
 
 

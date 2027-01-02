@@ -11,6 +11,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 from core.config import settings
 from seo.catalog import list_catalog_entries, list_recent_public_worksheets, list_shard_summaries
+from seo.grade_hubs import list_grade_hub_sitemap_urls
 
 AI_AND_SEARCH_BOTS = (
     "Googlebot",
@@ -87,6 +88,7 @@ def render_sitemap_xml(base_url: str) -> str:
         (f"{base_url}/?style=math_vertical", today, "weekly", "0.90"),
         (f"{base_url}/?style=math_clock", today, "weekly", "0.90"),
     ]
+    urls.extend(list_grade_hub_sitemap_urls(base_url, today))
     for s in shards:
         urls.append((f"{base_url}/danh-muc/{s['slug']}", s["lastmod"], "weekly", "0.85"))
     for e in entries:
