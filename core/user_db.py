@@ -19,11 +19,12 @@ import bcrypt
 from sqlalchemy import Boolean, Column, DateTime, Float, Integer, String, Text, create_engine, event
 from sqlalchemy.orm import declarative_base, sessionmaker
 
+from core.storage import is_serverless_env, resolve_writable_db_path
+
 log = logging.getLogger("user_db")
 
 _ROOT = Path(__file__).resolve().parent.parent
-USER_DB_PATH = Path(os.getenv("USER_DB_PATH", _ROOT / "databases" / "core_users.db"))
-USER_DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+USER_DB_PATH = resolve_writable_db_path("USER_DB_PATH", "core_users.db", _ROOT)
 
 USER_DATABASE_URL = f"sqlite:///{USER_DB_PATH.as_posix()}"
 user_engine = create_engine(USER_DATABASE_URL, connect_args={"check_same_thread": False})
@@ -32,9 +33,13 @@ user_engine = create_engine(USER_DATABASE_URL, connect_args={"check_same_thread"
 @event.listens_for(user_engine, "connect")
 def _set_user_sqlite_pragma(dbapi_connection, connection_record):
     cursor = dbapi_connection.cursor()
-    cursor.execute("PRAGMA journal_mode=WAL;")
-    cursor.execute("PRAGMA synchronous=NORMAL;")
-    cursor.close()
+    try:
+        cursor.execute("PRAGMA journal_mode=WAL;")
+        cursor.execute("PRAGMA synchronous=NORMAL;")
+    except Exception:
+        pass
+    finally:
+        cursor.close()
 
 
 UserSessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=user_engine)
@@ -286,7 +291,8 @@ def seed_default_admin() -> None:
 def init_user_db(legacy_db_path: Optional[Path] = None) -> None:
     UserBase.metadata.create_all(bind=user_engine)
     _ensure_schema_columns()
-    if legacy_db_path is not None:
+    if legacy_db_path is not None and not is_serverless_env():
         _migrate_legacy_users_once(legacy_db_path)
-    seed_default_admin()
+    if not is_serverless_env():
+        seed_default_admin()
 

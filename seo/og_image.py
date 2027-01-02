@@ -62,7 +62,7 @@ def render_robots_txt(base_url: str) -> str:
         lines.append("Allow: /llms-full.txt")
         lines.append("Allow: /worksheet/")
         lines.append("Allow: /danh-muc")
-        for p in ("/admin", "/auth", "/api/private"):
+        for p in DISALLOWED_PATHS:
             lines.append(f"Disallow: {p}")
         lines.append("")
 
@@ -79,14 +79,6 @@ def render_sitemap_xml(base_url: str) -> str:
     urls = [
         (f"{base_url}/", today, "daily", "1.0"),
         (f"{base_url}/danh-muc", today, "daily", "0.95"),
-        (f"{base_url}/danh-muc?level=semester", today, "weekly", "0.95"),
-        (f"{base_url}/danh-muc?level=pre_primary", today, "weekly", "0.90"),
-        (f"{base_url}/danh-muc?level=primary", today, "weekly", "0.90"),
-        (f"{base_url}/danh-muc?level=secondary", today, "weekly", "0.90"),
-        (f"{base_url}/?style=math_review", today, "weekly", "0.90"),
-        (f"{base_url}/?style=pre_primary_fun", today, "weekly", "0.90"),
-        (f"{base_url}/?style=math_vertical", today, "weekly", "0.90"),
-        (f"{base_url}/?style=math_clock", today, "weekly", "0.90"),
     ]
     urls.extend(list_grade_hub_sitemap_urls(base_url, today))
     for s in shards:

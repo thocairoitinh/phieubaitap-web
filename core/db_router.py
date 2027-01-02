@@ -15,11 +15,11 @@ import threading
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
+from core.storage import ensure_curriculum_shards
 
 log = logging.getLogger("db_router")
-
 ROOT_DIR = Path(__file__).resolve().parent.parent
-DATABASES_DIR = Path(os.getenv("PBT_DATABASES_DIR", ROOT_DIR / "databases"))
+DATABASES_DIR = ensure_curriculum_shards(ROOT_DIR, Path(os.getenv("PBT_DATABASES_DIR")) if os.getenv("PBT_DATABASES_DIR") else None)
 SCHEMA_VERSION = "2"
 
 PROTECTED_DB_NAMES = frozenset({"core_users.db", "core_system.db"})

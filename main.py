@@ -66,8 +66,13 @@ def _get_curriculum_json_cached():
 app = FastAPI(title=settings.APP_NAME, lifespan=lifespan)
 app.add_middleware(GZipMiddleware, minimum_size=500, compresslevel=6)
 app.add_middleware(SecurityShieldMiddleware)
-(BASE_DIR / "static").mkdir(parents=True, exist_ok=True)
-app.mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="static")
+_static_dir = BASE_DIR / "static"
+if not _static_dir.exists():
+    try:
+        _static_dir.mkdir(parents=True, exist_ok=True)
+    except OSError:
+        pass
+app.mount("/static", StaticFiles(directory=str(_static_dir)), name="static")
 app.mount("/print_engine", StaticFiles(directory=str(BASE_DIR / "print_engine")), name="print_engine")
 templates = Jinja2Templates(directory=[str(BASE_DIR / "print_engine"), str(BASE_DIR / "templates")])
 templates.env.globals["asset_v"] = perf_cache.get_asset_version()

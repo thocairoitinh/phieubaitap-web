@@ -1,5 +1,6 @@
 import logging
 import os
+import threading
 from datetime import datetime
 from pathlib import Path
 from sqlalchemy import Boolean, Column, DateTime, Float, Integer, String, Text, create_engine, event
@@ -7,6 +8,7 @@ from sqlalchemy.orm import declarative_base, sessionmaker
 
 from analytics.models import AdCampaign, seed_default_ad_campaigns
 from auth.exam_room_models import ExamRoom, ExamSubmission, ensure_exam_room_tables
+from core.storage import is_serverless_env, resolve_writable_db_path
 from core.user_db import (
     USER_DB_PATH,
     SavedWorksheet,
@@ -24,10 +26,10 @@ from core.user_db import (
 # Ngân hàng câu hỏi nằm riêng ở `databases/{lang}/{curriculum}.db` (core/db_router.py).
 # ---------------------------------------------------------------------------
 _ROOT = Path(__file__).resolve().parent.parent
-CORE_DB_PATH = Path(os.getenv("CORE_DB_PATH", _ROOT / "databases" / "core_system.db"))
+CORE_DB_PATH = resolve_writable_db_path("CORE_DB_PATH", "core_system.db", _ROOT)
 _LEGACY_DB_PATH = _ROOT / "worksheet_saas.db"
 
-if not CORE_DB_PATH.exists() and _LEGACY_DB_PATH.exists():
+if not is_serverless_env() and not CORE_DB_PATH.exists() and _LEGACY_DB_PATH.exists():
     logging.getLogger("database").warning(
         "Chưa có %s -> tạm dùng %s. Hãy chạy: python scripts/shard_databases.py",
         CORE_DB_PATH,
@@ -35,7 +37,6 @@ if not CORE_DB_PATH.exists() and _LEGACY_DB_PATH.exists():
     )
     CORE_DB_PATH = _LEGACY_DB_PATH
 
-CORE_DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 DATABASE_URL = f"sqlite:///{CORE_DB_PATH.as_posix()}"
 engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
 
@@ -43,9 +44,13 @@ engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
 @event.listens_for(engine, "connect")
 def set_sqlite_pragma(dbapi_connection, connection_record):
     cursor = dbapi_connection.cursor()
-    cursor.execute("PRAGMA journal_mode=WAL;")
-    cursor.execute("PRAGMA synchronous=NORMAL;")
-    cursor.close()
+    try:
+        cursor.execute("PRAGMA journal_mode=WAL;")
+        cursor.execute("PRAGMA synchronous=NORMAL;")
+    except Exception:
+        pass
+    finally:
+        cursor.close()
 
 
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
@@ -100,11 +105,22 @@ AdminSessionLocal = sessionmaker(
 )
 
 
+_init_lock = threading.Lock()
+_db_initialized = False
+
+
 def init_db() -> None:
-    Base.metadata.create_all(bind=engine)
-    init_user_db(legacy_db_path=CORE_DB_PATH)
-    ensure_exam_room_tables()
-    seed_default_ad_campaigns()
+    global _db_initialized
+    if _db_initialized:
+        return
+    with _init_lock:
+        if _db_initialized:
+            return
+        Base.metadata.create_all(bind=engine)
+        init_user_db(legacy_db_path=CORE_DB_PATH)
+        ensure_exam_room_tables()
+        seed_default_ad_campaigns()
+        _db_initialized = True
 
 
 __all__ = [

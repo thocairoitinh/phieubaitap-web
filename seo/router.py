@@ -90,7 +90,7 @@ def build_worksheet_seo_context(
     elif request.query_params.get("wid"):
         canonical_path = f"/?wid={short_id}" + (f"&style={style}" if style and style != "standard" else "")
         md_path = f"/worksheet/{short_id}.md"
-    elif cat_entry:
+    elif cat_entry and request.url.path != "/":
         canonical_path = cat_entry["url"]
         md_path = cat_entry["md_url"]
     else:

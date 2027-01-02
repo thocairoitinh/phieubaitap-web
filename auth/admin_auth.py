@@ -4,16 +4,8 @@ from sqladmin.authentication import AuthenticationBackend
 from sqlalchemy import or_
 from starlette.requests import Request
 
+from auth.service import normalize_phone
 from core.user_db import User, UserSessionLocal, verify_password
-
-_PHONE_CLEAN_RE = re.compile(r"[\s.\-()]")
-
-
-def normalize_phone(raw: str) -> str:
-    cleaned = _PHONE_CLEAN_RE.sub("", (raw or "").strip())
-    if cleaned.startswith("+84"):
-        cleaned = "0" + cleaned[3:]
-    return cleaned
 
 
 class AdminAuth(AuthenticationBackend):

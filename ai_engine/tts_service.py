@@ -63,8 +63,12 @@ class HybridTTSService:
         self._ko_g2p = None
         self._zh_g2p = None
         self._vieneu = None
-        AUDIO_CACHE_DIR.mkdir(parents=True, exist_ok=True)
-        MODELS_DIR.mkdir(parents=True, exist_ok=True)
+        if not settings.TTS_STATIC_ONLY:
+            try:
+                AUDIO_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+                MODELS_DIR.mkdir(parents=True, exist_ok=True)
+            except OSError:
+                pass
 
     def release_models(self) -> Dict[str, object]:
         """Giải phóng engine khỏi RAM sau một lượt tạo audio cục bộ."""

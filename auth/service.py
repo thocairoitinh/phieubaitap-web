@@ -6,13 +6,20 @@ from typing import List, Optional, Tuple
 from fastapi import Request
 from sqlalchemy import or_
 
-from auth.admin_auth import normalize_phone
 from core.config import settings
 from core.database import SessionLocal, User, UserSessionLocal, Worksheet
 from core.user_db import hash_password, verify_password
 
 EMAIL_RE = re.compile(r"^[^@\s]{1,64}@[^@\s.]+\.[^@\s]{2,}$")
 PHONE_RE = re.compile(r"^0\d{8,11}$")
+_PHONE_CLEAN_RE = re.compile(r"[\s.\-()]")
+
+
+def normalize_phone(raw: str) -> str:
+    cleaned = _PHONE_CLEAN_RE.sub("", (raw or "").strip())
+    if cleaned.startswith("+84"):
+        cleaned = "0" + cleaned[3:]
+    return cleaned
 
 
 def sync_vip_status(user: User, db) -> User:

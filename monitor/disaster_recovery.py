@@ -256,20 +256,20 @@ def restore_from_snapshot(snapshot_ref: str = "latest", dry_run: bool = False) -
 
 
 def get_disaster_recovery_status() -> Dict[str, object]:
-    DB_DIR.mkdir(parents=True, exist_ok=True)
-    SNAPSHOT_DIR.mkdir(parents=True, exist_ok=True)
+    from core.database import CORE_DB_PATH, USER_DB_PATH
+    live_dir = CORE_DB_PATH.parent if CORE_DB_PATH.exists() else DB_DIR
+    db_map = {p.name: p for p in sorted(live_dir.glob("*.db"))} if live_dir.is_dir() else {}
+    for p in (CORE_DB_PATH, USER_DB_PATH):
+        if p.exists():
+            db_map[p.name] = p
     live_dbs: Dict[str, object] = {}
     all_healthy = True
-    for db_file in sorted(DB_DIR.glob("*.db")):
+    for name, db_file in sorted(db_map.items()):
         chk = check_sqlite_integrity(db_file, quick=True)
-        live_dbs[db_file.name] = chk
-        if not chk.get("ok"):
-            all_healthy = False
-    for req_db in CRITICAL_DBS:
-        if req_db not in live_dbs:
-            all_healthy = False
-
-    snaps = sorted(SNAPSHOT_DIR.glob("pbt_snap_*.tar.gz"), key=lambda p: p.stat().st_mtime, reverse=True)
+        live_dbs[name] = chk
+        all_healthy = all_healthy and bool(chk.get("ok"))
+    all_healthy = all_healthy and all(req_db in live_dbs for req_db in CRITICAL_DBS)
+    snaps = sorted(SNAPSHOT_DIR.glob("pbt_snap_*.tar.gz"), key=lambda p: p.stat().st_mtime, reverse=True) if SNAPSHOT_DIR.is_dir() else []
     recent_snapshots = [
         {
             "filename": p.name,
